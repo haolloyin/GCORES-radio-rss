@@ -5,8 +5,8 @@
 <link>https://www.gcores.com/radios?filter=join</link>
 <description>机核「入驻播客」节目，按发布时间降序排列，每集附时间轴。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 29 Nov 2026 02:54:52 +0800</lastBuildDate>
-<pubDate>Sun, 29 Nov 2026 02:54:52 +0800</pubDate>
+<lastBuildDate>Sun, 29 Nov 2026 04:30:46 +0800</lastBuildDate>
+<pubDate>Sun, 29 Nov 2026 04:30:46 +0800</pubDate>
 <generator>gcores-rss</generator>
 <ttl>30</ttl>
 <atom:link href="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/join.xml" rel="self" type="application/rss+xml"/>
@@ -2230,6 +2230,27 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://image.gcores.com/27981342-5923-4605-8193-44312bf42917-1500-1500.jpg"/>
 <enclosure url="https://dts-api.xiaoyuzhoufm.com/track/67f0a80ddc3844bda6fb5b50/6ad311e2641ef406308cf553/media.xyzcdn.net/67f0a80ddc3844bda6fb5b50/ltHT1nlJGhVMk-GtG-kv16ckMED9.m4a" length="137231333" type="audio/mp4"/>
+</item>
+<item>
+<title>他用漫画让世界爱上钓鱼，从《天才小钓手》走进矢口高雄的精彩世界！ | 闲聊八匹马</title>
+<link>https://www.gcores.com/radios/221092</link>
+<guid isPermaLink="false">gcores-radio-221092</guid>
+<pubDate>Sun, 18 Oct 2026 13:03:51 +0800</pubDate>
+<description>矢口高雄，一个用漫画让人们爱上钓鱼，真正推动了日本钓鱼运动和产业发展的漫画家。更让人不可思议的是，他塑造的山野溪流，展现了精湛高超的绘画技巧，而这一切却来自他数十年如一日的写生自学。而且更让人想不到的是，30岁前他只是一个地方小银行的职员…… 本期节目讲述漫画家 矢口高雄 和他的代表作《天才小钓手》（钓鱼迷三平）的故事</description>
+<content:encoded><![CDATA[<p><a href="https://www.gcores.com/radios/221092">🔗 在机核查看本集原始页面</a></p>
+<hr/>
+<p>矢口高雄，一个用漫画让人们爱上钓鱼，真正推动了日本钓鱼运动和产业发展的漫画家。更让人不可思议的是，他塑造的山野溪流，展现了精湛高超的绘画技巧，而这一切却来自他数十年如一日的写生自学。而且更让人想不到的是，30岁前他只是一个地方小银行的职员……</p>
+<p>本期节目讲述漫画家 矢口高雄 和他的代表作《天才小钓手》（钓鱼迷三平）的故事，期待大家留言。</p>]]></content:encoded>
+<author>机核 GCORES</author>
+<itunes:author>机核 GCORES</itunes:author>
+<category>闲聊八匹马</category>
+<itunes:keywords>闲聊八匹马</itunes:keywords>
+<itunes:summary>矢口高雄，一个用漫画让人们爱上钓鱼，真正推动了日本钓鱼运动和产业发展的漫画家。更让人不可思议的是，他塑造的山野溪流，展现了精湛高超的绘画技巧，而这一切却来自他数十年如一日的写生自学。而且更让人想不到的是，30岁前他只是一个地方小银行的职员…… 本期节目讲述漫画家 矢口高雄 和他的代表作《天才小钓手》（钓鱼迷三平）的故事</itunes:summary>
+<itunes:duration>1:07:01</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://image.gcores.com/7bcc2bcf-e138-4baf-a728-b50576847663-1743-1743.jpeg"/>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEOqhbwAfC0vwTqvHzq.m4a?channel=rss&amp;album_id=46498795&amp;track_id=1025159207&amp;uid=8701771&amp;jt=https://podcast.xmcdn.com/storages/3f5f-audiofreehighqps/2A/30/GKwRIUEOqhbwAfC0vwTqvHzq.m4a" length="32552127" type="audio/mp4"/>
 </item>
 <item>
 <title>Vol.99 对谈刘飞：从锤子、滴滴到半拿铁，人生有多少事能提前想清楚 | 皮蛋漫游记</title>
