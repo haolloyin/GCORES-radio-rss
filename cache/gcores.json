@@ -1,5 +1,703 @@
 {
  "items": {
+  "222590": {
+   "id": "222590",
+   "guid": "gcores-radio-222590",
+   "title": "美国的BUG，核周报 11.28",
+   "category_raw": "Gadio News",
+   "category": "Gadio News",
+   "published_at": "2026-11-28T23:00:00+08:00",
+   "duration": 6060,
+   "audio": "https://alioss.gcores.com/uploads/audio/98c13d02-06a1-4e20-a995-4810f96c2861.mp3",
+   "page_url": "https://www.gcores.com/radios/222590",
+   "image": "https://image.gcores.com/7c5461e3338425199f98cc53ebf556b3-1600-900.png",
+   "summary": "本期核周报汇总多项游戏资讯：《GTA6》首个发售后补丁上线，《昭和米国物语》延期至2027年10月28日，《Exoprimal》将于2027年9月停服，《仁王3》DLC第二弹定档12月17日，各平台开启黑五特卖，Steam Machine评价不佳且供货紧张，Steam大奖提名开放。",
+   "content_html": "<p>本期时间轴制作：佟和</p>\n<p>本期要闻：《GTA6》首个发售后补丁 01.002.002 上线；《昭和米国物语》延期至27年10月28日发售；《Exoprimal》将于27年9月停服；《仁王3》DLC第二弹“天草大乱”将于12月17日发；各平台开启黑五特卖；Steam Machine发售后评价不佳且供货紧张；Steam大奖现已开放提名，十款名作角逐“名作堂”大奖等。</p>",
+   "participants": [
+    "Ryoma",
+    "雪豆",
+    "萝萝又卜卜",
+    "Nadya"
+   ],
+   "media_id": "23464",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场音乐",
+     "content": "现在播放的音乐是来自 大事MAN 的《それが大事》。",
+     "href": "",
+     "img": "https://image.gcores.com/fe012c9f0b5774ed3a3ba20e5672484a-1200-1200.png"
+    },
+    {
+     "at": 39,
+     "title": "Gadio News",
+     "content": "欢迎各位听众朋友收听核周报，本期节目由龙马、萝卜、Nadya 以及 雪豆 主持。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 44,
+     "title": "GPASS冬季特惠",
+     "content": "12月9日，GPASS冬季特惠将正式开启。\n\n今年秋天，我们以“回归游戏”为主题，公布了新一季GPASS节目单。从中国单机游戏走过的三十年，到游戏中的魔物、书籍、音乐、历史与真实事件，我们希望重新从一款游戏、一家公司或一段创作经历出发，慢慢走进它们背后的广阔世界。\n\n新一季首档节目《地下城主的魔物书》已经正式上线。12月，我们将率先带来两档大家期待已久的节目，分别是由重轻主讲的《游戏帝国》第三季，以及《从神鹰到悟空：中国单机游戏三十年》。",
+     "href": "https://www.gcores.com/articles/222773",
+     "img": "https://image.gcores.com/da246577a3669e3970eaf5b1bd2f0a59-1600-900.webp"
+    },
+    {
+     "at": 78,
+     "title": "功能调整",
+     "content": "除了增加内容之外，会员使用体验的提升也是我们重视的一环。\n\n过去一段时间，我们围绕会员的实际使用感受进行了一些功能调整。这些新的会员专属功能将随冬促陆续与大家见面，具体更新内容，我们会在正式活动开启时详细介绍。",
+     "href": "https://www.gcores.com/articles/222773",
+     "img": "https://image.gcores.com/7f4a27179c82c68064e9ed89a649fd21-1600-900.webp"
+    },
+    {
+     "at": 108,
+     "title": "《GTA6》首日销量",
+     "content": "Take-Two Interactive 旗下工作室 Rockstar Games 宣布，《GTA6》的首日全球零售额达到37.9亿美元（约合252.78亿元人民币），刷新了所有娱乐媒介的首发销售纪录。\n\n据悉，本数据为R星截至11月19日的估算值。随着后续销售，总销售额还将继续增长。",
+     "href": "",
+     "img": "https://image.gcores.com/bae8b7d6cab4b6f15cc3930ad6535c37-720-405.webp"
+    },
+    {
+     "at": 153,
+     "title": "索尼数据",
+     "content": "索尼宣布《GTA6》玩家数超3900万，打破此前所有首发记录。刷新了 PlayStation 平台的最高同时在线人数纪录，超越了此前所有的多人、免费及单人游戏。玩家首发期间在PS5上的累计游玩时长达到6.83亿小时，平均每人在首发期间花费17.4小时探索游戏的世界。\n\n这波发售热潮也带动了 PS5 主机硬件的增长。剔除年末假期（圣诞节通常会销量激增）后， PlayStation 单日新增联网 PS5 主机数创下了自发售以来的最高纪录，且有70%的新机将本作作为启动的首款游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/70e7c07e2b4b79d69f8497476402d20c-720-405.webp"
+    },
+    {
+     "at": 244,
+     "title": "修复补丁",
+     "content": "《GTA6》在发售后不久推送了首个更新补丁，重点修复闪退、自动存档失效及剧情卡关等影响体验的问题：\n修复多处导致游戏崩溃的问题；修复自动存档无法正常保存或写入的故障。\n修复部分电话无法正常触发的问题，减少因剧情推进受阻或任务无法解锁导致的卡关。\n修复天气长时间不变化（如长期锁定晴天）的问题。\n修复玩家无法消除通缉星级、无法使用健身房硬拉器械，以及同伴不交付包裹导致无法向销赃商出售的异常。",
+     "href": "",
+     "img": "https://image.gcores.com/6bc97d3aab04814d3d70e4b750ce0c37-1152-604.webp"
+    },
+    {
+     "at": 317,
+     "title": "CE-108255-1",
+     "content": "PS5 上的错误代码 CE-108255-1 表示“游戏或应用程序发生错误”，常见于游戏文件损坏、系统缓存异常、显示/负载过高或部分主机的硬件/内存隐患。",
+     "href": "",
+     "img": "https://image.gcores.com/29f0be1af300c92c918d3ea7cff69aec-740-414.jpg"
+    },
+    {
+     "at": 361,
+     "title": "主机烧毁",
+     "content": "《GTA 6》发售后，部分 PS5 和 Xbox Series X|S 玩家报告主机出现花屏、死机、冒烟甚至无法开机的故障。",
+     "href": "",
+     "img": "https://image.gcores.com/4f9c505020c7cd1049d6dbd381906f74-550-733.jpg"
+    },
+    {
+     "at": 425,
+     "title": "天气bug",
+     "content": "有玩家表示，天气如此瞬间变化让人措手不及，有现实中在佛罗里达州生活的玩家表示这里的天气确实就是变幻莫测的；也有不少玩家吐槽，自己玩了20个小时左右，天气一直是晴天，完全没出现过其他天气。",
+     "href": "",
+     "img": "https://image.gcores.com/2fde6ab199e9d3fdc07cbb0f676bde3c-3840-2160.jpg"
+    },
+    {
+     "at": 499,
+     "title": "玩家评分",
+     "content": "随着《GTA6》的发售，游戏在 Metacritic 上遭到了玩家评测的差评轰炸。截至发稿前，游戏在 Metacritic 上的玩家评分仅为5.7分（满分10分）。\n\n相较之下，《GTA6》在 Metacritic 的媒体评分为99分（满分100分），与《塞尔达传说：时之笛》并列历史第一。",
+     "href": "",
+     "img": "https://image.gcores.com/b428860e7eb329e157c90d3191b770a9-875-384.webp"
+    },
+    {
+     "at": 543,
+     "title": "社区谣言",
+     "content": "《GTA6》正式发售后，伴随超高热度，网络上涌现出大量断章取义甚至凭空捏造的谣言。目前已有多位实际游玩并通关部分内容的玩家与媒体对常见传闻进行了辟谣。",
+     "href": "",
+     "img": "https://image.gcores.com/920542e416a72a76ef6ba4942488c678-406-394.png"
+    },
+    {
+     "at": 569,
+     "title": "剧情争议",
+     "content": "有玩家批评情节与结局走向更偏向露西亚，导致杰森在多数情境中处境不佳。",
+     "href": "",
+     "img": "https://image.gcores.com/a50816e489a3335288120cf98e06d2ea-1600-900.jpg"
+    },
+    {
+     "at": 673,
+     "title": "M站机制",
+     "content": "值得注意的是，Metacritic 允许任何人提交玩家评分，提交前也无需证明自己购买或游玩过该游戏。在必须购买游戏才能打分的主机平台上，《GTA6》PS5版的最新玩家评分为4.83分（满分5分），Xbox版则为4.9分。",
+     "href": "",
+     "img": "https://image.gcores.com/6955f4881c8c6599de2152cb50d83a0a-760-444.jpg"
+    },
+    {
+     "at": 770,
+     "title": "酸葡萄",
+     "content": "本言论系主播个人观点，不代表机核网观点。",
+     "href": "",
+     "img": "https://image.gcores.com/420c16c7d26c2caa8d8667bf9f4ee22e-550-407.webp"
+    },
+    {
+     "at": 824,
+     "title": "社区热点话题",
+     "content": "欲戴王冠，必承其重。",
+     "href": "",
+     "img": "https://image.gcores.com/9fceab02c18c32242300794aa9a4497b-1280-1600.webp"
+    },
+    {
+     "at": 867,
+     "title": "《昭和米国物语》",
+     "content": "原定年内发售的《昭和米国物语》将于2027年10月28日发售。本作最早定于2025年推出，本次为游戏的第二次延期。",
+     "href": "https://www.gcores.com/articles/222738",
+     "img": "https://image.gcores.com/8e2d322553ea384b71041524ff4e8860-920-430.webp"
+    },
+    {
+     "at": 949,
+     "title": "延期理由",
+     "content": "开发团队表示：“经过五年的开发,游戏内容现已全部制作完成。目前,团队正在投入时间与精力,对游戏进行全面的打磨与优化,力求为大家呈现更加完整、出色的游戏体验。感谢各位玩家一路以来的关注与支持。你们的热情与期待,对我们而言始终意义非凡。我们期待在2027年10月28日,将《昭和米国物语》带给大家。”",
+     "href": "https://www.gcores.com/articles/222738",
+     "img": "https://image.gcores.com/fb735332e0e2be4d4c866e59cbd13216-690-389.webp"
+    },
+    {
+     "at": 1022,
+     "title": "游戏时长",
+     "content": "据制作人透露，仅完成主线故事约需20至25小时，充分体验所有支线及探索内容则可达约50小时。",
+     "href": "https://www.gcores.com/articles/222738",
+     "img": "https://image.gcores.com/48a14fbeb60b52d9f64229e34f6413f5-800-450.webp"
+    },
+    {
+     "at": 1109,
+     "title": "《Exoprimal》",
+     "content": "卡普空宣布，以人类最强“动力装甲”击败史上最凶“恐龙”的团队对战动作游戏《Exoprimal》将于2027年9月30日正式停服。",
+     "href": "https://www.gcores.com/articles/222758",
+     "img": "https://image.gcores.com/9de51fe6843527f424f1fdb40f40ab9b-1200-630.webp"
+    },
+    {
+     "at": 1146,
+     "title": "持续运营游戏",
+     "content": "凭借《怪物猎人：边境》《龙之信条OL》《被囚禁的掌心》及众多IP衍生手游，卡普空还是积累了一些成功的持续运营经验。",
+     "href": "",
+     "img": "https://image.gcores.com/e92857b2deaa748646c9fbe6ed6f42ff-1000-1047.jpg"
+    },
+    {
+     "at": 1183,
+     "title": "《怪物猎人：旅人》",
+     "content": "由 Capcom 授权监修、腾讯天美工作室群研发的开放世界生存狩猎动作手游，于 2026年10月29日 在海外及部分地区正式上线。\n\n本作获得了 TGA 2026 的 最佳移动游戏提名。",
+     "href": "",
+     "img": "https://image.gcores.com/17449d4b8823cd7d84b29824d4f18489-1330-748.webp"
+    },
+    {
+     "at": 1229,
+     "title": "想得太多",
+     "content": "卡普空总是想在玩法上做出点特色，但也经常画蛇添足。",
+     "href": "",
+     "img": "https://image.gcores.com/b2d05563a942ec0b1ca1a428a10fdb05-554-554.jpg"
+    },
+    {
+     "at": 1321,
+     "title": "成本限制",
+     "content": "在当今环境下，小成本很难做出成功的多人持续运营游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/139f34d97546022f2321010b6c37bba5-800-450.jpg"
+    },
+    {
+     "at": 1369,
+     "title": "捆绑销售",
+     "content": "《生化危机3：重制版》在发售时采用与多人非对称对抗游戏《生化危机：抵抗》捆绑销售的模式。",
+     "href": "",
+     "img": "https://image.gcores.com/8d16334db8254fdff69af64e97372cbd-1024-576.jpg"
+    },
+    {
+     "at": 1425,
+     "title": "成本控制",
+     "content": "能省一点是一点。",
+     "href": "",
+     "img": "https://image.gcores.com/02f2bebd0a5f3e758651f698c429380e-258-387.jpg"
+    },
+    {
+     "at": 1496,
+     "title": "大投入",
+     "content": "首发版本要足够惊艳，才有机会留住玩家。",
+     "href": "",
+     "img": "https://image.gcores.com/ab2184c47bccb8439a8a515ca3a3ee5c-1088-612.webp"
+    },
+    {
+     "at": 1562,
+     "title": "商业化",
+     "content": "在成熟方案上加码才是商业化。",
+     "href": "",
+     "img": "https://image.gcores.com/27ddb7621675ef4d2b58f023b866441c-2560-1440.jpg"
+    },
+    {
+     "at": 1663,
+     "title": "草台班子",
+     "content": "世界是个巨大的草台班子。许多看似严密、宏大或精英化的机构与系统，实际运作中往往存在临时拼凑、边干边学、漏洞百出甚至敷衍应付的一面。",
+     "href": "",
+     "img": "https://image.gcores.com/71d5dec05f1a44d0d70786edf4aa54b3-550-309.jpg"
+    },
+    {
+     "at": 1784,
+     "title": "《生化危机10》",
+     "content": "《生化危机9》结尾铺垫了多条主线交汇与经典角色联动，不少玩家推测作为《生化危机10》可能让里昂、克里斯、克莱尔等老角色再度聚首对抗大型幕后势力。",
+     "href": "",
+     "img": "https://image.gcores.com/2b1d3181b8bccce5c24f2c2fa492a2e6-1280-720.jpg"
+    },
+    {
+     "at": 1884,
+     "title": "《生化危机9》",
+     "content": "《生化危机9》在 TGA 2026 共获得 6 项提名，仅次于获得 8 项提名的《GTA6》，与《控制：共振》并列本届提名数量第二多的游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/76c80f00c970f97dc000ba6ca9007409-1920-1080.webp"
+    },
+    {
+     "at": 1906,
+     "title": "网感",
+     "content": "近年，卡普空会主动围绕社区热点发布内容。",
+     "href": "",
+     "img": "https://image.gcores.com/aadb71508df2dcc006537b74e2e12095-550-304.jpg"
+    },
+    {
+     "at": 1964,
+     "title": "《仁王3》",
+     "content": "光荣特库摩宣布，好评发售中的黑暗战国动作RPG《仁王3》DLC第 二弹“天草大乱”将于2026年12月17日正式推出，并公开预告视频。\n\n同时，也宣布将发售收录游戏本篇与两部付费DLC的《仁王3》完全版。",
+     "href": "https://www.gcores.com/articles/222731",
+     "img": "https://image.gcores.com/040ed94b4959bf20bf03e930428c1e6e-1600-900.webp"
+    },
+    {
+     "at": 2007,
+     "title": "天草四郎",
+     "content": "原名益田四郎时贞，受天主教教育，教名为热罗尼莫，后亦被称为弗朗西斯科。他因聪颖与信仰受到教民拥戴，被视为“天童”或“救世主”。\n\n1637年（宽永十四年），在重税剥削与禁教迫害下，天草四郎率领岛原与天草地区约两三万名天主教农民及浪人起义对抗幕府。\n\n起义军据守原城抵抗幕府军数月，最终原城陷落，天草四郎于1638年约17岁时被处决。",
+     "href": "",
+     "img": "https://image.gcores.com/0bbaffab87f61c0d377d1597eeaf5666-420-655.jpg"
+    },
+    {
+     "at": 2064,
+     "title": "全新场景",
+     "content": "本DLC的舞台为1638年的“岛原”。从一揆众与幕府军激烈交锋的战场，延伸到云仙岳内部的洞窟，以及一揆众的大本营原城，各具特色的场景正等待着竹千代的到来。敬请体验这场令人手心冒汗的紧张激战，为故事画下精彩句点。",
+     "href": "https://www.gcores.com/articles/222731",
+     "img": "https://image.gcores.com/cf0e0309c663cb247b185e33aacf17eb-656-369.webp"
+    },
+    {
+     "at": 2188,
+     "title": "五折优惠",
+     "content": "《仁王3》现正于PlayStationStore、Steam推出限时特惠活动。活动期间，购买《仁王3》游戏本篇可享五折优惠，季票可享七五折优惠。",
+     "href": "https://www.gcores.com/articles/222731",
+     "img": "https://image.gcores.com/a026a56f2667848bc535854e38d142a6-875-583.webp"
+    },
+    {
+     "at": 2215,
+     "title": "最佳动作游戏",
+     "content": "TGA 2026“最佳动作游戏”的提名作品共有5款：\n《影之刃零》\n《鬼武者：剑之道》\n《战争机器：事变日》\n《皇牌空战8：希孚之翼》\n《Saros》",
+     "href": "",
+     "img": "https://image.gcores.com/57e24f582e647a17c22210b0f7802ae7-875-492.webp"
+    },
+    {
+     "at": 2254,
+     "title": "《现代战争4》",
+     "content": "《使命召唤：现代战争4》获得了最佳多人游戏的提名。",
+     "href": "",
+     "img": "https://image.gcores.com/f218f963a34fe149dd00c4ebd11f498d-1920-1081.jpg"
+    },
+    {
+     "at": 2350,
+     "title": "《黑色行动6》",
+     "content": "《使命召唤：黑色行动6》单人战役的“沙漠风暴行动”关卡，也采用了开放地图设计。",
+     "href": "",
+     "img": "https://image.gcores.com/1527523d58a958316f7b7d6c25395fc3-739-415.jpg"
+    },
+    {
+     "at": 2433,
+     "title": "意思意思",
+     "content": "风味开放世界。",
+     "href": "",
+     "img": "https://image.gcores.com/fc0a6936750407f1e478533bfef987ef-640-360.webp"
+    },
+    {
+     "at": 2510,
+     "title": "Steam Machine",
+     "content": "V社于 11 月 20 日更新了 Steam Machine 的预订 / 供货情况，其中 512GB 版开放购买，2TB 版则因组件供应不足关闭候补名单。\n\n公开信息显示，目前 512GB 版 Steam Machine 的价格为 1049 美元，搭配 Steam Controller 的套装售价为 1128 美元；2TB 版 1349 美元，套装 1428 美元。",
+     "href": "",
+     "img": "https://image.gcores.com/ffce355f4f0b59fede12d34017828958-1148-640.jpg"
+    },
+    {
+     "at": 2644,
+     "title": "入场太晚",
+     "content": "你嫌贵我还嫌贵呢！",
+     "href": "",
+     "img": "https://image.gcores.com/e45aa4072ad044a9ebc5411f60f51469-739-415.jpg"
+    },
+    {
+     "at": 2711,
+     "title": "Steam大奖",
+     "content": "Valve 宣布，2026年 Steam 大奖提名及黑五特卖现已开启。玩家可通过 Steam 主页访问 Steam 大奖提名页面，也可以访问喜爱作品的开发者发布的活动页面，为每个奖项提名一款游戏。 本次不仅有 借鉴自昔日门类的怀旧奖项 ，更有全新的“名作堂”奖，让玩家在 Steam 历届“年度游戏”获奖作品中选出最棒的名作。",
+     "href": "",
+     "img": "https://image.gcores.com/f0cade584aee9de777c42cf32caf511d-720-377.webp"
+    },
+    {
+     "at": 2728,
+     "title": "前往提名",
+     "content": "感兴趣的玩家欢迎点击时间轴链接前往Steam大奖提名页，为自己喜欢的游戏投出宝贵的一票！",
+     "href": "https://store.steampowered.com/steamawards/nominations/2026/",
+     "img": "https://image.gcores.com/fb5ef2a80908e200e734f8782f7feac3-875-283.webp"
+    },
+    {
+     "at": 2749,
+     "title": "名作堂奖",
+     "content": "历届年度最佳游戏奖获奖作品齐聚一堂，角逐过去 10 年最佳游戏的称号。\n\n玩家可提名的游戏包括《GTA5》、《巫师3：狂猎》、《绝地求生》、《只狼：影逝二度》、《荒野大镖客：救赎2》、《生化危机8：村庄》、《艾尔登法环》、《博德之门3》、《黑神话：悟空》以及《空洞骑士：丝之歌》。",
+     "href": "https://store.steampowered.com/steamawards/nominations/2026/",
+     "img": "https://image.gcores.com/10c2ff9d526d7491ac562042839b3b0c-875-500.webp"
+    },
+    {
+     "at": 2835,
+     "title": "玩家预测",
+     "content": "你觉得哪部作品可能会获奖？",
+     "href": "",
+     "img": "https://image.gcores.com/6c9f1f60bfcec2d1fe09a9454f2734ed-875-500.webp"
+    },
+    {
+     "at": 3003,
+     "title": "用户画像",
+     "content": "V社应该也需要这些数据。",
+     "href": "",
+     "img": "https://image.gcores.com/8856c296ccd745b84892cbef2fec6a07-1920-1080.jpg"
+    },
+    {
+     "at": 3017,
+     "title": "翻车现场",
+     "content": "PlayStation 官方账号曾发起了一项玩家投票，号召全球玩家选出 “PlayStation 历史上最伟大的游戏”，结果票选出来的前十名，几乎都是近几年发售的 PS4/PS5 作品。",
+     "href": "",
+     "img": "https://image.gcores.com/44952fe138ad3c09fd3ea3abc568746f-1920-1080.webp"
+    },
+    {
+     "at": 3127,
+     "title": "黑五折扣",
+     "content": "2026 年黑色星期五促销已在各大游戏平台陆续开启。",
+     "href": "",
+     "img": "https://image.gcores.com/554e2c86dd6d8329c8283fd3e621fab1-953-439.webp"
+    },
+    {
+     "at": 3207,
+     "title": "万代南梦宫",
+     "content": "万代南梦宫娱乐宣布，STEAM平台的黑色星期五特卖活动已于本日2026年11月24日至12月8日之间展开，期间购买指定游戏折扣最低1折起。\n\n本次迎来首次特价的游戏作品为8折优惠的《空战奇兵8 希孚之翼》豪华版，以及《黎明行者之血》标准版。",
+     "href": "https://www.gcores.com/articles/222715",
+     "img": "https://image.gcores.com/9eb898fa5ab9831e3ae65343981bcb67-1525-855.webp"
+    },
+    {
+     "at": 3237,
+     "title": "EVO Japan 2027",
+     "content": "EVO Japan 2027 将于 2027 年 4 月 29 日至 5 月 1 日 在日本东京国际展示场（Tokyo Big Sight）举办，门票与选手报名将于 2026 年 12 月 4 日 正式开启。",
+     "href": "",
+     "img": "https://image.gcores.com/3c478cf5dc6065b3b2363a4a5a506111-597-335.jpg"
+    },
+    {
+     "at": 3296,
+     "title": "《漫威斗魂》",
+     "content": "由 PlayStation Studios、亚克系统（Arc System Works）与漫威游戏联合开发的 4v4 团队格斗游戏，已于 2026 年 8 月 6 日登陆 PS5 和 PC 平台。",
+     "href": "",
+     "img": "https://image.gcores.com/b21d4034afbdaedb270e3b9934cf92a5-616-353.jpg"
+    },
+    {
+     "at": 3364,
+     "title": "《街霸6》",
+     "content": "《街霸6》为招揽格斗游戏新人做了相当深入与多元化的尝试与努力。",
+     "href": "",
+     "img": "https://image.gcores.com/00982aa07f3f0c0d448158daf76bfe51-554-554.jpg"
+    },
+    {
+     "at": 3419,
+     "title": "《英雄连3》",
+     "content": "《英雄连3》最新剧情战役 DLC“火炬行动”已于 2026 年 11 月 25 日 登陆 PC 平台，国区售价为 82 元。",
+     "href": "",
+     "img": "https://image.gcores.com/472ccd47b71c9793f16c88ffc7f62b88-1560-878.avif"
+    },
+    {
+     "at": 3471,
+     "title": "《战锤40K》",
+     "content": "Deep Silver与KING Art Games在Steam免费推出了《战争黎明》系列迄今功能最强大的自定义工具。\n\n通过《战锤40K：战争黎明4》涂装工具试玩版，玩家可以尽情发挥创意，自由定制四大标志性阵营的各类单位，打造独一无二的专属军队。所有涂装作品均可保存、分享，并直接导入将于12月3日发售的完整版游戏中。",
+     "href": "https://www.gcores.com/articles/222820",
+     "img": "https://image.gcores.com/11dbaf1f8ed2e55b39637a2fb3e43198-920-430.webp"
+    },
+    {
+     "at": 3525,
+     "title": "卖力宣发",
+     "content": "《战锤40K：战争黎明4》由 KING Art 开发、Deep Silver 发行，目前处于发售日（12月3日）前夕的高密度宣发期，已登上 Steam 全球热销前列。",
+     "href": "",
+     "img": "https://image.gcores.com/36e95ed41a565903d06b7648cbde94cb-1024-573.png"
+    },
+    {
+     "at": 3564,
+     "title": "社区情绪",
+     "content": "游戏从原定的9月17日延期至12月3日，虽然官方表示是为了打磨品质，但社区普遍对跳票感到谨慎。\n\n部分玩家指出演示中近战多单位动作穿模/异常、寻路与碰撞体积、地图缺乏地形层次感等问题；也有玩家担心士气、掩护、运输等经典机制的调整或删减会影响战术深度。",
+     "href": "",
+     "img": "https://image.gcores.com/abc1bde3827680317ed53244d0563c02-739-415.jpg"
+    },
+    {
+     "at": 3602,
+     "title": "《全面战争》",
+     "content": "《全面战争：幕府将军2 完全版》于 2026年10月13日 发售，但因上线后重制质量引发大量差评，世嘉与 Creative Assembly 已在发售不久后将其从 Steam 下架。",
+     "href": "",
+     "img": "https://image.gcores.com/2921ce818fe6f0861e646c1086b7022c-600-900.jpg"
+    },
+    {
+     "at": 3708,
+     "title": "动视专利",
+     "content": "动视于2026年11月12日公开了一项名为《应用机器学习生成游戏音频的方法及系统》的AI语音专利申请，计划利用玩家语音聊天中的真实反应训练游戏NPC生成更自然的对话与互动。\n\n系统在击杀、阵亡、连续击杀或突然枪声等关键游戏事件前后（例如各约10秒）抓取玩家语音，通过神经网络与大语言模型分析情绪和用词，再由AI生成类似风格的NPC语音。",
+     "href": "",
+     "img": "https://image.gcores.com/025e11021aa5d3386c772e2a50c0ab2d-1920-1080.avif"
+    },
+    {
+     "at": 3738,
+     "title": "语音来源",
+     "content": "专利文件未点名具体游戏，但外界普遍推测与《使命召唤》等多人/合作射击游戏相关；语音来源不仅限于游戏内建语音，还提及了Discord、TeamSpeak等第三方语音工具的时间戳对齐。",
+     "href": "",
+     "img": "https://image.gcores.com/7b4c2fb1aa9698105b175e9c86ac1157-1920-1080.avif"
+    },
+    {
+     "at": 3781,
+     "title": "预期效果",
+     "content": "系统可根据玩家的语言、地区、参与程度和反馈调整输出，甚至支持让AI代替未开麦或选择托管的玩家角色发言。",
+     "href": "",
+     "img": "https://image.gcores.com/663b8428d0fbbc952c6aa4f9402ee7ac-1200-675.jpg"
+    },
+    {
+     "at": 3806,
+     "title": "社区争论",
+     "content": "收集第三方语音软件聊天记录引发了社区对隐私边界与授权的争议，同时AI内容过滤机制能否彻底拦截辱骂或违规言论也受到质疑。",
+     "href": "",
+     "img": "https://image.gcores.com/8a74751d73f208a2ab2ff14a6796cf06-1417-617.webp"
+    },
+    {
+     "at": 3843,
+     "title": "《杀戮尖塔2》",
+     "content": "2026年11月24日，某研究团队发表了针对《杀戮尖塔2》的专家级 AI 论文《AlphaDefect》，该 AI 在游戏最高难度进阶 10下取得了最高 80% 的通关胜率。",
+     "href": "",
+     "img": "https://image.gcores.com/8c38a5ef00cb294321e9d78b787d0c43-1536-864.webp"
+    },
+    {
+     "at": 3973,
+     "title": "困难总比办法多",
+     "content": "道高一尺，魔高一丈。",
+     "href": "",
+     "img": "https://image.gcores.com/75ff59297d988275aa553450202fcae5-304-267.png"
+    },
+    {
+     "at": 4031,
+     "title": "在线游戏",
+     "content": "总不能因噎废食，玩家还是有在游戏中社交的需求的。",
+     "href": "",
+     "img": "https://image.gcores.com/e60a6e8e0fdfacc3ba2eab3ca5fc7c57-720-430.webp"
+    },
+    {
+     "at": 4115,
+     "title": "托管",
+     "content": "厂商不要再做所谓日常「玩法」了，很无聊！",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4139,
+     "title": "两头堵",
+     "content": "懂你意思，弱保软。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4179,
+     "title": "龙王归来",
+     "content": "黄仁勋看似回归英伟达拿回大结果，实际上已经:\n1.社保断缴数日，失去硅谷购房资格\n2.工龄重新计算，年假只剩5天\n3.简历出现空窗期，无法解释GAP原因\n4.错过年底绩效考核，年终奖只能按比例折算\n5.被移出嫡系核心圈子，晋升路径阻塞\n6.年龄超过35岁且频繁更换工作，背调存在隐患",
+     "href": "",
+     "img": "https://image.gcores.com/61a1f1ecc97eec2736133a6ffaef2555-1000-667.webp"
+    },
+    {
+     "at": 4263,
+     "title": "《魔兽：无限》",
+     "content": "管理层透露，《魔兽世界：无限》表现超出公司预期，重启开服以来同时在线人数和活跃用户均达到新高。\n\n《炉石传说》在上个月周年庆期间表现突出，活跃用户快速攀升至年内最高水平，并带动新版本通行证销售。《守望先锋》在十月新赛季取得中国重启以来最佳表现，人气仍处于高位。",
+     "href": "",
+     "img": "https://image.gcores.com/d273e749b0e94311206e540637a659d3-1920-1080.webp"
+    },
+    {
+     "at": 4428,
+     "title": "暴白",
+     "content": "能津津有味地关注这么多年暴雪，还说自己不是暴白。",
+     "href": "",
+     "img": "https://image.gcores.com/26966be0fc0974b797dcb9a497890dae-1085-835.jpg"
+    },
+    {
+     "at": 4489,
+     "title": "《复仇者联盟5》",
+     "content": "《复仇者联盟5：毁灭日》公布终极预告。影片由罗素兄弟执导，中国内地定档12月16日上映，北美则于12月18日上映。",
+     "href": "https://www.gcores.com/articles/222687",
+     "img": "https://image.gcores.com/ff5ce951b97785505d2de90dd5480216-829-466.webp"
+    },
+    {
+     "at": 4538,
+     "title": "《神奇4侠》",
+     "content": "漫威影业收回版权后重启的《神奇4侠：初露锋芒》被视为漫威高层调整策略、开启第六阶段的重点作品，但无论是商业回报还是全球观众反响，均未达到预期。",
+     "href": "",
+     "img": "https://image.gcores.com/0263decf0836182cc0a37f2783db6371-399-501.jpg"
+    },
+    {
+     "at": 4627,
+     "title": "《尚气》",
+     "content": "2021年上映的美国超级英雄电影，改编自漫威漫画旗下的超级英雄角色尚气。为漫威电影宇宙的第25部电影作品，属于漫威电影宇宙第四阶段。\n\n本片由德斯汀·丹尼尔·克里顿执导并编剧，大卫·卡拉汉和安德鲁·兰哈姆共同撰写剧本，并由刘思慕、奥卡菲娜、张梦儿、陈法拉、弗罗里安·穆特鲁、黄凯旋、元华、杨紫琼、本·金斯利和梁朝伟主演。",
+     "href": "",
+     "img": "https://image.gcores.com/1de62ade2ff8263a6d927cca9439940c-259-383.jpg"
+    },
+    {
+     "at": 4728,
+     "title": "《死侍与金刚狼》",
+     "content": "肖恩·利维执导，瑞安·雷诺兹与休·杰克曼主演，于2024年7月26日上映。\n\n韦德·威尔逊因10005宇宙的“锚定之人”金刚狼罗根逝世导致时间线恶化，被时间变异管理局（TVA）带走。为拯救亲友与所在宇宙，他与另一条时间线的金刚狼联手，在“虚空”对抗反派卡桑德拉·诺瓦。",
+     "href": "",
+     "img": "https://image.gcores.com/216e94eec0c4840ddb7f14f5c521d6c5-250-373.jpg"
+    },
+    {
+     "at": 4755,
+     "title": "《幻视任务》",
+     "content": "漫威影业出品的科幻超级英雄剧集，属于漫威电影宇宙第六阶段，全剧共8集，于2026年10月13日在 Disney+ 首播，11月10日完结。\n\n本剧由特里·马塔拉斯担任剧集主管；保罗·贝坦尼饰演幻视，詹姆斯·斯派德饰演奥创，鲁阿里德·莫利卡饰演汤米。",
+     "href": "",
+     "img": "https://image.gcores.com/eeaa87dfadf3bb681585fe4d2bdce37b-550-815.jpg"
+    },
+    {
+     "at": 4912,
+     "title": "边玩边看",
+     "content": "这个配上这个，体验刚刚好。",
+     "href": "",
+     "img": "https://image.gcores.com/5b9e28bacde9e593f668de051f63dea3-600-338.webp"
+    },
+    {
+     "at": 4970,
+     "title": "红毯票",
+     "content": "《复仇者联盟5》上海影迷盛典内场红毯票已于11月21日开抢当日售罄，活动定于2026年12月10日在上海浦发银行东方体育中心举行。",
+     "href": "",
+     "img": "https://image.gcores.com/3e1904d233a3fb8870a57974eafeddfa-720-936.jpg"
+    },
+    {
+     "at": 4988,
+     "title": "MJ宇宙",
+     "content": "近期抖音上的热门搞笑整活与AI二创系列内容，主打超级英雄（如灭霸、钢铁侠、火箭浣熊、祖国人等）穿越校园、宿舍、末日及各类综艺日常的脑洞短剧。",
+     "href": "",
+     "img": "https://image.gcores.com/635009cc222c06e2571cb5d1fd3615ae-960-877.webp"
+    },
+    {
+     "at": 5040,
+     "title": "《美国队长4》",
+     "content": "2025年2月14日上映的漫威电影宇宙第35部电影，由朱利叶斯·约拿执导，安东尼·麦凯与哈里森·福特主演。\n\n影片讲述山姆·威尔逊在接任美国队长后，与新当选美国总统的撒迪厄斯·罗斯会面，随后卷入国际危机并调查背后阴谋。",
+     "href": "",
+     "img": "https://image.gcores.com/25c55581be2ac2e330c2a580c02d3882-1080-1350.jpg"
+    },
+    {
+     "at": 5116,
+     "title": "《秘密入侵》",
+     "content": "前神盾局局长尼克·弗瑞（塞缪尔·L·杰克逊 饰）重返地球，联合特工玛丽亚·希尔与塔洛斯，阻止变形外星种族“史克鲁尔人”激进派系渗透地球高层并挑起世界大战的阴谋。",
+     "href": "",
+     "img": "https://image.gcores.com/ed27b65aaa3c3263781f98fcae37515f-367-544.jpg"
+    },
+    {
+     "at": 5233,
+     "title": "TGA 2026",
+     "content": "届时也欢迎各位听众朋友来核电波直播间与我们一起收看TGA 2026颁奖典礼。",
+     "href": "",
+     "img": "https://image.gcores.com/b5354852ea1e9ce128fb4286a2acd851-1024-576.webp"
+    },
+    {
+     "at": 5255,
+     "title": "期待游戏",
+     "content": "你期待在TGA现场看到哪些游戏的新消息？",
+     "href": "",
+     "img": "https://image.gcores.com/5ba76ad72a3ffb8dbe7356e1bb35a5e2-875-492.webp"
+    },
+    {
+     "at": 5332,
+     "title": "《巫师4》",
+     "content": "《巫师4》目前计划于 2028 年发售，登陆 PC、PS5 及 Xbox Series X|S。",
+     "href": "",
+     "img": "https://image.gcores.com/ec94259a8adce8ccd13af97a4dc50031-1200-675.webp"
+    },
+    {
+     "at": 5348,
+     "title": "《神鬼寓言》",
+     "content": "开放世界动作角色扮演游戏新作《神鬼寓言》将于 2027 年 2 月 23 日 正式发售。",
+     "href": "",
+     "img": "https://image.gcores.com/721c669cef326ad9fa79d1db187008d8-1440-2160.jpg"
+    },
+    {
+     "at": 5396,
+     "title": "顽皮狗新作",
+     "content": "自顽皮狗于2024年底公布科幻新作《星际：异端先知》以来，官方一直保持沉默。近日，工作室负责人尼尔·德鲁克曼在接受采访时终于透露了该作的最新开发进展。\n\n在参加2026年Comic Creators Block Party活动接受Patton Oswalt采访时，德鲁克曼被问及这款新IP的进展。尽管他依然严守口风，拒绝透露具体的剧情信息，但他明确表示：“我们目前处于制作的最后阶段，游戏已经可以完全游玩了。我们正在对其进行细化和打磨，我迫不及待想把它展示给世界。”",
+     "href": "",
+     "img": "https://image.gcores.com/6fb20bf7618c71142fe34a361790ad1e-550-309.jpg"
+    },
+    {
+     "at": 5434,
+     "title": "国产单机游戏",
+     "content": "《归唐》《湮灭之潮》《抵抗者》均尚未公布确切的官方发售日期。",
+     "href": "",
+     "img": "https://image.gcores.com/db2cd2e9c706184b13b4f4d8810dd965-755-406.jpg"
+    },
+    {
+     "at": 5465,
+     "title": "《巅峰守卫》",
+     "content": "由《Apex 英雄》《泰坦陨落》原班核心老兵组建的团队 Wildlight Entertainment 开发的免费 PvP 第一人称射击新作。\n\n游戏于 2026 年 1 月底正式上线，但随后运营表现不佳，在上线约 37 天后宣布停运，并于 2026 年 3 月 12 日 正式关闭服务器（总计运营约 45 天）。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 5495,
+     "title": "《代号维罗妮卡》",
+     "content": "据爆料人 Dusk Golem 透露，《生化危机：代号维罗妮卡》重制版原计划在 2027 年初推出，后调整至第二季度，目前内部档期已推迟至 2027 年秋季。",
+     "href": "",
+     "img": "https://image.gcores.com/69d1a2305fe60f5b04b5478fe2ba174f-1920-1080.jpg"
+    },
+    {
+     "at": 5514,
+     "title": "TGA播片",
+     "content": "据外媒 Kotaku 等渠道披露的业内消息，TGA 播片价格按时长和时段浮动，整体门槛较高。部分与奖项提名、平台合作或特定宣发合作相关的展示，具体条件与成本可能因合作形式而异。",
+     "href": "",
+     "img": "https://image.gcores.com/e9132f98ef13f2c5b3dd778cc813c92f-875-1094.webp"
+    },
+    {
+     "at": 5621,
+     "title": "《OD》",
+     "content": "小岛秀夫目前正在推进的主要新作《OD - KNOCK》于2026年10月底公开了全新视觉图，配文“献给所有玩家与尖叫者”。\n\n小岛秀夫表示本作将保持神秘、低调开发，不会像过去那样频繁放出预告，具体发售日尚未公布。",
+     "href": "",
+     "img": "https://image.gcores.com/1b71a6f6cd8bb56caf38e9cd52efc3ce-550-550.jpg"
+    },
+    {
+     "at": 5715,
+     "title": "《黄昏血族》",
+     "content": "《The Duskbloods》现已由原定的 2026 年延期至 2027 年发售。",
+     "href": "",
+     "img": "https://image.gcores.com/57f21164dd75fa7d4aa6e812a98899da-1280-720.jpg"
+    },
+    {
+     "at": 5756,
+     "title": "角川",
+     "content": "2026年5月至6月期间，角川集团的第一大股东（总部位于香港的激进投资机构 Oasis Management）对现任社长兼CEO夏野刚发起了罢免提案，但该提案已在6月24日的年度股东大会上被正式否决，夏野刚顺利连任。\n\nOasis 要求罢免的核心理由是他们认为夏野刚自2021年上任以来，盈利能力暴跌、未能充分变现核心IP、内容策略与投资失误，以及内部治理缺陷。",
+     "href": "",
+     "img": "https://image.gcores.com/7ccd4a491699d4a1db1c65f521c7a61c-400-400.jpg"
+    },
+    {
+     "at": 5861,
+     "title": "《上古卷轴6》",
+     "content": "2026年11月初，Bethesda 正式公布了《上古卷轴6》的副标题为《哨兵》，距2018年首支预告发布已过去8年4个月。",
+     "href": "",
+     "img": "https://image.gcores.com/c681ec9f715d304cefa70ff2571c06d1-739-415.jpg"
+    },
+    {
+     "at": 5893,
+     "title": "《2077》续作",
+     "content": "CD Projekt RED在最新财报电话会议上确认，《赛博朋克2077》续作距离正式亮相仍有较长时间。公司战略与投资者关系副总裁Karolina Gnaś表示，项目目前进展“良好”，团队对开发过程感到满意，但现在还太早，无法给出全面开发阶段的具体时间和计划。",
+     "href": "",
+     "img": "https://image.gcores.com/e8b3158f3901307e599a9120be0a6382-550-310.jpg"
+    },
+    {
+     "at": 5963,
+     "title": "黑曜石",
+     "content": "微软于当地时间 9 月 22 日宣布对旗下游戏工作室进行新一轮架构调整，其中，黑曜石工作室被纳入贝塞斯达体系。",
+     "href": "",
+     "img": "https://image.gcores.com/15c0993759f8da48b15a87d3d5094b65-640-360.jpg"
+    },
+    {
+     "at": 6009,
+     "title": "下周再见",
+     "content": "感谢各位听众朋友收听核周报，我们下周再见！\n\n结尾播放的音乐是来自 近藤真彦 的《夕焼けの歌》。",
+     "href": "https://music.163.com/#/song?id=22815818",
+     "img": "https://image.gcores.com/381d97149ab56a81978cf1d6edd5d563-400-400.png"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 96962052,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/222590.json"
+  },
   "222863": {
    "id": "222863",
    "guid": "gcores-radio-222863",
@@ -19,8 +717,8 @@
    ],
    "media_id": "23467",
    "timelines": [],
-   "tl_checked": 1,
    "length": 92867306,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "222591": {
@@ -41267,374 +41965,6 @@
    "length": 83201999,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/217528.json"
-  },
-  "217527": {
-   "id": "217527",
-   "guid": "gcores-radio-217527",
-   "title": "金蝉脱壳！核周报 8.1",
-   "category_raw": "Gadio News",
-   "category": "Gadio News",
-   "published_at": "2026-08-01T23:00:00+08:00",
-   "duration": 3402,
-   "audio": "https://alioss.gcores.com/uploads/audio/a0c6530b-b744-4928-a223-1681129822e1.mp3",
-   "page_url": "https://www.gcores.com/radios/217527",
-   "image": "https://image.gcores.com/000120f30a75cae84e2286a045e53e30-1600-900.png",
-   "summary": "本期核周报介绍了《龙与地下城》与《魔兽世界》、《绝地遣兵2》与《战锤40k》的联动消息，以及505 Games携手原主创夏思源官宣《无常》续作计划，并提到暴造“摊开玩”独立游戏市集正在售票。",
-   "content_html": "<p>本期时间轴制作：佟和</p>\n<p>本周DND公布了和《魔兽世界》联动的新消息；《绝地遣兵2》公布了与《战锤40k》联动的新消息；505 games 携手原主创夏思源官宣《无常》续作计划…​</p>\n<p>*Booom 暴造“摊开玩”游戏市集正在火热售票中*​<br/>「摊开玩」独立游戏市集，现已开票！8月15-16日，来畅玩70+款精品独立游戏吧~ ​</p>\n<p>购票链接：<a href=\"https://www.gcores.com/articles/217359\">https://www.gcores.com/articles/217359</a></p>",
-   "participants": [
-    "说书人Jerry",
-    "柏亚舟",
-    "搞搞就是hustle的意思"
-   ],
-   "media_id": "22394",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "Gadio News",
-     "content": "汇聚一周游戏资讯，聚焦热门玩家话题，欢迎收听核周报！\n\n开场播放的音乐是来自 AJR 的《Burn the House Down》。",
-     "href": "https://music.163.com/#/song?id=545655045",
-     "img": "https://image.gcores.com/cdced16242e43612a483d48c88aa47bc-1400-1400.jpg"
-    },
-    {
-     "at": 60,
-     "title": "核周报",
-     "content": "欢迎各位听众朋友收听核周报，本期节目由 CJ 留守三人组 Jerry、柏亚舟 以及 搞搞主持。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 100,
-     "title": "「摊开玩」独立游戏市集",
-     "content": "「摊开玩」独立游戏市集正式开票啦~！\n\n市集时间：\n2026 年 8 月 15 日（周六）11:00 - 18:00（17:00停止入场）\n2026 年 8 月 16 日（周日）11:00 - 18:00（17:00停止入场）\n\n市集地点：\n北京市朝阳区东进国际中心 B1 下沉广场",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/59acd718c689c95e1e54ea16f81fab62-1600-750.webp"
-    },
-    {
-     "at": 113,
-     "title": "更多游戏",
-     "content": "在去年的基础上，我们扩大了市集场地面积，增加了游戏容量，用更多的游戏来迎接更广大的游戏玩家~",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/2dc188093c089e7923288500ae5f5b86-875-1167.webp"
-    },
-    {
-     "at": 127,
-     "title": "现场玩法",
-     "content": "在入场时，我们会向每位观众发放“布灵布灵”、“呱唧呱唧”、和“咕咕咕咕”等投票贴纸。\n也邀请大家在试玩游戏之后，用手上的投票贴纸，共同评出 5 款人气奖项！ \n\n「恁牛全场奖」\n「令人拍手叫好的游戏玩法」\n「令人眼前一亮的游戏美术」\n「深入人心的剧情与体验」\n「最不想让它咕咕咕的游戏」\n\n奖项名称直截了当，选出你直觉最符合描述的那些游戏吧！\n谁将成为现场人气王？由你来决定~",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/df62b63f1b126fcd6e294e52563814de-875-1167.webp"
-    },
-    {
-     "at": 135,
-     "title": "路演舞台",
-     "content": "在玩到喜欢的游戏DEMO后，你是否也希望它能早日上线，尽快玩到正式版？\n然而，从游戏DEMO到正式上线，还有很长的一段路要走……\n\n「游戏路演日」正是为寻求商业化的独立游戏提供展示自己的舞台，助力他们寻找投资、发行、和各种支持资源，走完从游戏DEMO到上线的完整旅程。\n来「游戏路演日」，看看这些游戏如何规划自己的商业化道路吧~",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/bdaa64a6545dc9aaaa715e5c26ea16c8-875-1167.webp"
-    },
-    {
-     "at": 160,
-     "title": "暴造广告位",
-     "content": "你是否有组队/招募的需求，却不知道如何认识新的开发者伙伴？ \n你是否希望自己的游戏信息被更多人看到？\n我们将在市集现场为大家提供展示位，供大家展示自己希望呈现的信息~ \n\n你可以在 0 元广告位尽情发挥创造力，吸引大家的眼球！\n也可以来到“广告位”逛逛，看看大家发布的“广告”中，有没有你感兴趣的内容！",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/790f3bf6b1cb880b3c88e284f25231a5-875-1167.webp"
-    },
-    {
-     "at": 226,
-     "title": "线上购票",
-     "content": "因场地有限，为了保障到场的玩家朋友的良好体验，本次「摊开玩」独立游戏市集的门票将以线上电子票的形式在机核商城独家贩售。线上电子票售罄后，将不进行现场售票。\n\n欢迎感兴趣的朋友点击时间轴链接浏览活动详情页，进入机核商城专属页面，并通过机核 APP 购票。",
-     "href": "https://www.gcores.com/articles/217359",
-     "img": "https://image.gcores.com/15fe4dd856447a62bd3b6b8d11da5a76-875-1167.webp"
-    },
-    {
-     "at": 244,
-     "title": "《黄油猫》",
-     "content": "由 Team Woll 开发、GCORES PUBLISHING 发行的猫咪永动机解谜游戏《黄油猫》，现已正式登陆 iOS 与 Android 平台。\n\n移动版采用免费下载体验 + 一次性买断模式，定价 18 元，首发两周限时 12 元。无广告、无内购、无体力限制，让更多玩家能够轻松体验这场颠覆物理法则的冒险。",
-     "href": "https://www.gcores.com/articles/217731",
-     "img": "https://image.gcores.com/982b4b0ebbf7a34ee60b339ba90682ee-1920-1080.webp"
-    },
-    {
-     "at": 321,
-     "title": "Steam六折",
-     "content": "与此同时，游戏 PC 版也将同步登陆蒸汽平台，并在 Steam 与蒸汽平台开启首次 6 折新史低优惠。无论是在电脑还是手机，都欢迎大家加入猫咪与吐司的永动式冒险。",
-     "href": "https://www.gcores.com/articles/217731",
-     "img": "https://image.gcores.com/e3051e3406f0f73a0a721042b9c818f6-875-492.webp"
-    },
-    {
-     "at": 353,
-     "title": "《最终幻想14》",
-     "content": "Square Enix 于日前宣布，《最终幻想14》将于 8 月 14 日登陆 NS2。 新手版定价 19.99 美元、完整版预购价 41.99 美元，完整典藏版预购价 97.99 美元。为了测试游戏体验并确保服务器稳定，游戏发售首月将免收订阅费。",
-     "href": "https://www.gcores.com/articles/217581",
-     "img": "https://image.gcores.com/5a48f47be91ee2cedf58821c3ab64abd-759-404.webp"
-    },
-    {
-     "at": 431,
-     "title": "国服同步",
-     "content": "《最终幻想14》国服已从 2026 年 9 月 16 日（7.4 版本）开始正式实现与国际服的全球实时同步更新。",
-     "href": "",
-     "img": "https://image.gcores.com/812b5d55161453a5d845f12982658495-1280-720.jpg"
-    },
-    {
-     "at": 514,
-     "title": "掌机平台",
-     "content": "拓宽游戏场景。",
-     "href": "",
-     "img": "https://image.gcores.com/c44e7d49b0b7d66a86f26d44b74b04a9-1920-1080.jpg"
-    },
-    {
-     "at": 541,
-     "title": "手柄操作",
-     "content": "未来 8.0 版本全职业重做后，各职业技能数量将精简至约16个，进一步利好手柄玩家。",
-     "href": "",
-     "img": "https://image.gcores.com/70cb8c9c4166798263817f82ff847511-739-415.jpg"
-    },
-    {
-     "at": 644,
-     "title": "《战神：劳菲》",
-     "content": "索尼互动娱乐宣布，《战神：劳菲》将于2027年2月16日在PS5发售。\n\n本作中，玩家将扮演奎托斯的第二任妻子、阿特柔斯的母亲劳菲（菲）。 死亡本该是终点，但对于奎托斯骁勇善战的妻子菲来说，全新冒险才正要开始。",
-     "href": "https://www.gcores.com/articles/217560",
-     "img": "https://image.gcores.com/c19e6f53e18167791ad79a2b19c24dd1-800-450.webp"
-    },
-    {
-     "at": 737,
-     "title": "代入感",
-     "content": "奎托斯的动作风格还是太粗犷了。",
-     "href": "",
-     "img": "https://image.gcores.com/5da735b4d5a8e3decaffe9f0ad7f62c6-249-401.png"
-    },
-    {
-     "at": 833,
-     "title": "平行叙事",
-     "content": "菲在死亡后，意外在异地苏醒。她发现，那些为了让奎托斯与阿特柔斯在她离去后仍能平安无事的安排，如今正岌岌可危。\n\n为了拯救挚爱，菲必须在众神的死后世界「万时界」中杀出一条血路。在这片充斥着危险魔法的土地上，来自各大神话的无情神祇正在争夺权力。",
-     "href": "https://www.gcores.com/articles/217560",
-     "img": "https://image.gcores.com/1041282f20d6a5eac3b3903375ff0fe0-741-414.jpg"
-    },
-    {
-     "at": 962,
-     "title": "美术风格",
-     "content": "从宣传片中可以看出，本作的美术风格相较前两作有较大变化。",
-     "href": "",
-     "img": "https://image.gcores.com/81f7d88374e870168f73e8d620bf8f4a-739-415.jpg"
-    },
-    {
-     "at": 1021,
-     "title": "《疯狂出租车》",
-     "content": "世嘉旗下《疯狂出租车：极速环游》现已开启多人封闭网络测试注册。玩家可在 8 月 31 日前报名参加于 9 月 11 日至 9 月 13 日进行的测试，Xbox Series X|S 、PlayStation 5 以及 Steam 平台均可体验。",
-     "href": "https://www.gcores.com/articles/215572",
-     "img": "https://image.gcores.com/d2a77dc0859bf735c9b080c64da68a5e-920-430.webp"
-    },
-    {
-     "at": 1100,
-     "title": "多人测试",
-     "content": "据悉，本次测试仅开放多人内容，单人模式与剧情模式暂不开放。",
-     "href": "https://www.gcores.com/articles/215572",
-     "img": "https://image.gcores.com/b962264e8e306fc883bc2b78bb475722-3840-2160.avif"
-    },
-    {
-     "at": 1212,
-     "title": "多人玩法",
-     "content": "玩家可以通过 2 张地图、6 辆赛车和 4 名角色体验乐趣多多的多人玩法，包括最多 6 人同场竞技的载客赛，以及分队对抗的警察与出租车。",
-     "href": "https://www.gcores.com/articles/215572",
-     "img": "https://image.gcores.com/a01f1bd874f590e3be685a0426acd0f7-596-335.jpg"
-    },
-    {
-     "at": 1235,
-     "title": "《绝地潜兵2》联动",
-     "content": "在上海东方明珠塔顶举办的绝地潜兵中国社区聚会上，箭头组宣布《绝地潜兵2》及《战锤40k》联动传奇战争债券将于 8 月 12 日实装。\n\n官方表示，在这场史诗级的联动中，孤注一掷，击溃超级地球的叛变之敌。手握强力的武器，身披坚不可摧的护甲，无需顾虑交战距离、视线，更不必在意目标生还的概率，为自由浴血奋战！",
-     "href": "https://www.gcores.com/articles/217798",
-     "img": "https://image.gcores.com/aef61a4de977c4296293b8c58f9cd0b8-875-1167.webp"
-    },
-    {
-     "at": 1316,
-     "title": "超级上海保卫战",
-     "content": "2025年5月，游戏《绝地潜兵2》更新了名为“民主之心”的大型活动。剧情设定为外星势力“光能族”入侵超级地球，玩家需要在全球7座超级城市（原型对应现实中的纽约、上海、斯德哥尔摩等）进行防御战。\n\n按照开发商“箭头社”的原定剧本，除了其总部所在地瑞典斯德哥尔摩（荣都）外，其他城市都应相继沦陷，以此推动剧情。活动开始后，布宜诺斯艾利斯、耶路撒冷等城市迅速失守。\n\n上海（仰齐滨）作为最早开启战斗的城市之一，遭到了极其猛烈的进攻。由于历史原因（淞沪会战），中国玩家表现出了极强的抵抗意志，誓死不降。在面临官方暗中加强敌人兵力、削减玩家补给等“恶意操作”下，中国玩家不仅守住了阵地，还自发制作宣传图和檄文号召抵抗。\n\n中国玩家的顽强抵抗感动了全球玩家。美国、欧洲等地的玩家自发组成“国际纵队”，甚至在本国城市（如纽约）面临沦陷危机时，选择了战略性放弃纽约，将全部兵力调往上海支援。\n\n在最后阶段，全球玩家齐聚上海，与光能族展开了惨烈的决战，玩家阵亡数以亿计，被称为“赛博淞沪会战”。在舆论和玩家数据的压力下，官方最终于2025年5月30日宣布：荣都与自战斗开始便屹立不倒的城市仰齐浜成功击溃光能者舰队。",
-     "href": "",
-     "img": "https://image.gcores.com/5674be498a5fd4eea2e6fb6f285c964c-875-656.webp"
-    },
-    {
-     "at": 1383,
-     "title": "《星际战士2》",
-     "content": "《战锤40K：星际战士2》\"对决\"更新现已正式上线，为游戏第二年的内容更新画下史诗般的句点！\n\n14.0版本补丁带来了两张全新PvP地图、一名全新的千子军团终局级敌人、全新英雄武器与护甲部件，以及第二赛季季票最后两款外观DLC。",
-     "href": "https://www.gcores.com/articles/217735",
-     "img": "https://image.gcores.com/579161423c05b1e064969923cf9f4fa2-800-450.webp"
-    },
-    {
-     "at": 1425,
-     "title": "终局级敌人",
-     "content": "PvE内容同样迎来更高挑战，全新终局级敌人——千子军团圣甲虫秘教终结者巫师正式登场。玩家将在所有混沌主题行动以及围攻模式中遭遇这位强大的敌人。",
-     "href": "https://www.gcores.com/articles/217735",
-     "img": "https://image.gcores.com/754eefec0e65717ce2802bbedd518cc9-875-492.webp"
-    },
-    {
-     "at": 1485,
-     "title": "技术军士",
-     "content": "作为机械教的战场工程师，技术军士在游戏中定位为控制与支援型角色，配备标志性的“欧姆尼赛亚斧”，其沉重的挥砍可有效压制虫群并掌控战场节奏。该职业还拥有独特的装备交互能力，可在PvE行动模式中修复友方炮塔。",
-     "href": "",
-     "img": "https://image.gcores.com/7fa2b9afe367f997f3c249d4b509495c-1080-607.jpg"
-    },
-    {
-     "at": 1520,
-     "title": "DND联动",
-     "content": "威世智与暴雪于2026年7月30日在Gen Con桌游展上公布了《魔兽世界》与《龙与地下城》的联动消息。\n\n联动产品《D&D: World of Warcraft》将于2026年11月17日全球发售，基于D&D第五版规则深度适配艾泽拉斯世界观，并附带《魔兽世界》正式服游戏内奖励。",
-     "href": "",
-     "img": "https://image.gcores.com/afd6f78683db8758250f2e538abe8bf8-1000-1147.jpg"
-    },
-    {
-     "at": 1581,
-     "title": "赛季制更新",
-     "content": "《龙与地下城》（D&D）自2026年4月起正式采用“赛季制”，将每年内容发布划分为4个主题赛季，每季持续3个月。\n\n这一模式的核心变化在于从零散的新书发布转向系统化的年度内容规划。",
-     "href": "",
-     "img": "https://image.gcores.com/d279c2f62d6ba770d77a764384528549-1847-993.jpg"
-    },
-    {
-     "at": 1683,
-     "title": "本地化",
-     "content": "所有赛季核心规则书（如《鸦阁：内在之惧》《奥术解放》）、模组及D&D Beyond数字内容仅发布英文版，威世智明确表示“未来很长一段时间内不会推出官方中文版”。",
-     "href": "",
-     "img": "https://image.gcores.com/29e413b9991de488b37b8174d5e7673c-849-587.webp"
-    },
-    {
-     "at": 1787,
-     "title": "《无常》新作",
-     "content": "Digital Bros 集团于 2026 年 4 月完成《无常》相关知识产权收购后，505 Games 与成都递归海豚科技有限公司（由夏思源创立的中国游戏开发工作室）联合宣布双方已就《无常》系列新篇章达成开发与发行合作协议。",
-     "href": "https://www.gcores.com/articles/217719",
-     "img": "https://image.gcores.com/3f63e56f384cac9df6f252970ed7b5d5-690-387.webp"
-    },
-    {
-     "at": 1939,
-     "title": "游戏争议",
-     "content": "发售初期，因优化问题、定价策略、预购错误以及部分玩家指责游戏历史立场、角色设计，一度导致Steam首发好评率一度暴跌至13%。",
-     "href": "",
-     "img": "https://image.gcores.com/c4f797d2629ed81dc7b7e5a023faec7b-2500-1741.webp"
-    },
-    {
-     "at": 2045,
-     "title": "一周年",
-     "content": "《明末：渊虚之羽》正式迎来发售一周年之际，发行商 505 Games 开启周年系列活动，同时公布游戏全球累计游玩玩家突破 500 万。\n\n同时游戏全平台（Steam、Epic、Xbox、PS5）开启史低七折促销，原价 248 元的标准版折后仅 173.6 元。",
-     "href": "",
-     "img": "https://image.gcores.com/ed374699a260242f7bf0dd49dfc1836e-800-451.jpg"
-    },
-    {
-     "at": 2207,
-     "title": "裁员潮",
-     "content": "7 月 30 日，根据 ASGC 的最新预测，2026 年全球游戏行业预计将有超过 1.4 万人被裁员。相比今年 1 月最初预测的 8025 人，这一数字已经上调了 78%。",
-     "href": "",
-     "img": "https://image.gcores.com/7b37bf6049686784e1da439f13f26ed7-600-228.png"
-    },
-    {
-     "at": 2269,
-     "title": "贝塞斯达",
-     "content": "贝塞斯达游戏工作室工会宣布将对贝塞斯达提起最新一轮的法律行动，拟起诉公司在7月17日提前解雇加拿大员工以及持续违反加拿大劳动法的行为。裁员当天，贝塞斯达集中发布了关于《辐射》系列游戏的重磅消息。工会认为，贝塞斯达在大裁员的同日密集发布重磅信息是为了转移注意力。",
-     "href": "",
-     "img": "https://image.gcores.com/b810d7dd2237e750dbf2a9884c90bf93-875-875.webp"
-    },
-    {
-     "at": 2283,
-     "title": "《上古卷轴OL》",
-     "content": "《上古卷轴OL》游戏总监 Nick G 发布长文，介绍宣布大裁员后的游戏计划。\n\n据悉，游戏多项重大内容将推迟至2027年发布，其中包括新试炼猩红草原、U52版本更新及下一轮职业与战斗革新。与此同时，工作室确认有资深成员离职，现任负责人将与老将Josh Henderson共同领导工作室。总监强调，游戏不会停止运营，2026年下半年的内容计划也将照常推进，但部分内容将推迟至2027年发布。",
-     "href": "https://www.gcores.com/articles/217802",
-     "img": "https://image.gcores.com/d96197e1d07496cf209aa465cf764af7-1600-900.webp"
-    },
-    {
-     "at": 2358,
-     "title": "《骑马与砍杀》",
-     "content": "《骑马与砍杀》开发商 TaleWorlds Entertainment 联合创始人 İpek Yavuz 于7月22日去世，终年54岁。\n\nTaleWorlds 在社交媒体发文回顾了 İpek Yavuz 的早期贡献，强调她的热情和远见奠定了这家工作室的基础。",
-     "href": "https://www.gcores.com/articles/217563",
-     "img": "https://image.gcores.com/d7e076cc01d4afe630fade721cdfb171-1024-576.webp"
-    },
-    {
-     "at": 2593,
-     "title": "东野圭吾",
-     "content": "东野圭吾官方账号宣布，东野圭吾先生已于7月23日凌晨因直肠癌逝世，在此谨致哀悼之意，并通报各位。",
-     "href": "https://www.gcores.com/articles/217615",
-     "img": "https://image.gcores.com/97599f4a72d2587fc78cda4d8909eac6-1600-778.webp"
-    },
-    {
-     "at": 2719,
-     "title": "非推理题材",
-     "content": "东野圭吾的非推理题材代表作包括《变身》《解忧杂货店》《单恋》等。",
-     "href": "",
-     "img": "https://image.gcores.com/f735dfbee049a5b4869871259c7c5745-265-374.jpg"
-    },
-    {
-     "at": 2784,
-     "title": "《假面山庄》",
-     "content": "东野圭吾1995年创作的长篇悬疑小说。假面既指山庄中悬挂的实体假面道具，也象征人物用谎言构建的虚假关系。",
-     "href": "",
-     "img": "https://image.gcores.com/e92c283847f5d8f65123432176588f50-264-378.jpg"
-    },
-    {
-     "at": 2824,
-     "title": "《恶意》",
-     "content": "东野圭吾1996年创作的长篇推理小说，属于“加贺恭一郎系列”的第四部作品。\n\n本作凶手的身份在故事前三分之一就被揭晓，全书真正的悬念是“毫无理由的恶意如何滋生并毁灭他人”。",
-     "href": "",
-     "img": "https://image.gcores.com/008447a183bff3026532f48033c220d5-250-359.jpg"
-    },
-    {
-     "at": 2950,
-     "title": "巧舟",
-     "content": "知名日本游戏制作人巧舟曾在采访中透露他深受西方“黄金时代”推理小说中公平竞争谜题（Fair Play Mystery）的影响。\n\n公平竞争谜题是一种侦探小说流派，其核心特点是作者必须向读者提供与侦探完全相同的线索，让读者有机会在谜底揭晓前凭借逻辑推理出凶手。",
-     "href": "",
-     "img": "https://image.gcores.com/6028008bd2032f236128424a23bc6183-367-544.jpg"
-    },
-    {
-     "at": 3031,
-     "title": "ROG玩家国度",
-     "content": "7月29日（周三） 20:00 ，ROG玩家国度联合机核，在 寰映影城（朝阳合生汇杜比影院店） 举办了电影《蜘蛛侠：崭新之日》观影活动。\n\nROG玩家国度近期已正式官宣，成为索尼影业《蜘蛛侠：崭新之日》在中国大陆地区电脑品类独家联合推广伙伴。作为此次合作的重磅代表产品，也是ROG玩家国度20周年旗舰力作，ROG枪神10 Plus超竞版搭载英特尔® 酷睿™ Ultra 9处理器 290HX Plus，以崭新战力，致敬英雄新章！",
-     "href": "https://www.gcores.com/articles/217135",
-     "img": "https://image.gcores.com/6dd206f5eba56181f44508e44c15100b-1600-900.webp"
-    },
-    {
-     "at": 3089,
-     "title": "观影杂感",
-     "content": "在机组话题 「蜘蛛侠：崭新之日」下分享你的评论、剧情分析或者任何感想，我们将从所有符合要求的分享内容中，随机抽取5名用户，每人送出本次ROG × 蜘蛛侠周边组合一份～",
-     "href": "https://www.gcores.com/topics/677",
-     "img": "https://image.gcores.com/8e6ac499621d989dc083ed9acf9dffef-578-325.webp"
-    },
-    {
-     "at": 3179,
-     "title": "回归主题",
-     "content": "相对来说，本作是一部服务于蜘蛛侠IP的漫威电影，而非一部服务于漫威IP的蜘蛛侠电影。",
-     "href": "",
-     "img": "https://image.gcores.com/e58f3fbc14007a30c8d769a2a8841f58-1080-1350.jpg"
-    },
-    {
-     "at": 3275,
-     "title": "交接",
-     "content": "据gamesradar报道，尽管目前尚未确认他将在短期内告别该角色，但霍兰德表示，团队一直在讨论关于其退出方式的相关计划。他在《Happy Sad Confused》播客中表示，早在《蜘蛛侠：英雄无归》杀青后便开始酝酿这一计划。“我们已经铺好了路线，虽然肯定会有调整，但我对交接的节点有非常清晰的构想，这让我很兴奋。”",
-     "href": "",
-     "img": "https://image.gcores.com/3d4087d060cdb1792fcc273354ac2eda-1920-1080.jpg"
-    },
-    {
-     "at": 3319,
-     "title": "动画电影",
-     "content": "指于2018年上映的《蜘蛛侠：平行宇宙》与2023年上映的《蜘蛛侠：纵横宇宙》。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3332,
-     "title": "《奥德赛》",
-     "content": "由克里斯托弗·诺兰执导的《奥德赛》将于 8 月 14 日上映。",
-     "href": "",
-     "img": "https://image.gcores.com/56b97104f390cc0b79298df775b8a184-875-1296.webp"
-    },
-    {
-     "at": 3341,
-     "title": "《年会不能停2》",
-     "content": "由董润年执导的《年会不能停》续作将于 8 月 1 日映。",
-     "href": "",
-     "img": "https://image.gcores.com/224100755149bad82f4e8799275c3bd8-266-375.png"
-    },
-    {
-     "at": 3356,
-     "title": "下周再见",
-     "content": "感谢各位听众朋友收听本期核周报，我们下周再见！\n\n结尾播放的音乐是来自 なとり / imase 的《メロドラマ》。",
-     "href": "https://music.163.com/#/song?id=2619759943",
-     "img": "https://image.gcores.com/5e07cce81e2fb045ea8b36bd4340adc2-1417-1417.jpg"
-    }
-   ],
-   "length": 54437630,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/217527.json"
   }
  }
 }

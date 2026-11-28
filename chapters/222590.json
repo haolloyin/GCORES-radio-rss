@@ -1,0 +1,496 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场音乐",
+   "img": "https://image.gcores.com/fe012c9f0b5774ed3a3ba20e5672484a-1200-1200.png"
+  },
+  {
+   "startTime": 39,
+   "title": "Gadio News"
+  },
+  {
+   "startTime": 44,
+   "title": "GPASS冬季特惠",
+   "img": "https://image.gcores.com/da246577a3669e3970eaf5b1bd2f0a59-1600-900.webp",
+   "url": "https://www.gcores.com/articles/222773"
+  },
+  {
+   "startTime": 78,
+   "title": "功能调整",
+   "img": "https://image.gcores.com/7f4a27179c82c68064e9ed89a649fd21-1600-900.webp",
+   "url": "https://www.gcores.com/articles/222773"
+  },
+  {
+   "startTime": 108,
+   "title": "《GTA6》首日销量",
+   "img": "https://image.gcores.com/bae8b7d6cab4b6f15cc3930ad6535c37-720-405.webp"
+  },
+  {
+   "startTime": 153,
+   "title": "索尼数据",
+   "img": "https://image.gcores.com/70e7c07e2b4b79d69f8497476402d20c-720-405.webp"
+  },
+  {
+   "startTime": 244,
+   "title": "修复补丁",
+   "img": "https://image.gcores.com/6bc97d3aab04814d3d70e4b750ce0c37-1152-604.webp"
+  },
+  {
+   "startTime": 317,
+   "title": "CE-108255-1",
+   "img": "https://image.gcores.com/29f0be1af300c92c918d3ea7cff69aec-740-414.jpg"
+  },
+  {
+   "startTime": 361,
+   "title": "主机烧毁",
+   "img": "https://image.gcores.com/4f9c505020c7cd1049d6dbd381906f74-550-733.jpg"
+  },
+  {
+   "startTime": 425,
+   "title": "天气bug",
+   "img": "https://image.gcores.com/2fde6ab199e9d3fdc07cbb0f676bde3c-3840-2160.jpg"
+  },
+  {
+   "startTime": 499,
+   "title": "玩家评分",
+   "img": "https://image.gcores.com/b428860e7eb329e157c90d3191b770a9-875-384.webp"
+  },
+  {
+   "startTime": 543,
+   "title": "社区谣言",
+   "img": "https://image.gcores.com/920542e416a72a76ef6ba4942488c678-406-394.png"
+  },
+  {
+   "startTime": 569,
+   "title": "剧情争议",
+   "img": "https://image.gcores.com/a50816e489a3335288120cf98e06d2ea-1600-900.jpg"
+  },
+  {
+   "startTime": 673,
+   "title": "M站机制",
+   "img": "https://image.gcores.com/6955f4881c8c6599de2152cb50d83a0a-760-444.jpg"
+  },
+  {
+   "startTime": 770,
+   "title": "酸葡萄",
+   "img": "https://image.gcores.com/420c16c7d26c2caa8d8667bf9f4ee22e-550-407.webp"
+  },
+  {
+   "startTime": 824,
+   "title": "社区热点话题",
+   "img": "https://image.gcores.com/9fceab02c18c32242300794aa9a4497b-1280-1600.webp"
+  },
+  {
+   "startTime": 867,
+   "title": "《昭和米国物语》",
+   "img": "https://image.gcores.com/8e2d322553ea384b71041524ff4e8860-920-430.webp",
+   "url": "https://www.gcores.com/articles/222738"
+  },
+  {
+   "startTime": 949,
+   "title": "延期理由",
+   "img": "https://image.gcores.com/fb735332e0e2be4d4c866e59cbd13216-690-389.webp",
+   "url": "https://www.gcores.com/articles/222738"
+  },
+  {
+   "startTime": 1022,
+   "title": "游戏时长",
+   "img": "https://image.gcores.com/48a14fbeb60b52d9f64229e34f6413f5-800-450.webp",
+   "url": "https://www.gcores.com/articles/222738"
+  },
+  {
+   "startTime": 1109,
+   "title": "《Exoprimal》",
+   "img": "https://image.gcores.com/9de51fe6843527f424f1fdb40f40ab9b-1200-630.webp",
+   "url": "https://www.gcores.com/articles/222758"
+  },
+  {
+   "startTime": 1146,
+   "title": "持续运营游戏",
+   "img": "https://image.gcores.com/e92857b2deaa748646c9fbe6ed6f42ff-1000-1047.jpg"
+  },
+  {
+   "startTime": 1183,
+   "title": "《怪物猎人：旅人》",
+   "img": "https://image.gcores.com/17449d4b8823cd7d84b29824d4f18489-1330-748.webp"
+  },
+  {
+   "startTime": 1229,
+   "title": "想得太多",
+   "img": "https://image.gcores.com/b2d05563a942ec0b1ca1a428a10fdb05-554-554.jpg"
+  },
+  {
+   "startTime": 1321,
+   "title": "成本限制",
+   "img": "https://image.gcores.com/139f34d97546022f2321010b6c37bba5-800-450.jpg"
+  },
+  {
+   "startTime": 1369,
+   "title": "捆绑销售",
+   "img": "https://image.gcores.com/8d16334db8254fdff69af64e97372cbd-1024-576.jpg"
+  },
+  {
+   "startTime": 1425,
+   "title": "成本控制",
+   "img": "https://image.gcores.com/02f2bebd0a5f3e758651f698c429380e-258-387.jpg"
+  },
+  {
+   "startTime": 1496,
+   "title": "大投入",
+   "img": "https://image.gcores.com/ab2184c47bccb8439a8a515ca3a3ee5c-1088-612.webp"
+  },
+  {
+   "startTime": 1562,
+   "title": "商业化",
+   "img": "https://image.gcores.com/27ddb7621675ef4d2b58f023b866441c-2560-1440.jpg"
+  },
+  {
+   "startTime": 1663,
+   "title": "草台班子",
+   "img": "https://image.gcores.com/71d5dec05f1a44d0d70786edf4aa54b3-550-309.jpg"
+  },
+  {
+   "startTime": 1784,
+   "title": "《生化危机10》",
+   "img": "https://image.gcores.com/2b1d3181b8bccce5c24f2c2fa492a2e6-1280-720.jpg"
+  },
+  {
+   "startTime": 1884,
+   "title": "《生化危机9》",
+   "img": "https://image.gcores.com/76c80f00c970f97dc000ba6ca9007409-1920-1080.webp"
+  },
+  {
+   "startTime": 1906,
+   "title": "网感",
+   "img": "https://image.gcores.com/aadb71508df2dcc006537b74e2e12095-550-304.jpg"
+  },
+  {
+   "startTime": 1964,
+   "title": "《仁王3》",
+   "img": "https://image.gcores.com/040ed94b4959bf20bf03e930428c1e6e-1600-900.webp",
+   "url": "https://www.gcores.com/articles/222731"
+  },
+  {
+   "startTime": 2007,
+   "title": "天草四郎",
+   "img": "https://image.gcores.com/0bbaffab87f61c0d377d1597eeaf5666-420-655.jpg"
+  },
+  {
+   "startTime": 2064,
+   "title": "全新场景",
+   "img": "https://image.gcores.com/cf0e0309c663cb247b185e33aacf17eb-656-369.webp",
+   "url": "https://www.gcores.com/articles/222731"
+  },
+  {
+   "startTime": 2188,
+   "title": "五折优惠",
+   "img": "https://image.gcores.com/a026a56f2667848bc535854e38d142a6-875-583.webp",
+   "url": "https://www.gcores.com/articles/222731"
+  },
+  {
+   "startTime": 2215,
+   "title": "最佳动作游戏",
+   "img": "https://image.gcores.com/57e24f582e647a17c22210b0f7802ae7-875-492.webp"
+  },
+  {
+   "startTime": 2254,
+   "title": "《现代战争4》",
+   "img": "https://image.gcores.com/f218f963a34fe149dd00c4ebd11f498d-1920-1081.jpg"
+  },
+  {
+   "startTime": 2350,
+   "title": "《黑色行动6》",
+   "img": "https://image.gcores.com/1527523d58a958316f7b7d6c25395fc3-739-415.jpg"
+  },
+  {
+   "startTime": 2433,
+   "title": "意思意思",
+   "img": "https://image.gcores.com/fc0a6936750407f1e478533bfef987ef-640-360.webp"
+  },
+  {
+   "startTime": 2510,
+   "title": "Steam Machine",
+   "img": "https://image.gcores.com/ffce355f4f0b59fede12d34017828958-1148-640.jpg"
+  },
+  {
+   "startTime": 2644,
+   "title": "入场太晚",
+   "img": "https://image.gcores.com/e45aa4072ad044a9ebc5411f60f51469-739-415.jpg"
+  },
+  {
+   "startTime": 2711,
+   "title": "Steam大奖",
+   "img": "https://image.gcores.com/f0cade584aee9de777c42cf32caf511d-720-377.webp"
+  },
+  {
+   "startTime": 2728,
+   "title": "前往提名",
+   "img": "https://image.gcores.com/fb5ef2a80908e200e734f8782f7feac3-875-283.webp",
+   "url": "https://store.steampowered.com/steamawards/nominations/2026/"
+  },
+  {
+   "startTime": 2749,
+   "title": "名作堂奖",
+   "img": "https://image.gcores.com/10c2ff9d526d7491ac562042839b3b0c-875-500.webp",
+   "url": "https://store.steampowered.com/steamawards/nominations/2026/"
+  },
+  {
+   "startTime": 2835,
+   "title": "玩家预测",
+   "img": "https://image.gcores.com/6c9f1f60bfcec2d1fe09a9454f2734ed-875-500.webp"
+  },
+  {
+   "startTime": 3003,
+   "title": "用户画像",
+   "img": "https://image.gcores.com/8856c296ccd745b84892cbef2fec6a07-1920-1080.jpg"
+  },
+  {
+   "startTime": 3017,
+   "title": "翻车现场",
+   "img": "https://image.gcores.com/44952fe138ad3c09fd3ea3abc568746f-1920-1080.webp"
+  },
+  {
+   "startTime": 3127,
+   "title": "黑五折扣",
+   "img": "https://image.gcores.com/554e2c86dd6d8329c8283fd3e621fab1-953-439.webp"
+  },
+  {
+   "startTime": 3207,
+   "title": "万代南梦宫",
+   "img": "https://image.gcores.com/9eb898fa5ab9831e3ae65343981bcb67-1525-855.webp",
+   "url": "https://www.gcores.com/articles/222715"
+  },
+  {
+   "startTime": 3237,
+   "title": "EVO Japan 2027",
+   "img": "https://image.gcores.com/3c478cf5dc6065b3b2363a4a5a506111-597-335.jpg"
+  },
+  {
+   "startTime": 3296,
+   "title": "《漫威斗魂》",
+   "img": "https://image.gcores.com/b21d4034afbdaedb270e3b9934cf92a5-616-353.jpg"
+  },
+  {
+   "startTime": 3364,
+   "title": "《街霸6》",
+   "img": "https://image.gcores.com/00982aa07f3f0c0d448158daf76bfe51-554-554.jpg"
+  },
+  {
+   "startTime": 3419,
+   "title": "《英雄连3》",
+   "img": "https://image.gcores.com/472ccd47b71c9793f16c88ffc7f62b88-1560-878.avif"
+  },
+  {
+   "startTime": 3471,
+   "title": "《战锤40K》",
+   "img": "https://image.gcores.com/11dbaf1f8ed2e55b39637a2fb3e43198-920-430.webp",
+   "url": "https://www.gcores.com/articles/222820"
+  },
+  {
+   "startTime": 3525,
+   "title": "卖力宣发",
+   "img": "https://image.gcores.com/36e95ed41a565903d06b7648cbde94cb-1024-573.png"
+  },
+  {
+   "startTime": 3564,
+   "title": "社区情绪",
+   "img": "https://image.gcores.com/abc1bde3827680317ed53244d0563c02-739-415.jpg"
+  },
+  {
+   "startTime": 3602,
+   "title": "《全面战争》",
+   "img": "https://image.gcores.com/2921ce818fe6f0861e646c1086b7022c-600-900.jpg"
+  },
+  {
+   "startTime": 3708,
+   "title": "动视专利",
+   "img": "https://image.gcores.com/025e11021aa5d3386c772e2a50c0ab2d-1920-1080.avif"
+  },
+  {
+   "startTime": 3738,
+   "title": "语音来源",
+   "img": "https://image.gcores.com/7b4c2fb1aa9698105b175e9c86ac1157-1920-1080.avif"
+  },
+  {
+   "startTime": 3781,
+   "title": "预期效果",
+   "img": "https://image.gcores.com/663b8428d0fbbc952c6aa4f9402ee7ac-1200-675.jpg"
+  },
+  {
+   "startTime": 3806,
+   "title": "社区争论",
+   "img": "https://image.gcores.com/8a74751d73f208a2ab2ff14a6796cf06-1417-617.webp"
+  },
+  {
+   "startTime": 3843,
+   "title": "《杀戮尖塔2》",
+   "img": "https://image.gcores.com/8c38a5ef00cb294321e9d78b787d0c43-1536-864.webp"
+  },
+  {
+   "startTime": 3973,
+   "title": "困难总比办法多",
+   "img": "https://image.gcores.com/75ff59297d988275aa553450202fcae5-304-267.png"
+  },
+  {
+   "startTime": 4031,
+   "title": "在线游戏",
+   "img": "https://image.gcores.com/e60a6e8e0fdfacc3ba2eab3ca5fc7c57-720-430.webp"
+  },
+  {
+   "startTime": 4115,
+   "title": "托管"
+  },
+  {
+   "startTime": 4139,
+   "title": "两头堵"
+  },
+  {
+   "startTime": 4179,
+   "title": "龙王归来",
+   "img": "https://image.gcores.com/61a1f1ecc97eec2736133a6ffaef2555-1000-667.webp"
+  },
+  {
+   "startTime": 4263,
+   "title": "《魔兽：无限》",
+   "img": "https://image.gcores.com/d273e749b0e94311206e540637a659d3-1920-1080.webp"
+  },
+  {
+   "startTime": 4428,
+   "title": "暴白",
+   "img": "https://image.gcores.com/26966be0fc0974b797dcb9a497890dae-1085-835.jpg"
+  },
+  {
+   "startTime": 4489,
+   "title": "《复仇者联盟5》",
+   "img": "https://image.gcores.com/ff5ce951b97785505d2de90dd5480216-829-466.webp",
+   "url": "https://www.gcores.com/articles/222687"
+  },
+  {
+   "startTime": 4538,
+   "title": "《神奇4侠》",
+   "img": "https://image.gcores.com/0263decf0836182cc0a37f2783db6371-399-501.jpg"
+  },
+  {
+   "startTime": 4627,
+   "title": "《尚气》",
+   "img": "https://image.gcores.com/1de62ade2ff8263a6d927cca9439940c-259-383.jpg"
+  },
+  {
+   "startTime": 4728,
+   "title": "《死侍与金刚狼》",
+   "img": "https://image.gcores.com/216e94eec0c4840ddb7f14f5c521d6c5-250-373.jpg"
+  },
+  {
+   "startTime": 4755,
+   "title": "《幻视任务》",
+   "img": "https://image.gcores.com/eeaa87dfadf3bb681585fe4d2bdce37b-550-815.jpg"
+  },
+  {
+   "startTime": 4912,
+   "title": "边玩边看",
+   "img": "https://image.gcores.com/5b9e28bacde9e593f668de051f63dea3-600-338.webp"
+  },
+  {
+   "startTime": 4970,
+   "title": "红毯票",
+   "img": "https://image.gcores.com/3e1904d233a3fb8870a57974eafeddfa-720-936.jpg"
+  },
+  {
+   "startTime": 4988,
+   "title": "MJ宇宙",
+   "img": "https://image.gcores.com/635009cc222c06e2571cb5d1fd3615ae-960-877.webp"
+  },
+  {
+   "startTime": 5040,
+   "title": "《美国队长4》",
+   "img": "https://image.gcores.com/25c55581be2ac2e330c2a580c02d3882-1080-1350.jpg"
+  },
+  {
+   "startTime": 5116,
+   "title": "《秘密入侵》",
+   "img": "https://image.gcores.com/ed27b65aaa3c3263781f98fcae37515f-367-544.jpg"
+  },
+  {
+   "startTime": 5233,
+   "title": "TGA 2026",
+   "img": "https://image.gcores.com/b5354852ea1e9ce128fb4286a2acd851-1024-576.webp"
+  },
+  {
+   "startTime": 5255,
+   "title": "期待游戏",
+   "img": "https://image.gcores.com/5ba76ad72a3ffb8dbe7356e1bb35a5e2-875-492.webp"
+  },
+  {
+   "startTime": 5332,
+   "title": "《巫师4》",
+   "img": "https://image.gcores.com/ec94259a8adce8ccd13af97a4dc50031-1200-675.webp"
+  },
+  {
+   "startTime": 5348,
+   "title": "《神鬼寓言》",
+   "img": "https://image.gcores.com/721c669cef326ad9fa79d1db187008d8-1440-2160.jpg"
+  },
+  {
+   "startTime": 5396,
+   "title": "顽皮狗新作",
+   "img": "https://image.gcores.com/6fb20bf7618c71142fe34a361790ad1e-550-309.jpg"
+  },
+  {
+   "startTime": 5434,
+   "title": "国产单机游戏",
+   "img": "https://image.gcores.com/db2cd2e9c706184b13b4f4d8810dd965-755-406.jpg"
+  },
+  {
+   "startTime": 5465,
+   "title": "《巅峰守卫》"
+  },
+  {
+   "startTime": 5495,
+   "title": "《代号维罗妮卡》",
+   "img": "https://image.gcores.com/69d1a2305fe60f5b04b5478fe2ba174f-1920-1080.jpg"
+  },
+  {
+   "startTime": 5514,
+   "title": "TGA播片",
+   "img": "https://image.gcores.com/e9132f98ef13f2c5b3dd778cc813c92f-875-1094.webp"
+  },
+  {
+   "startTime": 5621,
+   "title": "《OD》",
+   "img": "https://image.gcores.com/1b71a6f6cd8bb56caf38e9cd52efc3ce-550-550.jpg"
+  },
+  {
+   "startTime": 5715,
+   "title": "《黄昏血族》",
+   "img": "https://image.gcores.com/57f21164dd75fa7d4aa6e812a98899da-1280-720.jpg"
+  },
+  {
+   "startTime": 5756,
+   "title": "角川",
+   "img": "https://image.gcores.com/7ccd4a491699d4a1db1c65f521c7a61c-400-400.jpg"
+  },
+  {
+   "startTime": 5861,
+   "title": "《上古卷轴6》",
+   "img": "https://image.gcores.com/c681ec9f715d304cefa70ff2571c06d1-739-415.jpg"
+  },
+  {
+   "startTime": 5893,
+   "title": "《2077》续作",
+   "img": "https://image.gcores.com/e8b3158f3901307e599a9120be0a6382-550-310.jpg"
+  },
+  {
+   "startTime": 5963,
+   "title": "黑曜石",
+   "img": "https://image.gcores.com/15c0993759f8da48b15a87d3d5094b65-640-360.jpg"
+  },
+  {
+   "startTime": 6009,
+   "title": "下周再见",
+   "img": "https://image.gcores.com/381d97149ab56a81978cf1d6edd5d563-400-400.png",
+   "url": "https://music.163.com/#/song?id=22815818"
+  }
+ ]
+}
