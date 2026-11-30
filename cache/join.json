@@ -1,5 +1,27 @@
 {
  "items": {
+  "222905": {
+   "id": "222905",
+   "guid": "gcores-radio-222905",
+   "title": "Vol.272.今年最好恐怖新番霸权的10月番",
+   "category_raw": "AR_LIVE",
+   "category": "AR_LIVE",
+   "published_at": "2026-11-29T22:38:43+08:00",
+   "duration": 8092,
+   "audio": "https://cdn.lizhi.fm/audio/2026/11/29/3248569836881750022_hd.mp3",
+   "page_url": "https://www.gcores.com/radios/222905",
+   "image": "https://image.gcores.com/e2fdcb6e-7f1c-43c3-8a2f-487dc5c79a10-1600-1600.png",
+   "summary": "围绕10月新番展开讨论，作者认为其中一部恐怖题材作品堪称本季霸权，称其每周四在戏里戏外都带来令人背脊发凉的魄力，难以找到同类新番。",
+   "content_html": "<p>10月新番千千万，唯有韭姐成霸权</p>\n<p>每周四都戏里戏外带给人背脊发凉的魄力大概很难再找到这样的新番了</p>",
+   "participants": [
+    "火神渡鸦"
+   ],
+   "media_id": "23477",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 129531386,
+   "chapters_url": ""
+  },
   "222884": {
    "id": "222884",
    "guid": "gcores-radio-222884",
@@ -2194,29 +2216,6 @@
    "media_id": "23000",
    "timelines": [],
    "length": 72179569,
-   "tl_checked": 1,
-   "chapters_url": ""
-  },
-  "220557": {
-   "id": "220557",
-   "guid": "gcores-radio-220557",
-   "title": "295·时间黑猫控火焰",
-   "category_raw": "蒸汽疗法",
-   "category": "蒸汽疗法",
-   "published_at": "2026-10-07T04:12:42+08:00",
-   "duration": 3017,
-   "audio": "https://cdn.lizhi.fm/audio/2026/10/07/3238596461418629126_hd.mp3",
-   "page_url": "https://www.gcores.com/radios/220557",
-   "image": "https://image.gcores.com/d8aab25b-7494-48a5-8415-61789e6eaa43-2480-2480.jpg",
-   "summary": "机核9月第二期节目内容较杂，兼顾肝度与休闲，作者特别推荐《Slow Roads》，认为它很适合即将回归上班节奏的玩家了解。",
-   "content_html": "<p>9月②，大家假期过得怎么样？假日留给生活，上班才开始摸鱼嘻嘻。别在乎节目编号，9月录的，存了一波就怕国庆有事（懒），先垫一期。这期内容挺杂，肝的有，休闲的也有，其中那个《Slow Roads》非常推荐大家了解一下，马上要回去上班了嘛，这游戏就特别合适啦！</p>",
-   "participants": [
-    "饼干_",
-    "AAKIRA"
-   ],
-   "media_id": "22999",
-   "timelines": [],
-   "length": 48330240,
    "tl_checked": 1,
    "chapters_url": ""
   }
