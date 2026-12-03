@@ -1,0 +1,282 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场音乐",
+   "img": "https://image.gcores.com/b5747d8409a3f4f12c376d4e5482c718-564-738.png"
+  },
+  {
+   "startTime": 49,
+   "title": "欢迎收听"
+  },
+  {
+   "startTime": 75,
+   "title": "通关评测",
+   "img": "https://image.gcores.com/f54938b10f0a9db054a443b2df79b1f1-381-443.png",
+   "url": "https://www.gcores.com/radios/222501"
+  },
+  {
+   "startTime": 100,
+   "title": "不同游戏时长"
+  },
+  {
+   "startTime": 177,
+   "title": "犯罪侧写",
+   "img": "https://image.gcores.com/678958ff353d151968502cdbd573fdbd-459-297.png"
+  },
+  {
+   "startTime": 328,
+   "title": "感情关系",
+   "img": "https://image.gcores.com/93d84e2f53d5d7a5ed4041e498d800b6-600-338.jpg"
+  },
+  {
+   "startTime": 383,
+   "title": "降好感很难",
+   "img": "https://image.gcores.com/a9432d39cf886dd35fe1d5acfd8d2798-740-710.gif"
+  },
+  {
+   "startTime": 480,
+   "title": "影响好感的方法",
+   "img": "https://image.gcores.com/11fd419294149415cd1057fd62e6a4b4-875-492.webp"
+  },
+  {
+   "startTime": 615,
+   "title": "生活模拟游戏PROMAX版",
+   "img": "https://image.gcores.com/eca9b55cefc0b939b50825b102f3fe67-875-492.webp"
+  },
+  {
+   "startTime": 732,
+   "title": "难以想象的工作量",
+   "img": "https://image.gcores.com/43a554cc8d91fd567963b318b96ad3aa-875-492.webp"
+  },
+  {
+   "startTime": 768,
+   "title": "不可避免的BUG",
+   "img": "https://image.gcores.com/b1d07b194bef5ac25088c309518d046c-740-710.gif"
+  },
+  {
+   "startTime": 883,
+   "title": "值得体验的游戏",
+   "img": "https://image.gcores.com/93f12c6f891816563124944602db586b-875-492.webp"
+  },
+  {
+   "startTime": 914,
+   "title": "主角塑造不对劲",
+   "img": "https://image.gcores.com/e0933a752c040a081a65a91eeefec859-875-492.webp"
+  },
+  {
+   "startTime": 1017,
+   "title": "麦克和崔佛",
+   "img": "https://image.gcores.com/2aea3be3237b530face998a897029636-600-303.webp"
+  },
+  {
+   "startTime": 1023,
+   "title": "乔和维托",
+   "img": "https://image.gcores.com/b36dec198135ad373162517d818ce232-438-423.webp"
+  },
+  {
+   "startTime": 1045,
+   "title": "“三人成伍”任务",
+   "img": "https://image.gcores.com/b372a9f03273fb2e3f2a2fa6063d8f0e-706-397.png"
+  },
+  {
+   "startTime": 1079,
+   "title": "双人配合塑造为零",
+   "img": "https://image.gcores.com/18989fb3ebe42b090f767c4875d7dfec-875-492.webp"
+  },
+  {
+   "startTime": 1161,
+   "title": "无法代入俩主角",
+   "img": "https://image.gcores.com/0ae42c72c949da73f08577cf01a5f04d-875-492.webp"
+  },
+  {
+   "startTime": 1197,
+   "title": "当导演的体验",
+   "img": "https://image.gcores.com/ed2c7bf3efc280791a2c92ff147b09d3-875-492.webp"
+  },
+  {
+   "startTime": 1297,
+   "title": "配角没有记忆点",
+   "img": "https://image.gcores.com/8cd4df4754936ee9d0c254adb277d3a7-875-492.webp"
+  },
+  {
+   "startTime": 1389,
+   "title": "沉默寡言的杰森",
+   "img": "https://image.gcores.com/fb707828e350c0cc5e100ece98c42ddf-875-492.webp"
+  },
+  {
+   "startTime": 1454,
+   "title": "日常闲聊是亮点",
+   "img": "https://image.gcores.com/ec1bd76534ed1938201301e274ea7aac-975-718.png"
+  },
+  {
+   "startTime": 1502,
+   "title": "马克思·佩恩",
+   "img": "https://image.gcores.com/9f16626a29fc1193ab54a3d1fbf6bba9-800-400.webp"
+  },
+  {
+   "startTime": 1569,
+   "title": "杰森不够刻板",
+   "img": "https://image.gcores.com/b803ea99a6826939c7c4132e3bd0da0a-875-492.webp"
+  },
+  {
+   "startTime": 1688,
+   "title": "杰森和孩子",
+   "img": "https://image.gcores.com/962e651d2837d0639634d9e508585c9f-1080-607.png"
+  },
+  {
+   "startTime": 1758,
+   "title": "游戏舞台存在矛盾",
+   "img": "https://image.gcores.com/7eccb949a4237adea878f2225a2aa9ce-875-492.webp"
+  },
+  {
+   "startTime": 1817,
+   "title": "犯罪任务吸引力不足",
+   "img": "https://image.gcores.com/818176c107a3e2799675cfe2f7373bf1-875-492.webp"
+  },
+  {
+   "startTime": 1991,
+   "title": "98 小驴",
+   "img": "https://image.gcores.com/0a5a3d3f379c1e6eae745251fa230767-831-468.png"
+  },
+  {
+   "startTime": 2045,
+   "title": "鼓励潜行",
+   "img": "https://image.gcores.com/c60724477e651d5a1d6c142baae41c80-1120-630.png"
+  },
+  {
+   "startTime": 2121,
+   "title": "过于真实",
+   "img": "https://image.gcores.com/bca0f3ddd6e8b96e55d597dca8aa5b3d-875-492.webp"
+  },
+  {
+   "startTime": 2184,
+   "title": "提出异议"
+  },
+  {
+   "startTime": 2256,
+   "title": "为了孩子而抢钱"
+  },
+  {
+   "startTime": 2284,
+   "title": "GTA6电视节目《泰龙秀》",
+   "img": "https://image.gcores.com/713384e3809dfcd676a49d2b24d70a68-1443-747.png",
+   "url": "https://www.bilibili.com/video/BV1BayozXEwk?spm_id_from=333.788.videopod.sections&vd_source=bc539f90316a679c9f8de3029479618d"
+  },
+  {
+   "startTime": 2325,
+   "title": "动森的设计",
+   "img": "https://image.gcores.com/a60c94025e5acdb0d903976289a7bb39-700-393.jpg"
+  },
+  {
+   "startTime": 2376,
+   "title": "警察相当智能",
+   "img": "https://image.gcores.com/8ee1f5106f82a67531631145f1ce832b-1920-1080.png"
+  },
+  {
+   "startTime": 2465,
+   "title": "GTA5珠宝店劫案",
+   "img": "https://image.gcores.com/6e8457f718937c9d2e7c4c82bc547eff-640-355.png"
+  },
+  {
+   "startTime": 2529,
+   "title": "演出还是很精彩",
+   "img": "https://image.gcores.com/bc7ba135b4caab9468ede7022e83dc1d-1560-794.png"
+  },
+  {
+   "startTime": 2553,
+   "title": "美金多姿",
+   "img": "https://image.gcores.com/50628b0ed80333eae8ba8e387c99f702-556-371.png"
+  },
+  {
+   "startTime": 2661,
+   "title": "露西亚妈妈",
+   "img": "https://image.gcores.com/0c292d5ade38a25422291e580bce6577-918-696.png"
+  },
+  {
+   "startTime": 2731,
+   "title": "亚瑟·摩根帽子彩蛋",
+   "img": "https://image.gcores.com/b25496cdcb5789706ce708b400ac2a21-906-696.png",
+   "url": "https://www.bilibili.com/video/BV1L6ymz4EfM/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d"
+  },
+  {
+   "startTime": 2807,
+   "title": "迪伦・鲁尔克",
+   "img": "https://image.gcores.com/8cc05ae346c1cc527b41b58a44493226-1080-1440.png"
+  },
+  {
+   "startTime": 2873,
+   "title": "“你真把GTA6当游戏玩啊”",
+   "img": "https://image.gcores.com/07aa6e94db9bb4449019aba8f7b33c19-753-645.jpg"
+  },
+  {
+   "startTime": 2925,
+   "title": "枪械与射击系统",
+   "img": "https://image.gcores.com/af9cc32c7df8de1c39ed70e848b7c394-1352-683.png"
+  },
+  {
+   "startTime": 3067,
+   "title": "到底真还是不真"
+  },
+  {
+   "startTime": 3164,
+   "title": "狩猎玩法",
+   "img": "https://image.gcores.com/fd74a3df266203700097d4c89a8c7815-1200-1200.png"
+  },
+  {
+   "startTime": 3223,
+   "title": "街头赛车",
+   "img": "https://image.gcores.com/9b4867fd5e8874815b1403492a73ca3c-1600-900.png"
+  },
+  {
+   "startTime": 3397,
+   "title": "不能买房产",
+   "img": "https://image.gcores.com/0b3b85972bc508e5cc52e7292718c27f-768-432.png"
+  },
+  {
+   "startTime": 3427,
+   "title": "随机触发事件",
+   "img": "https://image.gcores.com/c3e5f40422578b7d783ed62fe2cbe3c2-1041-758.png"
+  },
+  {
+   "startTime": 3532,
+   "title": "NPC丰富度特别高",
+   "img": "https://image.gcores.com/c266f61fca8b1a4cbf9541fae0b80c55-1440-803.png"
+  },
+  {
+   "startTime": 3616,
+   "title": "有瑕疵但不扣分",
+   "img": "https://image.gcores.com/6a90aee979dd8c1445323935afcee48b-490-482.gif"
+  },
+  {
+   "startTime": 3771,
+   "title": "《阿波罗13号》",
+   "img": "https://image.gcores.com/51426eca78a213232cdf4ef5dd3504c5-270-392.webp"
+  },
+  {
+   "startTime": 3896,
+   "title": "R星真的懂",
+   "img": "https://image.gcores.com/b78ed14a4e00996ea285318dd3d8c06d-875-492.webp"
+  },
+  {
+   "startTime": 3954,
+   "title": "《极限国度》",
+   "img": "https://image.gcores.com/c98491b1bcdfc700f17fa36f9c5abab8-536-504.webp"
+  },
+  {
+   "startTime": 4009,
+   "title": "制作周期太可怕",
+   "img": "https://image.gcores.com/a1e4ba411d534dc7f8b2d461dc60430f-924-1147.png"
+  },
+  {
+   "startTime": 4167,
+   "title": "继续拟真会是什么",
+   "img": "https://image.gcores.com/2d022610bcc542bb34ed787cefe834c0-310-279.gif"
+  },
+  {
+   "startTime": 4234,
+   "title": "感谢收听"
+  }
+ ]
+}

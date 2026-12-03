@@ -1,5 +1,422 @@
 {
  "items": {
+  "222859": {
+   "id": "222859",
+   "guid": "gcores-radio-222859",
+   "title": "40 小时、110 小时和二周目：我们玩的是同一个《GTA 6》吗？（无剧透）",
+   "category_raw": "游戏茶话会",
+   "category": "游戏茶话会",
+   "published_at": "2026-12-03T23:00:00+08:00",
+   "duration": 4260,
+   "audio": "https://alioss.gcores.com/uploads/audio/31cde793-fc05-4a61-9028-ffb2d0daed15.mp3",
+   "page_url": "https://www.gcores.com/radios/222859",
+   "image": "https://image.gcores.com/233add7a07f55eea22d4ca36ad80ab91-1600-900.jpg",
+   "summary": "西蒙、萝卜与Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模看法一致，但在故事角色、恋爱、心流与玩法上的感受出现分歧。",
+   "content_html": "<p>本期时间轴制作：猪猪米 </p>\n<p>西蒙玩了约 40 小时，萝卜用了 110 小时清地图，Nadya 则在二周目故意跟自己的一周目反着来。关于规模和牛逼就不吹了，聊到故事角色，恋爱，心流和玩法，那感受还真得有点区别</p>",
+   "participants": [
+    "西蒙",
+    "Nadya",
+    "萝萝又卜卜"
+   ],
+   "media_id": "23497",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场音乐",
+     "content": "您现在收听到的是林子祥的《敢爱敢做》。",
+     "href": "",
+     "img": "https://image.gcores.com/b5747d8409a3f4f12c376d4e5482c718-564-738.png"
+    },
+    {
+     "at": 49,
+     "title": "欢迎收听",
+     "content": "大家好！欢迎收听本期茶话会节目，本期成员为萝卜、西蒙和Nadya。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 75,
+     "title": "通关评测",
+     "content": "欢迎回到“核电波”！感谢Rockstar Games，我们已经体验了《GTA6》，今天就来聊聊感受究竟如何！ 本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【核电波】",
+     "href": "https://www.gcores.com/radios/222501",
+     "img": "https://image.gcores.com/f54938b10f0a9db054a443b2df79b1f1-381-443.png"
+    },
+    {
+     "at": 100,
+     "title": "不同游戏时长",
+     "content": "40小时的西蒙 VS 110小时的萝卜 VS 二周目的Nadya",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 177,
+     "title": "犯罪侧写",
+     "content": "犯罪侧写是《GTA6》新增的行为评估系统，会实时记录玩家的作案方式、暴力程度、是否伤害平民、是否干净撤离等行为，并据此生成角色档案。主角杰森和露西娅都有独立侧写，两人同行时，一方的行为也会影响另一方的侧写变化。 侧写会影响到警方追捕强度、通缉升级速度、战斗专注值恢复方式、NPC反应与剧情分支等。",
+     "href": "",
+     "img": "https://image.gcores.com/678958ff353d151968502cdbd573fdbd-459-297.png"
+    },
+    {
+     "at": 328,
+     "title": "感情关系",
+     "content": "本作的感情关系是重要机制，也是主角们的核心系统之一，杰森与露西娅之间存在4个影响玩法与剧情互动的恋爱等级，亡命同行、痴情热恋、不太火热和所剩无几。",
+     "href": "",
+     "img": "https://image.gcores.com/93d84e2f53d5d7a5ed4041e498d800b6-600-338.jpg"
+    },
+    {
+     "at": 383,
+     "title": "降好感很难",
+     "content": "痛击队友都不降好感度吗......",
+     "href": "",
+     "img": "https://image.gcores.com/a9432d39cf886dd35fe1d5acfd8d2798-740-710.gif"
+    },
+    {
+     "at": 480,
+     "title": "影响好感的方法",
+     "content": "目前网上整理了一些能够改变好感度的方法，比如想提升好感：共度时光、对彼此表达爱意、见面时打招呼、请对方喝一杯、牵手、完成与伴侣相关的支线活动、一起完成抢劫和一起参加运动与休闲活动等；\n降低好感：长时间分开、忽视关系、不回复短信和电话和一起旅行时抛下对方。",
+     "href": "",
+     "img": "https://image.gcores.com/11fd419294149415cd1057fd62e6a4b4-875-492.webp"
+    },
+    {
+     "at": 615,
+     "title": "生活模拟游戏PROMAX版",
+     "content": "在游戏里从微观的蚂蚁到宏观的世界，都极其拟真，就像真的生活在这个城市里一样。",
+     "href": "",
+     "img": "https://image.gcores.com/eca9b55cefc0b939b50825b102f3fe67-875-492.webp"
+    },
+    {
+     "at": 732,
+     "title": "难以想象的工作量",
+     "content": "可能是电子游戏历史上成本最高的作品，开发人员接近5000人，开发周期超过10年，投入资金超过10亿美元。",
+     "href": "",
+     "img": "https://image.gcores.com/43a554cc8d91fd567963b318b96ad3aa-875-492.webp"
+    },
+    {
+     "at": 768,
+     "title": "不可避免的BUG",
+     "content": "发售这段时间，应该在网上也能刷到各式各样的游戏 bug 切片。",
+     "href": "",
+     "img": "https://image.gcores.com/b1d07b194bef5ac25088c309518d046c-740-710.gif"
+    },
+    {
+     "at": 883,
+     "title": "值得体验的游戏",
+     "content": "虽然目前游戏在媒体中一致好评，玩家口碑比较两极分化，但是具体体验还是需要实际游玩才能感知，因此更推荐想要尝试的玩家亲自上手体验。",
+     "href": "",
+     "img": "https://image.gcores.com/93f12c6f891816563124944602db586b-875-492.webp"
+    },
+    {
+     "at": 914,
+     "title": "主角塑造不对劲",
+     "content": "游戏背景设定中，杰森在不法环境中长大，曾入伍试图改命，失败后在莱昂尼达群岛为毒贩打工，渴求安稳平淡的日子；露西娅自幼学武，因保护家人入狱，出狱后一心想要挣得母亲曾经向往的好日子，行事果敢强势。",
+     "href": "",
+     "img": "https://image.gcores.com/e0933a752c040a081a65a91eeefec859-875-492.webp"
+    },
+    {
+     "at": 1017,
+     "title": "麦克和崔佛",
+     "content": "《GTA5》中的经典搭档，麦克是精于算计的前劫匪，为了安稳生活策划假死、背叛同伴，困在虚伪的中产中年危机里；崔佛狂暴疯癫、不守规则，极度看重忠诚，二人的矛盾根植于这场多年前的背叛。一个想逃离犯罪，一个信奉犯罪里的情义，这种强烈的对立，也是这组角色魅力的来源。",
+     "href": "",
+     "img": "https://image.gcores.com/2aea3be3237b530face998a897029636-600-303.webp"
+    },
+    {
+     "at": 1023,
+     "title": "乔和维托",
+     "content": "维托与乔是《四海兄弟2》的核心搭档。移民出身的维托冷静审慎，投身黑帮只为挣脱贫困，渴求安稳的生活，行事懂得权衡取舍；发小乔则张扬冲动，沉醉于黑帮身份带来的风光与刺激，重情却容易被欲望裹挟。二人自少年时期便结伴闯荡，在乱世里互为依靠，可在黑手党冰冷的权力交易下，这份情谊不堪一击。",
+     "href": "",
+     "img": "https://image.gcores.com/b36dec198135ad373162517d818ce232-438-423.webp"
+    },
+    {
+     "at": 1045,
+     "title": "“三人成伍”任务",
+     "content": "GTA5 首个三主角协同任务，崔佛驾驶直升机，麦克垂降潜入 IAA 大楼抓捕 K 先生，富兰克林在对面高楼楼顶以狙击枪远程掩护，清除房间内的敌人与追兵直升机。这一关首次向玩家展示了即时切换主角协同作战的玩法。",
+     "href": "",
+     "img": "https://image.gcores.com/b372a9f03273fb2e3f2a2fa6063d8f0e-706-397.png"
+    },
+    {
+     "at": 1079,
+     "title": "双人配合塑造为零",
+     "content": "说好的亡命鸳鸯呢......",
+     "href": "",
+     "img": "https://image.gcores.com/18989fb3ebe42b090f767c4875d7dfec-875-492.webp"
+    },
+    {
+     "at": 1161,
+     "title": "无法代入俩主角",
+     "content": "西蒙还是喜欢代入这一块的，喜欢视角只跟随一个角色的作品，所以在R星的游戏序列里，他永远在夸的就是《GTA4》的尼科和《大镖客2》的亚瑟，所以代入不了这次的双主角也能理解。",
+     "href": "",
+     "img": "https://image.gcores.com/0ae42c72c949da73f08577cf01a5f04d-875-492.webp"
+    },
+    {
+     "at": 1197,
+     "title": "当导演的体验",
+     "content": "西导你好。",
+     "href": "",
+     "img": "https://image.gcores.com/ed2c7bf3efc280791a2c92ff147b09d3-875-492.webp"
+    },
+    {
+     "at": 1297,
+     "title": "配角没有记忆点",
+     "content": "没有通过配角的演绎来反向衬托出主角更多维度的形象。",
+     "href": "",
+     "img": "https://image.gcores.com/8cd4df4754936ee9d0c254adb277d3a7-875-492.webp"
+    },
+    {
+     "at": 1389,
+     "title": "沉默寡言的杰森",
+     "content": "在采访里叙事团队表示，杰森的沉默寡言是 R 星刻意的设计，而非塑造缺陷。该形象一方面参考 1972 年犯罪片《亡命大煞星》里史蒂夫・麦奎因克制内敛的表演风格，依靠神态、气场传递情绪，减少台词；另一方面贴合他的退伍军人背景，取材于对精英退伍士兵的调研，这类人习惯谨言慎行，只在必要时开口。\n在双人关系里，杰森的沉静克制，和露西娅的外放冲动形成强烈对照，二人大量依靠眼神、手势、简短低语完成交流，想以此体现亡命伴侣之间的默契。",
+     "href": "",
+     "img": "https://image.gcores.com/fb707828e350c0cc5e100ece98c42ddf-875-492.webp"
+    },
+    {
+     "at": 1454,
+     "title": "日常闲聊是亮点",
+     "content": "仔细听这些对话，或许能进一步提升对杰森的了解。",
+     "href": "",
+     "img": "https://image.gcores.com/ec1bd76534ed1938201301e274ea7aac-975-718.png"
+    },
+    {
+     "at": 1502,
+     "title": "马克思·佩恩",
+     "content": "游戏《马克思·佩恩》系列主角，原纽约警探，因其妻子米雪儿和女儿被服用新型毒品的吸毒者杀害而踏上复仇之路。马克思·佩恩性格复杂、抑郁消沉，深陷痛苦与药物依赖（止痛药和酒精），是典型的黑色电影角色。",
+     "href": "",
+     "img": "https://image.gcores.com/9f16626a29fc1193ab54a3d1fbf6bba9-800-400.webp"
+    },
+    {
+     "at": 1569,
+     "title": "杰森不够刻板",
+     "content": "塑造方面偏向大镖客，反而显得不够GTA。",
+     "href": "",
+     "img": "https://image.gcores.com/b803ea99a6826939c7c4132e3bd0da0a-875-492.webp"
+    },
+    {
+     "at": 1688,
+     "title": "杰森和孩子",
+     "content": "杰森与露西亚有一个名叫托马斯的儿子。二人分手期间露西亚生下孩子，杰森在露西亚入狱后才得知此事，孩子交由亲戚寄养，夺回监护权是两人犯罪的核心动因。",
+     "href": "",
+     "img": "https://image.gcores.com/962e651d2837d0639634d9e508585c9f-1080-607.png"
+    },
+    {
+     "at": 1758,
+     "title": "游戏舞台存在矛盾",
+     "content": "将生活模拟与叙事引导相结合，游玩体验显得有点割裂。",
+     "href": "",
+     "img": "https://image.gcores.com/7eccb949a4237adea878f2225a2aa9ce-875-492.webp"
+    },
+    {
+     "at": 1817,
+     "title": "犯罪任务吸引力不足",
+     "content": "犯罪任务似乎缺少叙事包装与阶梯式的奖励成长。",
+     "href": "",
+     "img": "https://image.gcores.com/818176c107a3e2799675cfe2f7373bf1-875-492.webp"
+    },
+    {
+     "at": 1991,
+     "title": "98 小驴",
+     "content": "原型参考雪佛兰 Express 厢车，4 座后驱，自带充裕货箱，这台车原生不带 GPS 追踪器，所以在偷车支线里很受玩家青睐。",
+     "href": "",
+     "img": "https://image.gcores.com/0a5a3d3f379c1e6eae745251fa230767-831-468.png"
+    },
+    {
+     "at": 2045,
+     "title": "鼓励潜行",
+     "content": "自由犯罪支线在机制上倾斜鼓励潜行，强攻极易触发警报、留下证据，导致赃物无法收齐、侧写恶化；而无声潜入则收益稳定、风险可控。",
+     "href": "",
+     "img": "https://image.gcores.com/c60724477e651d5a1d6c142baae41c80-1120-630.png"
+    },
+    {
+     "at": 2121,
+     "title": "过于真实",
+     "content": "游戏做得过于真实，与现实世界无异，反而显得不够像游戏了。",
+     "href": "",
+     "img": "https://image.gcores.com/bca0f3ddd6e8b96e55d597dca8aa5b3d-875-492.webp"
+    },
+    {
+     "at": 2184,
+     "title": "提出异议",
+     "content": "萝卜反而觉得本作比起过往更游戏，甚至为了游戏性牺牲了叙事性。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2256,
+     "title": "为了孩子而抢钱",
+     "content": "让游戏里的钱有了不同的意义。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2284,
+     "title": "GTA6电视节目《泰龙秀》",
+     "content": "",
+     "href": "https://www.bilibili.com/video/BV1BayozXEwk?spm_id_from=333.788.videopod.sections&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/713384e3809dfcd676a49d2b24d70a68-1443-747.png"
+    },
+    {
+     "at": 2325,
+     "title": "动森的设计",
+     "content": "又想起了我那没还完的房贷。",
+     "href": "",
+     "img": "https://image.gcores.com/a60c94025e5acdb0d903976289a7bb39-700-393.jpg"
+    },
+    {
+     "at": 2376,
+     "title": "警察相当智能",
+     "content": "本作重构了警察追捕系统，犯罪不会自动刷警星，警方依靠目击者、监控、车辆 GPS 形成嫌疑人画像，通缉星区分报案、目视锁定、区域搜捕等不同状态，脱身需要主动清除衣着、车辆等线索，通缉上限恢复为六星，并和犯罪侧写联动，改变警方是否接受投降的策略。",
+     "href": "",
+     "img": "https://image.gcores.com/8ee1f5106f82a67531631145f1ce832b-1920-1080.png"
+    },
+    {
+     "at": 2465,
+     "title": "GTA5珠宝店劫案",
+     "content": "在这个任务里，游戏会先提供不同的任务路线，如果选择智取路线，需要控制富兰克林爬到对面楼顶，把毒气弹扔进通风管道，迷倒店内人员，强攻路线则没有这个环节。",
+     "href": "",
+     "img": "https://image.gcores.com/6e8457f718937c9d2e7c4c82bc547eff-640-355.png"
+    },
+    {
+     "at": 2529,
+     "title": "演出还是很精彩",
+     "content": "R星的老手艺还在。",
+     "href": "",
+     "img": "https://image.gcores.com/bc7ba135b4caab9468ede7022e83dc1d-1560-794.png"
+    },
+    {
+     "at": 2553,
+     "title": "美金多姿",
+     "content": "GTA 6 里的虚拟说唱双人组，由 Bae‑Luxe 与 Roxy 组成，是游戏对当代网红嘻哈文化的讽刺刻画。",
+     "href": "",
+     "img": "https://image.gcores.com/50628b0ed80333eae8ba8e387c99f702-556-371.png"
+    },
+    {
+     "at": 2661,
+     "title": "露西亚妈妈",
+     "content": "露西亚的母亲名叫米娅，波多黎各裔，早年和露西亚在自由城生活，一直向往安稳富足的好日子，到莱昂尼达之后她转行做房产中介，做旧房翻新转卖生意。",
+     "href": "",
+     "img": "https://image.gcores.com/0c292d5ade38a25422291e580bce6577-918-696.png"
+    },
+    {
+     "at": 2731,
+     "title": "亚瑟·摩根帽子彩蛋",
+     "content": "帅",
+     "href": "https://www.bilibili.com/video/BV1L6ymz4EfM/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/b25496cdcb5789706ce708b400ac2a21-906-696.png"
+    },
+    {
+     "at": 2807,
+     "title": "迪伦・鲁尔克",
+     "content": "杰森由 Dylan Rourke（迪伦・鲁尔克）担任配音与动捕演员，1992 年生，之前客串过《摩登家庭》《实习医生格蕾》，也出演独立电影与即兴喜剧舞台作品，在 GTA 6 之前不算一线大牌演员。",
+     "href": "",
+     "img": "https://image.gcores.com/8cc05ae346c1cc527b41b58a44493226-1080-1440.png"
+    },
+    {
+     "at": 2873,
+     "title": "“你真把GTA6当游戏玩啊”",
+     "content": "哈哈哈哈哈太好笑了",
+     "href": "",
+     "img": "https://image.gcores.com/07aa6e94db9bb4449019aba8f7b33c19-753-645.jpg"
+    },
+    {
+     "at": 2925,
+     "title": "枪械与射击系统",
+     "content": "取消无限武器背包，随身携带数量受限，外露长枪会触发 NPC 反应，默认改为自由瞄准，辅助瞄准可调，枪械后坐力更明显。GTA6这套设计服务于写实犯罪机制，但也让偏爱老 GTA 自由枪战的玩家感到拘束。",
+     "href": "",
+     "img": "https://image.gcores.com/af9cc32c7df8de1c39ed70e848b7c394-1352-683.png"
+    },
+    {
+     "at": 3067,
+     "title": "到底真还是不真",
+     "content": "来来来辩一辩",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 3164,
+     "title": "狩猎玩法",
+     "content": "杰森专属的野外支线，玩家依靠专注追踪踪迹，观察猎物、选用合适猎枪命中弱点以保全尸体品质，再运回据点售卖；包含稀有动物收集与套装挑战，奖励现金、迷彩装备与专属枪械。这套玩法延续了 R 星野外狩猎的思路，但砍掉复杂的材料加工，更偏向刷钱支线，对比《荒野大镖客 2》深度有所降低。",
+     "href": "",
+     "img": "https://image.gcores.com/fd74a3df266203700097d4c89a8c7815-1200-1200.png"
+    },
+    {
+     "at": 3223,
+     "title": "街头赛车",
+     "content": "本作竞速包含场地圈赛、街头冲刺、越野拉力、特技计时挑战等多种形式，比赛设有车辆性能评分限制，玩家可用自改车辆或现场租车参赛。",
+     "href": "",
+     "img": "https://image.gcores.com/9b4867fd5e8874815b1403492a73ca3c-1600-900.png"
+    },
+    {
+     "at": 3397,
+     "title": "不能买房产",
+     "content": "本作不能购买住宅与盈利产业，安全屋随剧情推进自动解锁切换，仅可购买车库，用于存放载具。",
+     "href": "",
+     "img": "https://image.gcores.com/0b3b85972bc508e5cc52e7292718c27f-768-432.png"
+    },
+    {
+     "at": 3427,
+     "title": "随机触发事件",
+     "content": "根据R星开发者访谈，交互式遭遇（玩家可以介入、选择怎么做的事件）超过 1000 个，环境氛围事件（游客自拍、街头争吵、普通警匪追逐）接近 500 种，布置在全地图约 12500 个预设点位上，大多可以重复刷。",
+     "href": "",
+     "img": "https://image.gcores.com/c3e5f40422578b7d783ed62fe2cbe3c2-1041-758.png"
+    },
+    {
+     "at": 3532,
+     "title": "NPC丰富度特别高",
+     "content": "R 星一改过去路人统一模板的做法，普通路人在美术精度上看齐主角，拥有差异化体型、面部、衣着。",
+     "href": "",
+     "img": "https://image.gcores.com/c266f61fca8b1a4cbf9541fae0b80c55-1440-803.png"
+    },
+    {
+     "at": 3616,
+     "title": "有瑕疵但不扣分",
+     "content": "狠狠被震撼住",
+     "href": "",
+     "img": "https://image.gcores.com/6a90aee979dd8c1445323935afcee48b-490-482.gif"
+    },
+    {
+     "at": 3771,
+     "title": "《阿波罗13号》",
+     "content": "1969年7月20日，乘坐着阿波罗11号的美国人尼尔·阿姆斯特朗成功登陆月球，迈出对人类来说具有重要意义的一大步。与此同时，资深宇航员吉姆·洛维尔（汤姆·汉克斯 Tom Hanks 饰）和亲人好友们通过电视密切关注着这历史性的一刻。吉姆曾乘坐阿波罗8号飞到月球附近，他同样希望在有生之年实现登陆月球的梦想。这个时刻很快来临，就在3个月后，吉姆被任命为阿波罗13号的指挥官，他将连同伙伴佛瑞·德汉斯（比尔·帕克斯顿 Bill Paxton 饰）、杰克·史威吉特（凯文·贝肯 Kevin Bacon 饰）再次升空前往月球。他们满怀着希望，却没想到有无限的磨难等在前方……",
+     "href": "",
+     "img": "https://image.gcores.com/51426eca78a213232cdf4ef5dd3504c5-270-392.webp"
+    },
+    {
+     "at": 3896,
+     "title": "R星真的懂",
+     "content": "在塑造GTA6莱昂尼达州的街头、说唱与城市文化时，依靠长期田野调研、本地访谈与行业顾问合作，为虚构世界打下现实根基。团队多年反复前往南佛罗里达实地走访，记录不同街区的生态差异，同时采访本地居民、前执法人员、俱乐部从业者、街头创作者，收集真实的生活细节、行话与人际逻辑。",
+     "href": "",
+     "img": "https://image.gcores.com/b78ed14a4e00996ea285318dd3d8c06d-875-492.webp"
+    },
+    {
+     "at": 3954,
+     "title": "《极限国度》",
+     "content": "育碧旗下的一款多人开放世界极限运动游戏。游戏于2021年10月28日正式发售并登陆Xbox One、Xbox Series X|S、PS4、PS5、Stadia以及PC平台（育碧国际商城、Steam平台）。 \n游戏中玩家在开放世界中通过骑行自行车、滑雪、单板滑雪、翼装飞行及火箭翼飞行等项目体验运动带来的乐趣。",
+     "href": "",
+     "img": "https://image.gcores.com/c98491b1bcdfc700f17fa36f9c5abab8-536-504.webp"
+    },
+    {
+     "at": 4009,
+     "title": "制作周期太可怕",
+     "content": "完全超出了对项目管理的想象。",
+     "href": "",
+     "img": "https://image.gcores.com/a1e4ba411d534dc7f8b2d461dc60430f-924-1147.png"
+    },
+    {
+     "at": 4167,
+     "title": "继续拟真会是什么",
+     "content": "期待GTA7（开始做梦",
+     "href": "",
+     "img": "https://image.gcores.com/2d022610bcc542bb34ed787cefe834c0-310-279.gif"
+    },
+    {
+     "at": 4234,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，我们下期再见！",
+     "href": "",
+     "img": ""
+    }
+   ],
+   "tl_checked": 1,
+   "length": 68162574,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/222859.json"
+  },
   "221875": {
    "id": "221875",
    "guid": "gcores-radio-221875",
@@ -657,8 +1074,8 @@
      "img": ""
     }
    ],
-   "tl_checked": 1,
    "length": 95706084,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/221875.json"
   },
   "222858": {
@@ -41342,494 +41759,6 @@
    "length": 82404951,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/217785.json"
-  },
-  "217789": {
-   "id": "217789",
-   "guid": "gcores-radio-217789",
-   "title": "应接不暇，核周报 8.8",
-   "category_raw": "Gadio News",
-   "category": "Gadio News",
-   "published_at": "2026-08-08T23:00:00+08:00",
-   "duration": 5336,
-   "audio": "https://alioss.gcores.com/uploads/audio/987384b6-8ead-49ed-b47d-21e7994700bb.mp3",
-   "page_url": "https://www.gcores.com/radios/217789",
-   "image": "https://image.gcores.com/75b52129df28658b212815f99a43cce2-1600-900.png",
-   "summary": "核周报8.8汇总本周要闻：《GTA6》新预告8月28日推出，《影之刃零》8月12日开启预售，《火焰之纹章 万缕千丝》举行直面会，《幻兽帕鲁》手游公布，EA完成550亿美元收购交易，索尼公布2026财年Q1财报等。",
-   "content_html": "<p>本期时间轴制作：西楼</p>\n<p>本期要闻：《GTA6》“分量十足的一瞥”预告将于8月28日推出；《影之刃零》8月12日开启预售；《火焰之纹章 万缕千丝》举行直面会；《幻兽帕鲁》新作手游《Palworld Online》正式公布；《控制：共振》公布中国独家预告片及专属服装；EA 正式完成 550 亿美元收购交易；索尼公布2026财年Q1财报等。</p>\n<p>「摊开玩」独立游戏市集，现已开票！8月15-16日，来畅玩70+款精品独立游戏吧~ <br/>购票链接：<a href=\"https://www.gcores.com/products/1400 \">https://www.gcores.com/products/1400 </a></p>",
-   "participants": [
-    "Ryoma",
-    "白广大",
-    "雪豆",
-    "Nadya"
-   ],
-   "media_id": "22456",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场BGM",
-     "content": "您现在收听到的是《火焰之纹章回声：另一位英雄王》游戏原声带《ファイアーエムブレムのテーマ》。",
-     "href": "https://music.163.com/song?id=542058101&uct2=U2FsdGVkX1/xZIuSBViFeQDTC8+vPG8yUivJ+lRNzZA=",
-     "img": "https://image.gcores.com/1bba65e69a2c95d60d77cd637d2c1643-834-834.jpg"
-    },
-    {
-     "at": 65,
-     "title": "吉考斯工业 × 女神异闻录5",
-     "content": "此前在核聚变游戏节深圳站率先公开的「吉考斯工业 × 女神异闻录5 皇家版」联名服饰现已正式发售。这次的联名产品我们将《女神异闻录5 皇家版》标志性的红黑美学与怪盗团元素，以更加日常的方式融入服饰设计中。结合夏季清爽面料与廓形剪裁，将各个角色与游戏中的代表元素转化为服饰局部的精致刺绣、印花与剪裁结构，红与黑的锋芒，怪盗团的烙印都藏在每一处设计细节里。",
-     "href": "https://www.gcores.com/articles/217904",
-     "img": "https://image.gcores.com/05a3806deaa38a80624e7faab34cdec9-1791-1007.webp"
-    },
-    {
-     "at": 127,
-     "title": "「摊开玩」独立游戏市集",
-     "content": "朋友们，今年的「摊开玩」独立游戏市集，邀请到了最不专业的美食节目「核众食堂」 限时回归~\n我们在市集的场地里开辟了「核众食堂」线下店专区，精心复刻知名香疯了菜品——凉拌方便面！供大家在畅玩游戏之余，还能歇歇脚、补充能量~\n咱就是说，谁不想在玩游戏之余急头白脸吃一顿“香疯了！”凉拌方便面呢！\n\n「摊开玩」独立游戏市集将在 8 月 15 号 - 16 号，于北京朝阳区的东进国际中心与大家见面！\n目前，市集的周六门票仅有少量余票，请大家欲购从速。\n如果周六的门票不幸售罄，也欢迎大家购买周日门票前往哦，这两天是相同配置、相同体验~\n\n怎么购票呢？请用机核APP戳时间轴，直接跳转商品详情页了解详情~\n欢迎大家来「摊开玩」，一起吃好、喝好、玩好~",
-     "href": "https://www.gcores.com/products/1400",
-     "img": "https://image.gcores.com/a971131c26927db8ec7e17d16dd2cb3e-1600-750.jpg"
-    },
-    {
-     "at": 167,
-     "title": "预制菜",
-     "content": "到现场就能吃到机核主播们亲手制作的预制菜！",
-     "href": "",
-     "img": "https://image.gcores.com/41d6d059b3ba2ebc5e1e6de3648a92b1-1268-645.png"
-    },
-    {
-     "at": 254,
-     "title": "不止方便面",
-     "content": "还有汉堡和啤酒，以及各种神秘美食。",
-     "href": "https://www.gcores.com/articles/218026",
-     "img": "https://image.gcores.com/007dcc75bf994fece98b0aa14331a957-1080-1440.webp"
-    },
-    {
-     "at": 302,
-     "title": "游戏的人档案馆",
-     "content": "机核与游戏的人档案馆共同筹备的实体资料展示馆，将于 2026 年 8 月在北京东进国际中心开展。展馆将围绕中国游戏发展与玩家文化，集中展示游戏软件、硬件、出版物及相关历史资料，希望通过实体档案，保存和呈现中国玩家共同经历过的游戏记忆，让散落在玩家与行业中的资料能够被保存、被看见，也为研究中国游戏历史提供一个长期的实体空间。",
-     "href": "",
-     "img": "https://image.gcores.com/3d53e1aef1d798447ef89a7fdbb75d63-1706-1279.jpg"
-    },
-    {
-     "at": 448,
-     "title": "《GTA6》预告",
-     "content": "《侠盗猎车手6》特别前瞻节目“分量十足的一瞥”将于北京时间8月28日播出。据悉，预告将于28日凌晨3点在网飞首播，同日上午9点在 Rockstar Games 官方 YouTube 频道与《侠盗猎车手6》官网发布。",
-     "href": "https://www.gcores.com/articles/218058",
-     "img": "https://image.gcores.com/fa65b844b3b1bcd23b30b1f0216d82ce-1052-1052.webp"
-    },
-    {
-     "at": 561,
-     "title": "《影之刃零》即将预售",
-     "content": "8月6日，备受瞩目的国产武侠3A游戏《影之刃零》终于有了新消息，游戏制作方灵游坊（S-GAME）正式官宣——《影之刃零》将于8月12日早上10:00开启全平台预售，并将同步公开游戏售价以及PC版的详细配置需求。\n伴随预售开启，官方还将放出一段长达11分钟的全新实机演示视频，展示游戏剧情、角色、战斗系统等全新内容。",
-     "href": "https://www.gcores.com/articles/217994",
-     "img": "https://image.gcores.com/510855eaccab33c88cbe3a50a58061a3-2558-1346.webp"
-    },
-    {
-     "at": 640,
-     "title": "进步巨大",
-     "content": "没白延期，更期待了。",
-     "href": "",
-     "img": "https://image.gcores.com/a423887f9c8b61acecba36a01fa6f246-1464-801.png"
-    },
-    {
-     "at": 703,
-     "title": "游戏科学",
-     "content": "也该来点爆料了吧。",
-     "href": "",
-     "img": "https://image.gcores.com/51e62a786af29d9ed24f3b6b7abce576-1920-1080.jpg"
-    },
-    {
-     "at": 784,
-     "title": "科隆游戏展参展详情",
-     "content": "2026 科隆游戏展将于 8 月 26 日至 30 日举行，多家厂商已陆续公布参展阵容。\nXbox 将带来《使命召唤：现代战争4》《Gears of War: E-Day》《神鬼寓言》等作品；\nCapcom 展出《鬼武者：剑之道》《龙之信条2：黑暗觉者》；\nSEGA 带来《异形：隔离2》《异于天堂》《女神异闻录4 Revival》；\n此外还有《黎明行者之血》《控制：共振》，以及 KRAFTON 旗下 PUBG Studios 尚未公开的新作等。",
-     "href": "",
-     "img": "https://image.gcores.com/f800ab02531c3fa6fc4c3a264dd34a3c-845-556.png"
-    },
-    {
-     "at": 880,
-     "title": "《火焰之纹章 万缕千丝》直面会",
-     "content": "在《火焰之纹章 万缕千丝》直面会中，任天堂公布了游戏的最新预告及实机演示。官方确认，游戏进度会按照角色分别保存，玩家可同时推进四人故事。同时，限定版套装将于9月17日与游戏同步发售。",
-     "href": "https://www.gcores.com/articles/217962",
-     "img": "https://image.gcores.com/5379f9100f2fce77fea19e3da2e55abc-716-403.webp"
-    },
-    {
-     "at": 935,
-     "title": "蒲黄榆",
-     "content": "位于北京市丰台区的地名。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1003,
-     "title": "四个就是五个",
-     "content": "主角其实是中间白色的两位。",
-     "href": "",
-     "img": "https://image.gcores.com/37bc3409446ab2d3b1a9fe25df0ec014-1400-788.webp"
-    },
-    {
-     "at": 1080,
-     "title": "人物背景设定",
-     "content": "左上是蕾达。她是一名技艺极高的比维拉琴演奏者，同时也是舞者和战士。五年前发生的一起事件彻底改变了她的人生，此后她一直被复仇与怨念驱动，并为了复仇参加大剑斗祭。\n\n左下是凯伊。他来自宁静的利贝拉村，是个开朗、认真、非常重视家人的少年。原本和青梅竹马过着普通生活，但在15岁生日时遭遇变故，父亲被关进监狱。为了救出父亲，他参加了胜者能够实现一个愿望的“大剑斗祭”。他擅长长枪，也能骑乘驯化的“飞驼”跨越地形。\n\n右上是迪托利希。他是一名跨海来到鞑古扎的异乡剑士，而且官方已经确认：他来自《火焰纹章：风花雪月》的舞台“芙朵拉”。他的目的非常直接——不断寻找更强的对手，满足自己对战斗的渴望。他持有被称为“英雄遗产”的魔剑“安斯韦拉”，并拥有拉弥努的纹章。\n\n右下是赛奥朵拉。她是鞑古扎帝国属国萨拉米斯王国的年轻女王。她参加大剑斗祭的目的，是实现祖国长久以来的夙愿；此前公开剧情还确认她的父亲已经去世，因此她实际上已经承担起整个国家的命运。她性格非常强硬，官方形容她拥有“不论面对什么困难都不退缩”的意志，同时她喜欢的东西很直接：战斗，以及子民获得幸福。",
-     "href": "",
-     "img": "https://image.gcores.com/b158bc749c205671e094f88bcfa9f35c-1400-788.webp"
-    },
-    {
-     "at": 1177,
-     "title": "骑鸵鸟",
-     "content": "虎躯一震。",
-     "href": "",
-     "img": "https://image.gcores.com/153e8f6d27372539adce0dca9d1c6a4a-370-655.png"
-    },
-    {
-     "at": 1221,
-     "title": "凯伊的圣焰战技",
-     "content": "超大范围地图炮",
-     "href": "",
-     "img": "https://image.gcores.com/f40f08da5ac79d51be66440c5fc5aa47-1341-751.png"
-    },
-    {
-     "at": 1270,
-     "title": "迪托利希",
-     "content": "他是一名跨海来到鞑古扎的异乡剑士，而且官方已经确认：他来自《火焰纹章：风花雪月》的舞台“芙朵拉”。他的目的非常直接——不断寻找更强的对手，满足自己对战斗的渴望。他持有被称为“英雄遗产”的魔剑“安斯韦拉”，并拥有拉弥努的纹章。",
-     "href": "",
-     "img": "https://image.gcores.com/4c4ecef03b2f83799f106cd70c3760bb-344-684.png"
-    },
-    {
-     "at": 1302,
-     "title": "召唤怪兽",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/df4ace09006925f8f48ab0f190400e1e-1345-754.png"
-    },
-    {
-     "at": 1410,
-     "title": "地图大",
-     "content": "看来本作的内容量相当多了。",
-     "href": "",
-     "img": "https://image.gcores.com/0bd0ca7baef2357f36d39b29aff76d9c-1348-752.png"
-    },
-    {
-     "at": 1489,
-     "title": "二次元游戏",
-     "content": "有请双方选手入场。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1612,
-     "title": "今时不同往日",
-     "content": "演出这块，国内二游还挺权威。",
-     "href": "",
-     "img": "https://image.gcores.com/f42521526b73eb4bdd888263d41f9965-2335-1313.jpg"
-    },
-    {
-     "at": 1675,
-     "title": "《Palworld Online》",
-     "content": "新作是将《幻兽帕鲁》特有的深度、自由度和规模面向移动端再构筑的游戏，预计在2026年内上线。在这款游戏中，玩家将与帕鲁一起，自由探索无缝连接的广阔世界，找到隐藏其中的宝藏和故事线索，克服多种多样的挑战；玩家需要捕捉并培养帕鲁、探索新的区域，与帕鲁建立更紧密的联系。此外，玩家还可以在野外遇见其他玩家，组队挑战强敌或享受激烈的PVP战斗。同时玩家还可以与同伴们建立共同的据点，并将据点打造为建筑、防御、生活的中心区域。",
-     "href": "https://www.gcores.com/articles/217902",
-     "img": "https://image.gcores.com/a04f6c07292aae32d338afd3f63002c7-716-403.webp"
-    },
-    {
-     "at": 1753,
-     "title": "《仁王3》DLC推出",
-     "content": "《仁王3》DLC「庆安地狱变」定于8月19日推出，全新地图“江户庆安”&全新武器种类将会登场。在已沦为人间炼狱的江户，围绕灵石展开的又一场阴谋即将揭开序幕。兼具坚固盾牌与锐利长矛，攻防一体的全新武器“矛盾”与“忍矛盾”；可反复挑战随机生成战斗，并精选绘卷效果的“百境百怪绘卷”；更有全新高难度模式，为角色培养与战略布局带来更深层的可能性。",
-     "href": "https://www.gcores.com/articles/217662",
-     "img": "https://image.gcores.com/e8d2d447a835b8135971e118e7c71906-716-403.webp"
-    },
-    {
-     "at": 1797,
-     "title": "新武器",
-     "content": "全新武器种类“盾矛”（武士风格）与“忍盾矛”（忍者风格）登场。除了能施展以盾防御、以矛突刺的扎实基本战术之外，还可投掷盾牌发动中距离攻击。此外，还将同步追加以西班牙炼金术师为灵感来源的异国风格装备外观。敬请期待《仁王》系列首次亮相的“盾矛”与“忍盾矛”所带来的全新战斗体验。",
-     "href": "",
-     "img": "https://image.gcores.com/8be56bdd77bf9731bbc554335920dfa7-778-559.png"
-    },
-    {
-     "at": 1862,
-     "title": "新难度",
-     "content": "全新深度钻研玩法登场，玩家可反复挑战变化无穷的战斗，精心挑选全新装备“百境百怪绘卷”的附带效果。\n“百境百怪绘卷”是一种特殊装备，可通过挑战随机生成的战斗来不断强化。玩家将进入绘卷中的世界，与妖怪展开激战，获胜后即可将该绘卷解锁为装备，进一步提升自身实力。战斗内容根据敌人、关卡以及特殊规则等不同要素的组合而产生变化，变化种类高达数亿种，更有机会诞生价值极高的稀有绘卷。绘卷解锁为装备后，玩家亦可反复挑战，每次获胜后都能从绘卷附带的特殊效果中选择一项进行替换，逐步调整并优化自身配置。此外，本模式支持在线多人游玩。无论是单枪匹马挑战，还是与好友并肩作战，都能在激烈的死斗中一次次突破自我，打造更强大的理想角色。",
-     "href": "",
-     "img": "https://image.gcores.com/fc720b9beada6b1a9d6a67848deacee5-1920-1080.webp"
-    },
-    {
-     "at": 1949,
-     "title": "《控制: 共振》中国独家预告",
-     "content": "《控制：共振》将于2026年9月24日全球同步发售，登陆PlayStation 5、Xbox Series X|S、Mac及PC平台。",
-     "href": "https://www.bilibili.com/video/BV12HGV6UEXd/?spm_id_from=888.80997.embed_other.whitelist&t=1.519833&bvid=BV12HGV6UEXd&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/9de0f4c9aa1a0330b0ad96a36ac78176-1600-900.webp"
-    },
-    {
-     "at": 2033,
-     "title": "龙马的线下试玩体验",
-     "content": "感兴趣的朋友可以点击时间轴链接观看。",
-     "href": "https://www.bilibili.com/video/BV1jTM16yE9B/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/41ffdf5820f67404628c6a46b49231ec-1091-614.jpg"
-    },
-    {
-     "at": 2097,
-     "title": "局长出现",
-     "content": "杰西，一代主角。不知在本作中会有怎样的剧情。",
-     "href": "",
-     "img": "https://image.gcores.com/d2deb6a26c8a3f6a4b09aa1fb7a410a1-1339-750.png"
-    },
-    {
-     "at": 2245,
-     "title": "天坑",
-     "content": "熟悉的关卡设计。",
-     "href": "",
-     "img": "https://image.gcores.com/e8afb0aaefbc488c29b8898c61b98aaa-1340-747.png"
-    },
-    {
-     "at": 2300,
-     "title": "武器",
-     "content": "不同形态的武器只会在使用特定的招式时以变形形态出现，与其说是武器其实更像是个技能。",
-     "href": "",
-     "img": "https://image.gcores.com/733617af65fbfd4be639118a75978efb-1007-522.gif"
-    },
-    {
-     "at": 2427,
-     "title": "战斗爽",
-     "content": "本作的战斗体验提升非常大，不会像一代一样枯燥了。",
-     "href": "",
-     "img": "https://image.gcores.com/006a7a76397361edf51b1f03c5be8e1c-578-462.png"
-    },
-    {
-     "at": 2494,
-     "title": "控制重力",
-     "content": "就是《重力异想世界》了。",
-     "href": "",
-     "img": "https://image.gcores.com/1a5a754381403118add07cae198f64eb-1007-522.gif"
-    },
-    {
-     "at": 2562,
-     "title": "外山圭一郎",
-     "content": "外山圭一郎（日文名：外山 圭一郎），日本男编剧、游戏制作人，出生于宫崎县都城市，1994年毕业于东京造型大学。1999年加入索尼计算机娱乐公司（SCE），主导开发《寂静岭》《死魂曲》系列游戏；2012年担任《GRAVITY DAZE/重力眩晕》制作人，该作获日本游戏大奖2012年作品部门大奖。2020年从索尼互动娱乐（SIE）离职，同年与佐藤一信、大仓纯也共同创立独立游戏工作室Bokeh Game Studio。2021年公布工作室首款动作恐怖游戏《野狗子》，该作以1990年代香港为背景，融入附身战斗机制，于2024年登陆多平台。外山圭一郎参与编剧的恐怖题材电影《重返寂静岭》于2026年1月23日公映。",
-     "href": "",
-     "img": "https://image.gcores.com/140b8c335346e687d655fa0dda2a8d07-257-372.png"
-    },
-    {
-     "at": 2674,
-     "title": "飞檐走壁",
-     "content": "这位更是爽中爽。",
-     "href": "",
-     "img": "https://image.gcores.com/a4218fd9a083415cbab3c8fafdc0e83c-1053-584.png"
-    },
-    {
-     "at": 2794,
-     "title": "张琦",
-     "content": "张琦老师比较有代表性的角色包括《赛博朋克2077》的女 V、《英雄联盟》的莫甘娜和伊芙琳、《原神》的坎蒂丝与艾莉丝，以及《明日方舟》《无期迷途》《Apex英雄》等作品中的角色；动画方面参与过《无敌破坏王2》《冰雪奇缘2》《斗罗大陆》《风灵玉秀》等。",
-     "href": "",
-     "img": "https://image.gcores.com/a52674b2a49a2256a8d60d22f937efb4-263-262.png"
-    },
-    {
-     "at": 2842,
-     "title": "EA完成收购",
-     "content": "8 月 4 日，Electronic Arts（以下简称 EA）在官网宣布，由沙特主权财富基金 PIF、投资公司 Silver Lake 以及贾里德・库什纳（Jared Kushner）麾下投资公司 Affinity Partners 组成的财团，已完成对 EA 的收购。EA 今后将以这三家公司为新股东继续经营。",
-     "href": "https://www.gcores.com/articles/217974",
-     "img": "https://image.gcores.com/b678bbfd66391dad361669df5e9e291b-716-375.webp"
-    },
-    {
-     "at": 2912,
-     "title": "日常暴言",
-     "content": "本言论系用户投稿，不代表机核网观点。",
-     "href": "",
-     "img": "https://image.gcores.com/5e1fe62df9ea5cc51e0c178d0adbd07c-1007-520.gif"
-    },
-    {
-     "at": 3018,
-     "title": "降本增效",
-     "content": "随着沙特公共投资基金、私募股权基金银湖资本以及 Affinity Partners 等投资者完成了对 EA 的杠杆收购，公司将迎来全面的“降本增效”。据悉，随着EA现已完成私有化，公司也需承担180亿美元债务。为偿还约每年18亿美元的利息并保证利润，EA将面临大幅成本削减。\n据彭博社援引知情人士消息，削减成本是EA完成收购后的核心工作。EA已告知债券投资者，公司计划每年削减7亿美元成本，其中1.7亿美元属于“组织效率优化”。换言之，大规模裁员是不可避免的。\n值得一提的是，EA一直在推动员工使用人工智能技术以提高生产力。EA在2025年曾向投资者表示，希望通过AI辅助编写游戏代码并降低运营成本，从而实现大量的节省。公司还将重新评估旗下游戏阵容，这可能导致部分未来 IP 作品被取消或雪藏。",
-     "href": "https://www.gcores.com/articles/218064",
-     "img": "https://image.gcores.com/edeeea0d2f7089e72aeea97d3dc30259-716-375.webp"
-    },
-    {
-     "at": 3071,
-     "title": "旗下大赚的体育游戏",
-     "content": "《EA SPORTS FC》，《Madden NFL》和《College Football》。",
-     "href": "",
-     "img": "https://image.gcores.com/bbdda72f9ea8ffa54a788da08e73ac50-443-441.png"
-    },
-    {
-     "at": 3236,
-     "title": "当县长",
-     "content": "得赚钱！",
-     "href": "",
-     "img": "https://image.gcores.com/657288f323574df0870028ec8b6c42f0-1340-642.png"
-    },
-    {
-     "at": 3267,
-     "title": "索尼公布财报",
-     "content": "索尼集团公布了第一季度财报，表现超出了分析师的预期。据悉，索尼公司本季度营收为2.84万亿日元，营业利润同比增长40%至4765亿日元。归属股东净利润增长32%至3422亿日元，每股收益超预期逾25%。基于本季度的业绩表现，索尼将全年集团营收预期上调至12.5万亿日元，营业利润目标上调至1.72万亿日元。",
-     "href": "https://www.gcores.com/articles/217837",
-     "img": "https://image.gcores.com/e1ab3ecfef18354c05a58aac7a6a68b9-500-288.gif"
-    },
-    {
-     "at": 3444,
-     "title": "重申取消实体光盘",
-     "content": "索尼首席财务官陶琳在2026财年第一季度财报问答环节重申，公司不会改变从2028年1月起停止生产 PlayStation 实体游戏光盘的决定。此前，社交媒体出现了大量的反对声音，其中包括正式的请愿及抵制呼吁。陶琳对此回应称，索尼理解玩家的情感。不过，全面转向数字化的方向不会改变。",
-     "href": "https://www.gcores.com/articles/217833",
-     "img": "https://image.gcores.com/429b9b70cc46239d982dd1dc368451f6-550-309.webp"
-    },
-    {
-     "at": 3508,
-     "title": "《SAROS》",
-     "content": "一款第三人称弹幕动作射击游戏。游戏自4月30日发售后，前两周卖出约30万份，产生约2200万美元销售额。",
-     "href": "",
-     "img": "https://image.gcores.com/1986d9565d1a2b41b60207f1e3c6a88a-3840-2160.jpg"
-    },
-    {
-     "at": 3593,
-     "title": "音乐板块",
-     "content": "营收只有2.120万亿日元，营业利润却有4470亿。音乐业务用不到游戏业务一半的营收，做出了几乎一样多的营业利润。游戏板块利润率约9.9%，音乐约21.1%。",
-     "href": "",
-     "img": "https://image.gcores.com/ad5bf46af4a0f15ec47dd3288db1f527-1057-368.png"
-    },
-    {
-     "at": 3666,
-     "title": "龙之叹息",
-     "content": "龙眉紧皱。",
-     "href": "",
-     "img": "https://image.gcores.com/083f32783c1c342076ac58a718a6153e-1079-1275.jpeg"
-    },
-    {
-     "at": 3763,
-     "title": "世嘉于上海设立公司",
-     "content": "世嘉于日前宣布，正式在中国上海成立世嘉（上海）软件有限公司。据悉，新成立的世嘉上海将作为加强世嘉在中国业务基础的基地，开展知识产权和内容推广及营销活动。",
-     "href": "https://www.gcores.com/articles/217890",
-     "img": "https://image.gcores.com/af9750b332f17db9eb765d6e371980ab-565-353.webp"
-    },
-    {
-     "at": 3813,
-     "title": "炮烙之刑",
-     "content": "传说中商朝纣王时期的一种酷刑，主要形式是让受刑者在涂油的烧红铜柱上行走，最终坠入炭火中被烧死 。‌‌‌",
-     "href": "",
-     "img": "https://image.gcores.com/7c1c49eb7d9e84d6bc5117e7c0be3cd0-679-461.png"
-    },
-    {
-     "at": 3876,
-     "title": "法环真人电影拍摄完毕",
-     "content": "官方宣布真人电影《艾尔登法环》已完成拍摄，进入后期阶段，预计2028年3月3日上映。真人电影《艾尔登法环》由万代南梦宫娱乐和推出过《月光男孩》《瞬息全宇宙》等影片的A24共同制作，由Alexander Medawar Garland担任编剧和导演。影片在2026年春季正式开拍，拍摄工作约进行了100天。曾参与过《巫师》《魔戒》的道具师Sean Schofield在社媒表示：“在过去的6个月里，我们付出了汗水和努力，共同打造了最了不起的成果”，“我为我们取得的成就感到无比自豪”。",
-     "href": "https://www.gcores.com/articles/217817",
-     "img": "https://image.gcores.com/f0845fd5f63897f9c4903daf0f10a7c1-607-559.webp"
-    },
-    {
-     "at": 3971,
-     "title": "演员阵容",
-     "content": "Kit Connor (Warfare, Heartstopper)\nBen Whishaw (Skyfall, Paddington)\nCailee Spaeny (Alien: Romulus, Civil War)\nTom Burke (Furiosa: A Mad Max Saga, Black Bag)\nHavana Rose Liu (Bottoms)\nSonoya Mizuno (Ex Machina)\nJonathan Pryce (The Two Popes)\nRuby Cruz (Willow, Bottoms)\nNick Offerman (The Last of Us)\nJohn Hodgkinson\nJefferson Hall\nEmma Laird\nPeter Serafinowicz",
-     "href": "",
-     "img": "https://image.gcores.com/289429f6a9457d2b9ed3bba2a54052cf-4096-2062.webp"
-    },
-    {
-     "at": 3992,
-     "title": "《周刊少年Jump》发行量跌破百万",
-     "content": "日本杂志协会公布了《周刊少年Jump》4月~6月的平均发行量：98万5000册。这是自开始公布数据以来，《周刊少年Jump》的平均发行量首次低于100万册。\n集英社的《周刊少年Jump》创刊于1968年，起初为双周刊，1969年转为周刊，曾诞生过《阿拉蕾》《七龙珠》《城市猎人》《JOJO的奇妙冒险》《灌篮高手》《幽游白书》等漫画名作，为日本发行量最高的连载漫画杂志。1994年12月，该杂志的发行量创下了创刊以来的最高纪录：653万册。\n根据日本杂志协会的数据，讲谈社的《周刊少年Magazine》同期的平均发行量为28万1000册、小学馆的《周刊少年Sunday》同期平均发行量为12万册。",
-     "href": "https://www.gcores.com/articles/218043",
-     "img": "https://image.gcores.com/01fe642177694e89d720035b949fba99-716-403.webp"
-    },
-    {
-     "at": 4134,
-     "title": "网球王子完结",
-     "content": "8 月 4 日发售的《Jump SQ.》9 月号，正式刊登《新网球王子》第 477 话最终回。从 1999 年开启连载的原作，到 2009 年接档的续作，横跨 27 年的《网球王子》漫画系列，就此落下帷幕。",
-     "href": "",
-     "img": "https://image.gcores.com/226ff1ff929accc0d9fc487e8c1465dc-687-404.png"
-    },
-    {
-     "at": 4153,
-     "title": "《网球王子 心跳生存》",
-     "content": "剧情是网球部成员去孤岛进行强化合宿，途中遭遇暴风雨、船只搁浅，最后流落荒岛，开始找水、找食物、生火等“求生生活”。（其实是恋爱冒险游戏：玩家扮演女性角色，在5天的荒岛求生过程中和《网球王子》的角色互动、提升好感，最终进入不同恋爱结局。）",
-     "href": "",
-     "img": "https://image.gcores.com/53f100ad987fd25e786636cf1fc8927a-1849-668.png"
-    },
-    {
-     "at": 4254,
-     "title": "扭扭滑板车",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/eb28ae9e35d9dc791c35d685e07bb53d-516-595.png"
-    },
-    {
-     "at": 4327,
-     "title": "骑马运动",
-     "content": "你骑过马吗？",
-     "href": "",
-     "img": "https://image.gcores.com/9a43aab5f321e5f7f21333ff5795bf9d-436-519.png"
-    },
-    {
-     "at": 4360,
-     "title": "机核八角笼",
-     "content": "开一档真人格斗综艺，求求了。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 4448,
-     "title": "奔驰的龙马",
-     "content": "龙之快跑。",
-     "href": "",
-     "img": "https://image.gcores.com/450e155bd979a57cc04a9b3b2f82c395-1007-520.gif"
-    },
-    {
-     "at": 4547,
-     "title": "东野圭吾逝世",
-     "content": "东野圭吾先生已于7月23日凌晨因直肠癌逝世，在此谨致哀悼之意。\n东野圭吾先生的著作从1985年9月出版的处女作《放学后》开始， 包括2026年8月5日出版的最新作《永恒的记忆》 共计106册（不含合著）。曾出版《白夜行》《嫌疑犯X的献身》等畅销作品。",
-     "href": "https://www.gcores.com/articles/217615",
-     "img": "https://image.gcores.com/183bc689d99d40b6c778238012f1f0b1-716-348.webp"
-    },
-    {
-     "at": 4642,
-     "title": "生活习惯不好",
-     "content": "东野圭吾长期保持高强度创作和偏夜型的作息，也有饮酒等习惯。",
-     "href": "",
-     "img": "https://image.gcores.com/3849b0c90a5b0eeb3b03df515c52548f-974-655.png"
-    },
-    {
-     "at": 4706,
-     "title": "相关节目",
-     "content": "如果你对东野圭吾或者推理类的作品感兴趣，可以听听这期节目。",
-     "href": "https://www.gcores.com/radios/217801",
-     "img": "https://image.gcores.com/d4f2c95dcd844e150f8b0a68063879f8-731-606.png"
-    },
-    {
-     "at": 4746,
-     "title": "推理小说的分类",
-     "content": "本格推理：核心是“谜题 + 逻辑解答”；\n新本格：强调古典谜题、馆系、不可能犯罪，同时加入更现代、更夸张的叙事设计；\n社会派推理：案件只是入口，真正关注社会和现实问题；\n变格推理：相对于传统本格，更强调怪奇、幻想、变态心理、猎奇、非现实感。\n东野圭吾很多作品其实处在本格和社会派之间。",
-     "href": "",
-     "img": "https://image.gcores.com/408ebe5863ef8432d23a83c9c67de3ed-568-706.png"
-    },
-    {
-     "at": 4908,
-     "title": "人类兽人共存的深夜动画",
-     "content": "日媒报道，广播伦理与节目改善机构（BPO）青少年委员会在7月28日召开的会议中，对描写“人类与兽人共存的社会”、出现吸烟和嗑药场景的深夜动画，进行了表达自由和对青少年影响的讨论。",
-     "href": "https://www.gcores.com/articles/218048",
-     "img": "https://image.gcores.com/55ad708bc3f6537f2ee6745dc1bff21c-716-383.webp"
-    },
-    {
-     "at": 5012,
-     "title": "《尼古喵喵》",
-     "content": "借喵喻人喵，好看喵。",
-     "href": "",
-     "img": "https://image.gcores.com/e1b3511430d9f5d76a6a51697416f138-682-382.png"
-    },
-    {
-     "at": 5042,
-     "title": "抽搐的人",
-     "content": "到底是谁呢，好费解呀。",
-     "href": "",
-     "img": "https://image.gcores.com/9a9c7de9fb0b3139df5c0d1bfa255f3e-1177-625.png"
-    },
-    {
-     "at": 5115,
-     "title": "日本深夜节目",
-     "content": "日本有什么好看的深夜节目？了解的听众朋友可以在评论区讲讲。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 5279,
-     "title": "感谢收听",
-     "content": "感谢收听本期节目，您现在收听到的是《火焰之纹章回声：另一位英雄王》游戏原声带《ファイアーエムブレムのテーマ》，我们下期节目再见！",
-     "href": "https://music.163.com/song?id=542058101&uct2=U2FsdGVkX1/OYToANdANbTlUG7+BJt5uqcP1a9KxSl4=",
-     "img": "https://image.gcores.com/3d0aaf1105f7f6122bed63e45f651565-834-834.jpg"
-    }
-   ],
-   "length": 85377895,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/217789.json"
   }
  }
 }
