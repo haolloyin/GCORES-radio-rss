@@ -5,8 +5,8 @@
 <link>https://www.gcores.com/radios?filter=gcores</link>
 <description>机核出品的播客节目，按发布时间降序排列，每集附时间轴与参与者。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 04 Dec 2026 03:55:18 +0800</lastBuildDate>
-<pubDate>Fri, 04 Dec 2026 03:55:18 +0800</pubDate>
+<lastBuildDate>Fri, 04 Dec 2026 15:51:57 +0800</lastBuildDate>
+<pubDate>Fri, 04 Dec 2026 15:51:57 +0800</pubDate>
 <generator>gcores-rss</generator>
 <ttl>30</ttl>
 <atom:link href="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/gcores.xml" rel="self" type="application/rss+xml"/>
@@ -19,12 +19,12 @@
 <itunes:image href="https://www.gcores.com/android-chrome-256x256.png"/>
 <image><url>https://www.gcores.com/android-chrome-256x256.png</url><title>机核 GCORES · 机核出品</title><link>https://www.gcores.com/radios?filter=gcores</link></image>
 <item>
-<title>40 小时、110 小时和二周目：我们玩的是同一个《GTA 6》吗？（无剧透） | 游戏茶话会</title>
+<title>40 小时、110 小时和二周目：我们玩的是同一个《GTA 6》吗？ | 游戏茶话会</title>
 <link>https://www.gcores.com/radios/222859</link>
 <guid isPermaLink="false">gcores-radio-222859</guid>
 <pubDate>Thu, 03 Dec 2026 23:00:00 +0800</pubDate>
-<description>西蒙、萝卜与Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模看法一致，但在故事角色、恋爱、心流与玩法上的感受出现分歧。</description>
-<content:encoded><![CDATA[<p>西蒙、萝卜与Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模看法一致，但在故事角色、恋爱、心流与玩法上的感受出现分歧。</p>
+<description>西蒙、萝卜和Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模没有分歧，但在故事角色、恋爱、心流和玩法上的感受存在差异。</description>
+<content:encoded><![CDATA[<p>西蒙、萝卜和Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模没有分歧，但在故事角色、恋爱、心流和玩法上的感受存在差异。</p>
 <p><a href="https://www.gcores.com/radios/222859">🔗 在机核查看本集原始页面</a></p>
 <p>本期参与：西蒙、Nadya、萝萝又卜卜</p>
 <hr/>
@@ -94,7 +94,7 @@
 <itunes:author>机核 GCORES</itunes:author>
 <category>游戏茶话会</category>
 <itunes:keywords>游戏茶话会</itunes:keywords>
-<itunes:summary>西蒙、萝卜与Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模看法一致，但在故事角色、恋爱、心流与玩法上的感受出现分歧。</itunes:summary>
+<itunes:summary>西蒙、萝卜和Nadya分别以约40小时、110小时和二周目体验《GTA 6》，三人对游戏规模没有分歧，但在故事角色、恋爱、心流和玩法上的感受存在差异。</itunes:summary>
 <itunes:duration>1:11:00</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <itunes:episodeType>full</itunes:episodeType>
