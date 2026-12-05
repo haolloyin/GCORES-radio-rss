@@ -1,0 +1,370 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场BGM",
+   "img": "https://image.gcores.com/ee73b6eea24feb283cc3cddcc00e4c3d-1280-1280.jpg",
+   "url": "https://music.163.com/song?id=1592340&uct2=U2FsdGVkX1+n5hh/q4cfK/lg2Kc2vobcXsdVZvb8Qpg="
+  },
+  {
+   "startTime": 35,
+   "title": "欢迎收听"
+  },
+  {
+   "startTime": 46,
+   "title": "「吉考斯工业 × 女神异闻录5皇家版」",
+   "img": "https://image.gcores.com/8803e5fa16d36a643862e66c00dce8aa-1600-900.webp",
+   "url": "https://www.gcores.com/articles/223076"
+  },
+  {
+   "startTime": 113,
+   "title": "《不完全燃烧》测试预约",
+   "img": "https://image.gcores.com/474ebb2c11ae7995e4fda0d5b799ad31-716-403.webp",
+   "url": "https://www.gcores.com/articles/223094"
+  },
+  {
+   "startTime": 175,
+   "title": "《黑夜君临》",
+   "img": "https://image.gcores.com/209f3f5986e621ba3f2f9a10298f66ea-2560-1440.jpg"
+  },
+  {
+   "startTime": 220,
+   "title": "《黄昏血族》",
+   "img": "https://image.gcores.com/4d9c190edf1d1adb461ae5822869154d-716-426.webp"
+  },
+  {
+   "startTime": 275,
+   "title": "实机演示",
+   "img": "https://image.gcores.com/46f6a95867c8f22ac0bf3a593ee3050e-395-320.png"
+  },
+  {
+   "startTime": 380,
+   "title": "推荐配置",
+   "img": "https://image.gcores.com/02efff84300ed044bebcc0b330bdeb44-548-905.png"
+  },
+  {
+   "startTime": 458,
+   "title": "《烽火十四》实机演示",
+   "img": "https://image.gcores.com/98ce8404fc1ba60b15bfbe1cdd800dde-1263-713.webp",
+   "url": "https://www.gcores.com/articles/223091"
+  },
+  {
+   "startTime": 539,
+   "title": "脚本演出",
+   "img": "https://image.gcores.com/9f0f50634c69e27f4690c9537b346ab1-822-723.png"
+  },
+  {
+   "startTime": 599,
+   "title": "AI味儿",
+   "img": "https://image.gcores.com/d62b71d1395e8a8a45fafd5e034f185b-1289-559.png"
+  },
+  {
+   "startTime": 703,
+   "title": "《漫威钢铁侠》",
+   "img": "https://image.gcores.com/5c3a55b292b4a2eb90a2556aebea0119-716-403.webp",
+   "url": "https://www.gcores.com/articles/223104"
+  },
+  {
+   "startTime": 774,
+   "title": "少爷与我",
+   "img": "https://image.gcores.com/d8c8e44204c4987b44d6ac3cf56852e0-309-575.png"
+  },
+  {
+   "startTime": 845,
+   "title": "飞起来",
+   "img": "https://image.gcores.com/64c79af5ff6bdeda03278b1c777c8597-1252-738.png"
+  },
+  {
+   "startTime": 873,
+   "title": "噗噗噗",
+   "img": "https://image.gcores.com/b7b04eef14560e04871bbc46a84d061e-716-569.png"
+  },
+  {
+   "startTime": 937,
+   "title": "一代经典",
+   "img": "https://image.gcores.com/cb0c8933628aeaededb8bfaf9d7938fc-597-781.png"
+  },
+  {
+   "startTime": 966,
+   "title": "玩世不恭",
+   "img": "https://image.gcores.com/642c2ec0f3d3bec9976b248612853ae3-500-200.gif"
+  },
+  {
+   "startTime": 1078,
+   "title": "《上尉密令》",
+   "img": "https://image.gcores.com/d41196e6f1461f43948f076ffa35846b-759-559.png"
+  },
+  {
+   "startTime": 1118,
+   "title": "自定义战甲",
+   "img": "https://image.gcores.com/3c1c3829e9cb07baf09f2f0906a029f9-1332-741.png"
+  },
+  {
+   "startTime": 1182,
+   "title": "召唤战甲",
+   "img": "https://image.gcores.com/fe82e8c9e23c6143d188853ab6568ad0-293-190.png"
+  },
+  {
+   "startTime": 1249,
+   "title": "战甲点评",
+   "img": "https://image.gcores.com/323171a116a8b448930b666b1449a086-396-582.png"
+  },
+  {
+   "startTime": 1283,
+   "title": "纳米战甲",
+   "img": "https://image.gcores.com/9aebff9e70e1bf1fba594400d542498c-1068-560.png"
+  },
+  {
+   "startTime": 1327,
+   "title": "奥创现身",
+   "img": "https://image.gcores.com/980de09804b75f5c4b4569ef46f8a1da-1220-577.png"
+  },
+  {
+   "startTime": 1398,
+   "title": "命运多舛",
+   "img": "https://image.gcores.com/2e6e0bbeddf9174f3130cdbe8bfebdf3-716-403.webp"
+  },
+  {
+   "startTime": 1446,
+   "title": "神秘买家",
+   "img": "https://image.gcores.com/2e57b15696300fdc812952ec64a1dd55-1597-894.jpg"
+  },
+  {
+   "startTime": 1552,
+   "title": "期待满满",
+   "img": "https://image.gcores.com/ff139614eebc140ab0141c54e96ca502-1600-1757.webp"
+  },
+  {
+   "startTime": 1590,
+   "title": "记得预订",
+   "img": "https://image.gcores.com/c0ca880fcf30a82e20e5fcf84e601c1b-1896-1067.jpg"
+  },
+  {
+   "startTime": 1645,
+   "title": "《战锤40K：战争黎明4》",
+   "img": "https://image.gcores.com/4fd498dfe5b560240b8394c513a812b3-716-335.webp",
+   "url": "https://www.gcores.com/articles/222979"
+  },
+  {
+   "startTime": 1716,
+   "title": "特别好评",
+   "img": "https://image.gcores.com/e8e474ebfb31958136d0eb03e011caaf-1920-1080.webp"
+  },
+  {
+   "startTime": 1784,
+   "title": "《天外世界2》DLC",
+   "img": "https://image.gcores.com/69b04fc897d2378f20ce32fddd74e3ef-716-403.webp",
+   "url": "https://www.gcores.com/articles/223080"
+  },
+  {
+   "startTime": 1885,
+   "title": "《GTA6》更新问题",
+   "img": "https://image.gcores.com/3dca779c713d751f818f5122ce79ecfc-550-309.jpg"
+  },
+  {
+   "startTime": 2041,
+   "title": "《GTA6》原声专辑",
+   "img": "https://image.gcores.com/ec7cef6d5850a9e76c372b542367678c-1280-1280.jpg",
+   "url": "https://music.163.com/album?id=410784247&uct2=U2FsdGVkX19gUgtHjQYunVEXOdXk+Oo02h3je7R9rio="
+  },
+  {
+   "startTime": 2112,
+   "title": "罢工事件最新进展",
+   "img": "https://image.gcores.com/0b35498506a3b2cee29fa6ca6d86d51f-640-360.webp",
+   "url": "https://www.gcores.com/articles/206621"
+  },
+  {
+   "startTime": 2171,
+   "title": "投票失败",
+   "img": "https://image.gcores.com/dacee811353df4f4cd22d6053d032f71-4996-2822.webp"
+  },
+  {
+   "startTime": 2435,
+   "title": "盗版移植",
+   "img": "https://image.gcores.com/982bedbeec50f899766b31752fbdef93-419-731.png"
+  },
+  {
+   "startTime": 2516,
+   "title": "相关节目",
+   "img": "https://image.gcores.com/55a0e21e377b9c3bcec3ac35fb1ef09f-251-251.webp",
+   "url": "https://www.gcores.com/radios/222858"
+  },
+  {
+   "startTime": 2537,
+   "title": "网站链接",
+   "img": "https://image.gcores.com/3345328d090d4c7fd41d26c4505fb005-1372-1022.png",
+   "url": "https://portwatch-vi.xyz/"
+  },
+  {
+   "startTime": 2642,
+   "title": "假链接",
+   "img": "https://image.gcores.com/ad78cd13fcd255ad1dd98fcedc234543-674-617.png"
+  },
+  {
+   "startTime": 2704,
+   "title": "V社取消新品节",
+   "img": "https://image.gcores.com/fa54ba60a5a91aae5e9c6075ce213045-640-320.webp",
+   "url": "https://www.gcores.com/articles/222937"
+  },
+  {
+   "startTime": 2785,
+   "title": "开发者补偿",
+   "img": "https://image.gcores.com/6d81a2ed9828f56dbe84bb6733e96867-1038-311.webp"
+  },
+  {
+   "startTime": 2901,
+   "title": "AI泛滥",
+   "img": "https://image.gcores.com/f9b30cf0e961b5cfc03bf83073711cee-494-116.png"
+  },
+  {
+   "startTime": 2973,
+   "title": "暴雪人事变动",
+   "img": "https://image.gcores.com/89f78d2fa7112f737c880fdcda4e8ced-587-330.png",
+   "url": "https://news.blizzard.com/en-us/article/24315284/a-note-from-holly-longdale-and-ion-hazzikostas"
+  },
+  {
+   "startTime": 3035,
+   "title": "风暴要火！",
+   "img": "https://image.gcores.com/4f38f49a295825ab059f3d53a3c01ff3-739-367.png"
+  },
+  {
+   "startTime": 3184,
+   "title": "Smilegate扩大合作",
+   "img": "https://image.gcores.com/b1458121429e032908650097946f7769-656-365.png"
+  },
+  {
+   "startTime": 3318,
+   "title": "陶德专访",
+   "img": "https://image.gcores.com/9116db816e499372739a07f0d7c65b08-537-360.png"
+  },
+  {
+   "startTime": 3378,
+   "title": "还需两年"
+  },
+  {
+   "startTime": 3506,
+   "title": "《雷曼：传奇再叙》",
+   "img": "https://image.gcores.com/a7caaac1a5e701ff579667e114b169b8-1920-1080.webp",
+   "url": "https://www.gcores.com/articles/223077"
+  },
+  {
+   "startTime": 3600,
+   "title": "不出圈",
+   "img": "https://image.gcores.com/f504c855511503bf2a289868bcc73887-1381-963.png"
+  },
+  {
+   "startTime": 3675,
+   "title": "《雷曼：起源》增强版",
+   "img": "https://image.gcores.com/da67b2f215bc6c1002d7bc4ebca2e0cc-2560-1440.jpg"
+  },
+  {
+   "startTime": 3743,
+   "title": "《地铁2039》实机演示",
+   "img": "https://image.gcores.com/d8f44c025e0d1445bfd977ee8d26300f-1280-720.jpg",
+   "url": "https://www.bilibili.com/video/BV1t2k6zHE6t/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f"
+  },
+  {
+   "startTime": 3775,
+   "title": "德米特里·格鲁克夫斯基",
+   "img": "https://image.gcores.com/41a192de20cf8984ec59c9d20d5c9116-258-351.png"
+  },
+  {
+   "startTime": 3869,
+   "title": "老死",
+   "img": "https://image.gcores.com/885130a2c6ec14db011b9811537b1765-1059-657.png"
+  },
+  {
+   "startTime": 3883,
+   "title": "《丝之歌》免费DLC",
+   "img": "https://image.gcores.com/bffc111611b7d736b780ac2db0616b9c-716-403.webp"
+  },
+  {
+   "startTime": 3961,
+   "title": "《星布谷地》",
+   "img": "https://image.gcores.com/afd6066084f88c995a4167d01dedfb7d-673-381.png"
+  },
+  {
+   "startTime": 4019,
+   "title": "《白银之城》",
+   "img": "https://image.gcores.com/921dfdf5affb92eb298e7f2fe5b60926-627-353.webp"
+  },
+  {
+   "startTime": 4053,
+   "title": "《雷顿教授》系列新作",
+   "img": "https://image.gcores.com/d295b6cdc460de6b9c356b48fa7bcb18-474-265.png"
+  },
+  {
+   "startTime": 4163,
+   "title": "没有竞品",
+   "img": "https://image.gcores.com/3a3ae1651823660065f19c6876ea69b5-1066-599.png"
+  },
+  {
+   "startTime": 4247,
+   "title": "大泉洋",
+   "img": "https://image.gcores.com/967a6479654f3b9310e130ada02e15f6-488-641.png"
+  },
+  {
+   "startTime": 4386,
+   "title": "今田美樱",
+   "img": "https://image.gcores.com/880cebdd4640989c859305cef5be5a0e-470-411.png"
+  },
+  {
+   "startTime": 4448,
+   "title": "日野晃博",
+   "img": "https://image.gcores.com/3e6a24c68ec4c525714932dbddc86ab4-674-702.png"
+  },
+  {
+   "startTime": 4525,
+   "title": "难以破圈",
+   "img": "https://image.gcores.com/4e26cd372a9fd2c48c774b12e170af3f-550-310.jpg"
+  },
+  {
+   "startTime": 4610,
+   "title": "爱上雷顿教授",
+   "img": "https://image.gcores.com/0d7534247453c6cbf70e475c6c036d29-344-396.png"
+  },
+  {
+   "startTime": 4682,
+   "title": "想出圈",
+   "img": "https://image.gcores.com/2eaf429a1f5ec0d36e84082c6bc9ecbe-494-763.png"
+  },
+  {
+   "startTime": 4754,
+   "title": "购买推荐",
+   "img": "https://image.gcores.com/ae5017661888829b4cb32312c7b34e71-634-357.png"
+  },
+  {
+   "startTime": 4871,
+   "title": "《二之国》",
+   "img": "https://image.gcores.com/45e19043930abdf66c93f4404e95627f-1099-484.png"
+  },
+  {
+   "startTime": 4958,
+   "title": "聪明豆包",
+   "img": "https://image.gcores.com/78d8a2f9974ca903e02858f05c023eab-311-313.png"
+  },
+  {
+   "startTime": 4976,
+   "title": "《星之卡比：跃然世界》",
+   "img": "https://image.gcores.com/d12c0b74530e0bc289802cc4309b16b4-415-303.png"
+  },
+  {
+   "startTime": 5004,
+   "title": "采用钥匙卡",
+   "img": "https://image.gcores.com/2ed85f6703819617d6ef8a89feeb6c92-604-291.png"
+  },
+  {
+   "startTime": 5117,
+   "title": "动视新工作室",
+   "img": "https://image.gcores.com/941b07e0ed26af15b72bfd801bdab44f-716-386.webp",
+   "url": "https://www.gcores.com/articles/223108"
+  },
+  {
+   "startTime": 5184,
+   "title": "感谢收听",
+   "img": "https://image.gcores.com/5e80953519eed2755afe61ff78d52518-1280-1280.jpg",
+   "url": "https://music.163.com/song?id=1592377&uct2=U2FsdGVkX18NUitjRU/ciOdhHgzbV9gFPm4c4r+5j0E="
+  }
+ ]
+}
