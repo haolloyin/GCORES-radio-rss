@@ -1,0 +1,330 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场BGM",
+   "img": "https://image.gcores.com/6778b77eaa2e94806d43d434c6ae2352-640-336.webp"
+  },
+  {
+   "startTime": 89,
+   "title": "GTA暖暖",
+   "img": "https://image.gcores.com/986e5dad3881d3649a9b6f0b671fcf02-2158-3836.jpg"
+  },
+  {
+   "startTime": 170,
+   "title": "英语犯罪俚语研究",
+   "img": "https://image.gcores.com/afd6833d71d678050c8ff5a03408cc8c-1486-836.png"
+  },
+  {
+   "startTime": 242,
+   "title": "“GTA”",
+   "img": "https://image.gcores.com/96daf8fe7d36b2d682853102bf186149-1280-1031.webp"
+  },
+  {
+   "startTime": 295,
+   "title": "地海",
+   "img": "https://image.gcores.com/2b4f7fd046a27988caac0bb06a951be9-560-560.jpg",
+   "url": "https://www.gcores.com/albums/308"
+  },
+  {
+   "startTime": 324,
+   "title": "说文解字环节",
+   "img": "https://image.gcores.com/f29c80e9c9881a29424a33e4e36fb611-1920-1080.jpg"
+  },
+  {
+   "startTime": 424,
+   "title": "KIA boys",
+   "img": "https://image.gcores.com/58e07181332f37dd8ac24d169894aeeb-1152-768.jpg"
+  },
+  {
+   "startTime": 447,
+   "title": "缺少防盗器"
+  },
+  {
+   "startTime": 483,
+   "title": "KIA挑战",
+   "img": "https://image.gcores.com/a16c7324fd93a6ac47feb6fdaba48db4-700-350.webp"
+  },
+  {
+   "startTime": 624,
+   "title": "定罪标准",
+   "img": "https://image.gcores.com/a8dad08a1715a1c26acb11be94ec5193-768-1152.jpg"
+  },
+  {
+   "startTime": 710,
+   "title": "辩护策略",
+   "img": "https://image.gcores.com/07b74162477561755bbc26ea3e92440a-350-233.jpg"
+  },
+  {
+   "startTime": 799,
+   "title": "犯罪率降低",
+   "img": "https://image.gcores.com/8e508b457684369ac151dc6f4e57dde8-2048-1536.webp"
+  },
+  {
+   "startTime": 855,
+   "title": "犯罪游戏里的警察",
+   "img": "https://image.gcores.com/ea68885abc5e4e0c42af4e72840d0d55-1400-700.avif"
+  },
+  {
+   "startTime": 987,
+   "title": "执法经验丰富",
+   "img": "https://image.gcores.com/dd3d34966d51c6144d8fc348e552ac40-1920-1345.avif"
+  },
+  {
+   "startTime": 1043,
+   "title": "现实中的警用无线电",
+   "img": "https://image.gcores.com/dc7c0dbf9ef68f34ddbfcbc7ec533fee-2560-1706.webp"
+  },
+  {
+   "startTime": 1127,
+   "title": "扫描器",
+   "img": "https://image.gcores.com/662355b9ae3aae147e9bf6f0438311ba-2682-1964.jpg"
+  },
+  {
+   "startTime": 1149,
+   "title": "监听民航对话",
+   "img": "https://image.gcores.com/5e0e6621aa58f7bf6d9e27658da48909-1280-720.jpg"
+  },
+  {
+   "startTime": 1199,
+   "title": "GTA中的警方无线电",
+   "img": "https://image.gcores.com/fd2c911a4bb20593ae5388f2271f3432-1366-656.webp"
+  },
+  {
+   "startTime": 1322,
+   "title": "调度员的声音",
+   "img": "https://image.gcores.com/443bc6f86b450555b97c547c4cede96b-1456-816.jpg"
+  },
+  {
+   "startTime": 1385,
+   "title": "认识一个",
+   "img": "https://image.gcores.com/328ff376eadba31234de3ccc2bcd1ffd-1280-720.jpg"
+  },
+  {
+   "startTime": 1429,
+   "title": "PSAP",
+   "img": "https://image.gcores.com/8c51cdbcbb4c0c9ad6ce6aace193454a-568-320.avif"
+  },
+  {
+   "startTime": 1535,
+   "title": "经典台词",
+   "img": "https://image.gcores.com/f4b88da773fd5016bd5ebbd0384bc6cd-596-335.jpg"
+  },
+  {
+   "startTime": 1651,
+   "title": "调度",
+   "img": "https://image.gcores.com/09f57ca1c481cccb4f750d0eccf9d61d-596-335.jpg"
+  },
+  {
+   "startTime": 1697,
+   "title": "绷住",
+   "img": "https://image.gcores.com/012ebbbbc6979273e3108a30527ecc3e-554-554.jpg"
+  },
+  {
+   "startTime": 1739,
+   "title": "大部分是女性",
+   "img": "https://image.gcores.com/b37c54cd6f3925a24d2b0eebc6f8ff9a-568-454.avif"
+  },
+  {
+   "startTime": 1803,
+   "title": "离职率高",
+   "img": "https://image.gcores.com/b9db22fea4a26718cbe925a7a7affba5-600-433.jpg"
+  },
+  {
+   "startTime": 1829,
+   "title": "英雄事迹",
+   "img": "https://image.gcores.com/234942502e49d34c448c63252d921ba1-1440-960.avif"
+  },
+  {
+   "startTime": 1912,
+   "title": "调度员的工作",
+   "img": "https://image.gcores.com/135ea88ebc5ff48c930ee7e7bb05026d-733-486.jpg"
+  },
+  {
+   "startTime": 1995,
+   "title": "警情级别",
+   "img": "https://image.gcores.com/327d8abbd100212a13fcb84b2c121ee5-597-585.png"
+  },
+  {
+   "startTime": 2108,
+   "title": "巡警武备",
+   "img": "https://image.gcores.com/a82cc8042fa90dd1cdc574aafe41977d-1049-700.webp"
+  },
+  {
+   "startTime": 2143,
+   "title": "北好莱坞枪战",
+   "img": "https://image.gcores.com/c15fdee924f2a1e03bc7fbe9ead3d6f7-583-343.jpg"
+  },
+  {
+   "startTime": 2202,
+   "title": "“步枪巡逻”计划",
+   "img": "https://image.gcores.com/925a220a6c2ed80f074946f7e9602f51-600-400.avif"
+  },
+  {
+   "startTime": 2241,
+   "title": "长度很重要",
+   "img": "https://image.gcores.com/33445cb283327ea2950e7ed11b35646e-1280-720.jpg"
+  },
+  {
+   "startTime": 2284,
+   "title": "《边境杀手》",
+   "img": "https://image.gcores.com/458840c6645884b6252a122cc8079fb2-2388-961.jpg"
+  },
+  {
+   "startTime": 2344,
+   "title": "美警巡逻步枪",
+   "img": "https://image.gcores.com/3672e384670fa6e25322b737bee65c3d-800-493.webp"
+  },
+  {
+   "startTime": 2403,
+   "title": "SWAT",
+   "img": "https://image.gcores.com/c67965b46a4c7df009998a9dc002a04a-554-554.jpg"
+  },
+  {
+   "startTime": 2460,
+   "title": "爱用代号",
+   "img": "https://image.gcores.com/e3ecedb53f31fc7ede5c0bde6f58ab52-1200-675.webp"
+  },
+  {
+   "startTime": 2539,
+   "title": "“白话运动”",
+   "img": "https://image.gcores.com/fa98edb0d10bc4bdb166850f627a4ef8-1928-1280.webp"
+  },
+  {
+   "startTime": 2563,
+   "title": "调度标准",
+   "img": "https://image.gcores.com/e76c4da569625eb7910fba28b0e993e0-1379-1475.webp"
+  },
+  {
+   "startTime": 2633,
+   "title": "“至少两人”",
+   "img": "https://image.gcores.com/b7bc883292bb62d13e218585d9a7be20-2000-1175.webp"
+  },
+  {
+   "startTime": 2706,
+   "title": "“BOLO”",
+   "img": "https://image.gcores.com/402aa28320d6d412400d08ba4c40f1cc-764-401.jpg"
+  },
+  {
+   "startTime": 2833,
+   "title": "“K9”",
+   "img": "https://image.gcores.com/7512af8beecb83f3a32651e47120a2f3-960-1449.jpg"
+  },
+  {
+   "startTime": 2866,
+   "title": "家暴",
+   "img": "https://image.gcores.com/b2314fe64c39b31c6cdc08b1604b8279-1200-800.jpg"
+  },
+  {
+   "startTime": 2914,
+   "title": "警督",
+   "img": "https://image.gcores.com/ed574ea57018761878ef7931a834c654-596-335.jpg"
+  },
+  {
+   "startTime": 3027,
+   "title": "全军出击",
+   "img": "https://image.gcores.com/697a9da868988cfd29195bf0107431d3-1600-960.webp"
+  },
+  {
+   "startTime": 3064,
+   "title": "战术单位",
+   "img": "https://image.gcores.com/9648ede34a2f2570f29eb63bcd671bf3-678-452.jpg"
+  },
+  {
+   "startTime": 3085,
+   "title": "破门组",
+   "img": "https://image.gcores.com/973789ef6806f6dcd2456b31d46b9c3e-1000-571.webp"
+  },
+  {
+   "startTime": 3148,
+   "title": "独特警情",
+   "img": "https://image.gcores.com/16f05a8539d4d65bd365bb3b27d0d053-1200-762.jpg"
+  },
+  {
+   "startTime": 3172,
+   "title": "帮派专案组",
+   "img": "https://image.gcores.com/8d0d2fbdcca25c2fac0e492038d88715-600-379.avif"
+  },
+  {
+   "startTime": 3199,
+   "title": "ATF",
+   "img": "https://image.gcores.com/8e5e2e04a28ec43642440a7626b6be63-700-420.jpg"
+  },
+  {
+   "startTime": 3255,
+   "title": "“Supervisor”",
+   "img": "https://image.gcores.com/255992f8929cce6043142254ebe45c67-1280-720.jpg"
+  },
+  {
+   "startTime": 3353,
+   "title": "“PIT”",
+   "img": "https://image.gcores.com/20de2acae4626144a8d60166a893f4c6-600-340.gif"
+  },
+  {
+   "startTime": 3466,
+   "title": "过于危险",
+   "img": "https://image.gcores.com/f8924eb33e68f1d5106d92ae730fd63f-500-285.jpg"
+  },
+  {
+   "startTime": 3550,
+   "title": "符合现实",
+   "img": "https://image.gcores.com/cbf12fdcc5dd3442b1fe4c0b66a30ef6-640-360.webp"
+  },
+  {
+   "startTime": 3645,
+   "title": "BOLO流程",
+   "img": "https://image.gcores.com/43110a54d52e8061ce6ba8aaa1c8ecd2-1200-675.webp"
+  },
+  {
+   "startTime": 3816,
+   "title": "警犬战术",
+   "img": "https://image.gcores.com/7b0a47b51c5589bb4bf48fbd5baa4b67-1280-720.jpg"
+  },
+  {
+   "startTime": 3882,
+   "title": "犬种",
+   "img": "https://image.gcores.com/fd929d752e03666bab92fdef7d0c1a2b-1200-799.webp"
+  },
+  {
+   "startTime": 3958,
+   "title": "5-o",
+   "img": "https://image.gcores.com/5a36133fa9279d6bbde479d7984c92db-360-310.webp"
+  },
+  {
+   "startTime": 3993,
+   "title": "“10 codes”",
+   "img": "https://image.gcores.com/9b749e68fc48925a798d003a3978e06a-452-678.jpg"
+  },
+  {
+   "startTime": 4147,
+   "title": "米兰达权利",
+   "img": "https://image.gcores.com/b42ea0881ce9c48bfa1707e33309cb98-620-372.jpg"
+  },
+  {
+   "startTime": 4212,
+   "title": "责任实权不对等",
+   "img": "https://image.gcores.com/63fcf6d0bd564af3dae9010bc98e086f-600-433.jpg"
+  },
+  {
+   "startTime": 4429,
+   "title": "《超英派遣中心》",
+   "img": "https://image.gcores.com/2d0f77a104cd3ff90b7b5f82e6f439a0-596-335.jpg"
+  },
+  {
+   "startTime": 4432,
+   "title": "《这就是警察》",
+   "img": "https://image.gcores.com/b58161e712214f461e7246ed4015c758-1920-1080.jpg"
+  },
+  {
+   "startTime": 4464,
+   "title": "期待线上模式！",
+   "img": "https://image.gcores.com/406b7aef9330f7671071cb39bce61b0b-739-415.jpg"
+  },
+  {
+   "startTime": 4535,
+   "title": "结尾",
+   "img": "https://image.gcores.com/f7878edcd36890c663f55a3781b17b6d-739-415.jpg"
+  }
+ ]
+}
