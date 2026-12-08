@@ -1,5 +1,458 @@
 {
  "items": {
+  "223033": {
+   "id": "223033",
+   "guid": "gcores-radio-223033",
+   "title": "【免费试听】历史中的大与小 前言",
+   "category_raw": "机核有声书",
+   "category": "机核有声书",
+   "published_at": "2026-12-08T23:53:46+08:00",
+   "duration": 134,
+   "audio": "https://alioss.gcores.com/uploads/audio/0981267b-0de1-44d4-829f-2dbd87342952.mp3",
+   "page_url": "https://www.gcores.com/radios/223033",
+   "image": "https://image.gcores.com/aae8b345-66c4-416c-9209-c2a3eca08251.jpeg",
+   "summary": "马伯庸有声书《历史中的大与小》前言介绍，这是一本散装历史随笔集，收录其十年间的小文章，内容涉及陪孩子读古文、古人牙疼史、批改蒲松龄“高考作文”、探访秦宫大墓等，作者称写作时充满表达欲与好奇心。",
+   "content_html": "<h2>内容简介</h2>\n<p>这是一本散装的历史随笔集，收录了我过去十年零零散散写的一些小文章。真的，特别散装。其中有我陪孩子读古文名篇的亲身经历、有我牙疼时为转移痛苦而总结的古人牙疼史，有对蒲松龄“高考作文”的批改意见，还有我探访秦宫大墓时开的脑洞。甚至还有明代抗日援朝义士的纪念文和敦煌归义军的电影剧本，东拉西扯，天南地北。如果说它们有什么共同之处的话，我写这些文章时，没什么杂念，只有充沛、纯粹甚至有点过剩的表达欲与好奇心。</p>\n<p>如果历史有锁孔，好奇心就是那把金钥匙。</p>\n<h2>作者简介</h2>\n<p>马伯庸，作家。人民文学奖、朱自清散文奖、茅盾新人奖、骏马奖得主。其作品被评为沿袭“‘五四’以来历史文学创作的谱系”，致力于对“历史可能性小说”的探索。</p>\n<p>代表作：《桃花源没事儿》《食南之徒》《太白金星有点烦》《长安的荔枝》《大医》《两京十五日》《显微镜下的大明》《长安十二时辰》《古董局中局》等。</p>\n<h2>有声书制作</h2>\n<p>演播：张科学</p>\n<p>出品：名田文化</p>",
+   "participants": [
+    "张科学"
+   ],
+   "media_id": "23504",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 2155116,
+   "chapters_url": ""
+  },
+  "223159": {
+   "id": "223159",
+   "guid": "gcores-radio-223159",
+   "title": "15 年后，我终于通关了《时之笛》",
+   "category_raw": "游戏茶话会",
+   "category": "游戏茶话会",
+   "published_at": "2026-12-08T23:00:00+08:00",
+   "duration": 4369,
+   "audio": "https://alioss.gcores.com/uploads/audio/0e4a03d0-7f70-4d7a-be62-2a66e99d4a53.mp3",
+   "page_url": "https://www.gcores.com/radios/223159",
+   "image": "https://image.gcores.com/8ad9a9f77c1110bc14298e283abe95f3-1600-900.jpg",
+   "summary": "Jerry 分享自己从 3DS 时期多次尝试后，终于在最新《塞尔达传说：时之笛》重置版通关的经历，并讨论这款 28 年前的开创性作品在今日重制后的体验，以及它为何值得一再被重塑。",
+   "content_html": "<p>本期时间轴制作：猪猪米 </p>\n<p>这周，Jerry 终于把最新的《塞尔达传说：时之笛》重置版通关了。之所以说「终于」，是因为打从 3DS 时期他就尝试游玩，但等到这次的重置版才真正通关。</p>\n<p>一款 28 年前开天辟地的神作，在今天焕然一新之后究竟体验如何？这款久负盛名的游戏，又为什么值得一再被重塑？</p>",
+   "participants": [
+    "说书人Jerry",
+    "Nadya",
+    "雪豆"
+   ],
+   "media_id": "23568",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场音乐",
+     "content": "您现在收听到的是《塞尔达传说: 时之笛》重制版的标题音乐。",
+     "href": "https://www.bilibili.com/video/BV1BgWv6dEUb/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/17186fa6145871b9acdf7bfdd4c301a6-501-508.png"
+    },
+    {
+     "at": 25,
+     "title": "欢迎收听",
+     "content": "大家好！欢迎收听本期茶话会节目，本期成员为jerry、Nadya和雪豆。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 50,
+     "title": "三角力量",
+     "content": "所以谁是勇气，谁是智慧，谁是力量？",
+     "href": "",
+     "img": "https://image.gcores.com/6f4be0888808d52d59ca239279294061-320-277.png"
+    },
+    {
+     "at": 78,
+     "title": "《塞尔达传说 时之笛 3D》",
+     "content": "《塞尔达传说 时之笛 3D》是GREZZO开发的动作冒险游戏，《塞尔达传说͏ 时之笛》的重制版，于2011年6月16日在任天堂3DS发行。",
+     "href": "",
+     "img": "https://image.gcores.com/4a526b55c7119f6c0c0a2a088e2f43b6-536-490.webp"
+    },
+    {
+     "at": 90,
+     "title": "《塞尔达传说：魔吉拉的面具 3D》",
+     "content": "《塞尔达传说：魔吉拉的面具 3D》是由GREZZO开发、任天堂发行的动作冒险游戏，为2000年N64平台《塞尔达传说：魔吉拉的面具》的重制版，2015年2月13日起陆续登陆北美等地区的任天堂3DS平台。该作延续《塞尔达传说：时之笛》故事框架。",
+     "href": "",
+     "img": "https://image.gcores.com/f2adc1816d305f4620df4ce9768a0418-536-490.webp"
+    },
+    {
+     "at": 129,
+     "title": "来自28年后的剧透预警",
+     "content": "《时之笛》的故事还是很值得亲自体验的，没通关的听友可以谨慎收听。",
+     "href": "",
+     "img": "https://image.gcores.com/36c684021afe56f344607412c5fb5046-540-304.jpg"
+    },
+    {
+     "at": 211,
+     "title": "GPRS",
+     "content": "General Packet Radio Service（通用分组无线服务），俗称 2.5G，是搭建在 GSM（2G）网络之上的分组数据业务。它改变了早期电路交换按时间计费的模式，采用分组传输、按流量计费，支持永久在线，理论最高速率 171.2 kbps，实际网速较低，多用于早期手机上网、彩信、即时通讯。",
+     "href": "",
+     "img": "https://image.gcores.com/53279e015d37932394b7d5a017ac781b-264-264.png"
+    },
+    {
+     "at": 280,
+     "title": "主机豆",
+     "content": "中国把主机带到大学寝室第一人。",
+     "href": "",
+     "img": "https://image.gcores.com/1e5c0c95c0c2b8f41a1680bbb1ecec86-564-637.png"
+    },
+    {
+     "at": 280,
+     "title": "《神之手》",
+     "content": "由三上真司与稻船英志联手打造，Clover Studio开发，Capcom于2006年9月14日在PS2平台发行的动作游戏。游戏以流浪汉Gene为主角，讲述他为救助女性被砍断右手后获得传说中“神之手”的故事，主题被概括为“暴力、暴力、暴力和搞笑”，具有B级片审美与80年代动作漫画风格，并采用独特的越肩视角与招式自定义系统。",
+     "href": "",
+     "img": "https://image.gcores.com/5cf7345b7e7ea6a09f038bd60d2c409e-602-830.png"
+    },
+    {
+     "at": 332,
+     "title": "3DS和NS2画面对比",
+     "content": "以3DS这个重制画面，进入这个世界确实有点难。",
+     "href": "",
+     "img": "https://image.gcores.com/b8256fa6fb62771328df997440d375cd-1152-2048.png"
+    },
+    {
+     "at": 450,
+     "title": "NS2是对的",
+     "content": "《时之笛》应该是很多人买NS2的理由吧。",
+     "href": "",
+     "img": "https://image.gcores.com/5a9a6928585e98f44c85e0762d3c854d-1562-872.png"
+    },
+    {
+     "at": 561,
+     "title": "林克对比图",
+     "content": "又真实又卡通。",
+     "href": "",
+     "img": "https://image.gcores.com/7996217f832fbe398083d13c191165af-1566-877.png"
+    },
+    {
+     "at": 586,
+     "title": "《旷野之息》的林克",
+     "content": "《旷野之息》的场景美术和角色就兼容得很好。",
+     "href": "",
+     "img": "https://image.gcores.com/1067c431d15741edcc21197244a27a48-1019-570.png"
+    },
+    {
+     "at": 607,
+     "title": "欧式素描",
+     "content": "欧式素描是源自欧洲的单色造型艺术体系，依托解剖、透视、明暗规律塑造形体，自文艺复兴走向成熟，后经学院派系统化，既作为绘画雕塑的基础训练，也具备独立的审美价值，风格从严谨写实到自由表现多元并存。",
+     "href": "",
+     "img": "https://image.gcores.com/63193f40c80b37cdeddc2f18bbafdcf8-1280-720.webp"
+    },
+    {
+     "at": 621,
+     "title": "成年林克",
+     "content": "也太帅了！",
+     "href": "",
+     "img": "https://image.gcores.com/5d982d69053e8fd4d1a451ad4c14162e-1500-2000.jpg"
+    },
+    {
+     "at": 704,
+     "title": "恐怖谷",
+     "content": "是森政弘于 1970 年提出的假说：随着人造形象的拟人程度提高，人们对它的好感上升；当形象高度接近人类却仍存在细微不协调时，好感会急剧下降，带来诡异不安的感受；若达到和真人无法区分的程度，好感再度回升。",
+     "href": "",
+     "img": "https://image.gcores.com/ec4e2ed9e485717795078ea4e9c2fe28-1066-826.png"
+    },
+    {
+     "at": 725,
+     "title": "《勇者斗恶龙7 重制版》",
+     "content": "官方在网上分享了人偶的制作过程。",
+     "href": "https://www.bilibili.com/video/BV1Pfn4znExm/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/a642eeb2918fcad8b49573a5b0d4ed4b-1368-776.png"
+    },
+    {
+     "at": 781,
+     "title": "现实的肌理",
+     "content": "美丽的海拉鲁，我的故乡~",
+     "href": "",
+     "img": "https://image.gcores.com/2956bbce679b69e0a6bb6a1d778ed2ea-1566-875.png"
+    },
+    {
+     "at": 823,
+     "title": "原版画面",
+     "content": "有没有当年玩过原版的分享一下感受？",
+     "href": "",
+     "img": "https://image.gcores.com/2fec7291d02cf3ed0f507b4ffc937bc4-1562-872.png"
+    },
+    {
+     "at": 922,
+     "title": "《塞尔达传说：时之笛3D》广告",
+     "content": "罗宾·威廉姆斯和女儿塞尔达·威廉姆斯共同出演！",
+     "href": "https://www.bilibili.com/video/BV1UX4y1c7q3/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/7e73d3ecdb9849fae54094e09581c628-1554-869.png"
+    },
+    {
+     "at": 970,
+     "title": "妖精娜薇",
+     "content": "娜薇是林克的妖精伙伴，最初是为 Z 锁定系统设计的目标标记，受硬件限制简化为带翅膀光球，。它既是 3D 战斗的交互指示器、提示向导，同时在故事里补足科奇里森林的设定，作为林克的冒险同伴，承载旅程与离别的主题。",
+     "href": "",
+     "img": "https://image.gcores.com/5549983d5e6dec2d611ae0502fc1066d-474-560.webp"
+    },
+    {
+     "at": 1151,
+     "title": "重制如何展现原版魅力",
+     "content": "任天堂选择重制《时之笛》的方向，并没有延续《旷野之息》的成功路径，而是基于原版《时之笛》的创意进行深挖。",
+     "href": "",
+     "img": "https://image.gcores.com/3034c9b7edcd443f5d5b508c7dfcb4a8-1562-871.png"
+    },
+    {
+     "at": 1214,
+     "title": "开发传承",
+     "content": "在《时之笛》重制版的开发者访谈中，青沼英二表示，团队中有不少年轻制作人未曾体验过原版，选择重制一部分目的，就是让他们在亲手重建的过程中理解这部经典的设计思路，把学到的经验延续到后续的塞尔达开发中。",
+     "href": "",
+     "img": "https://image.gcores.com/fdb853e8bbd4bd0509017785edf38edf-1920-1080.png"
+    },
+    {
+     "at": 1348,
+     "title": "跑跳操作",
+     "content": "原版《时之笛》没有独立跳跃键，仅在预设边缘触发自动跳跃，高速移动依靠连续翻滚，跳跃攻击一键触发。重制版改为手动跳跃按键，玩家可主动起跳，跳跃攻击改为先跳再攻击；同时新增翻滚后冲刺的跑图机制，镜头也支持右摇杆自由控制。这套改动是为了贴合现代玩家的操作习惯。",
+     "href": "",
+     "img": "https://image.gcores.com/fd3f52f11d3cb94ded2fa98236fda22b-926-611.png"
+    },
+    {
+     "at": 1411,
+     "title": "喜欢割草",
+     "content": "看到就很难忍住不去割它。",
+     "href": "",
+     "img": "https://image.gcores.com/a69e812420572201476b3a2ef2b8fb9f-800-450.png"
+    },
+    {
+     "at": 1490,
+     "title": "《时之笛》的草原",
+     "content": "更写实的草原，不会让玩家觉得需要那样频繁地交互。",
+     "href": "",
+     "img": "https://image.gcores.com/76d0ef07266962eb4a003c482a12759b-1562-870.png"
+    },
+    {
+     "at": 1579,
+     "title": "交互细节",
+     "content": "太细了我的哥！",
+     "href": "",
+     "img": "https://image.gcores.com/963f274fe3955b43fe6efd3e264682f6-740-681.gif"
+    },
+    {
+     "at": 1620,
+     "title": "水之神殿",
+     "content": "重制版的水之神殿没有推翻原版水位解谜的核心机制，但针对原版广受诟病的频繁菜单切换、空间容易迷路等问题做了大量优化，增加快捷切换铁靴、透视格栅墙体、环境引导，搭配自由相机与全套重制美术，是在保留经典谜题结构的前提下，对体验的一次深度修整。",
+     "href": "",
+     "img": "https://image.gcores.com/3fadfbdbb07bbb5e6579b9ea4e7700df-474-266.webp"
+    },
+    {
+     "at": 1714,
+     "title": "思路清晰",
+     "content": "去其糟粕，取其精华。",
+     "href": "",
+     "img": "https://image.gcores.com/5841bb09af03f3758fefd67d9f426ce3-1250-752.png"
+    },
+    {
+     "at": 1835,
+     "title": "想太多了",
+     "content": "害怕老任把经典作品搞砸了......",
+     "href": "",
+     "img": "https://image.gcores.com/d8996f7c414dc07ed2b60bbb1399fd87-474-266.webp"
+    },
+    {
+     "at": 1922,
+     "title": "《战神4》的九界之湖",
+     "content": "《战神4》也存在水位调整的设计，九界之湖会随剧情分两次下降，露出湖底区域，用来解锁大地图探索。",
+     "href": "",
+     "img": "https://image.gcores.com/d649d272f732b56160de28fe90a64565-474-266.webp"
+    },
+    {
+     "at": 1968,
+     "title": "战斗现代化程度有限",
+     "content": "游戏只优化了操作手感、镜头与反馈，保留了原作锁定战斗的底层框架，没有加入现代动作游戏流行的连招、弹反、灵活锁定切换等机制，敌人行为也没有大规模重构。\n当然这源于开发团队的重制方针，优先保留经典设计的骨架，只消除原版繁琐的操作痛点，而非彻底改造战斗体系。",
+     "href": "",
+     "img": "https://image.gcores.com/4318d1b9787ac54a7e736fb91683ffee-904-705.png"
+    },
+    {
+     "at": 2020,
+     "title": "阶段式解谜 BOSS",
+     "content": "重制保留了原版这套BOSS设计的内核，玩家要先看懂机制，触发弱点，打完一轮进入下一阶段，而不是单纯拼输出。\n现代动作游戏更常做连续攻防、弹反、自由输出窗口，而这套老塞尔达 BOSS 更像一场带战斗的解谜演出。",
+     "href": "",
+     "img": "https://image.gcores.com/5352fb4ee3f1fa2f6de819ca4cb0b837-953-776.png"
+    },
+    {
+     "at": 2184,
+     "title": "现代化提升",
+     "content": "还是看看远方的塞尔达新作吧。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2273,
+     "title": "不能和动作游戏比",
+     "content": "说到底《时之笛》的底层逻辑还是一个刚从2D进化到3D的动作冒险游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/1edda2aa0d150b4ca11916f82330790d-540-304.jpg"
+    },
+    {
+     "at": 2384,
+     "title": "脑洞接不上",
+     "content": "游戏在幼年与成年林克之间切换，童年的行动会在成年世界产生对应的结果，大量解谜依赖这种跨时代因果关系，这套设计把时间本身变成解谜要素，同时支撑海拉鲁毁灭与成长的故事主题。",
+     "href": "",
+     "img": "https://image.gcores.com/aeb4ffde0d6b30744481756b88d81a39-700-464.png"
+    },
+    {
+     "at": 2633,
+     "title": "稻草人谜题",
+     "content": "玩家要在幼年时自编一段旋律吹给稻草人，成年后复奏解锁稻草人之歌。它不属于主线必解谜题，却是全收集的关键。",
+     "href": "",
+     "img": "https://image.gcores.com/1492f8dd19a8a4a54152b1611420898e-1280-720.png"
+    },
+    {
+     "at": 2846,
+     "title": "愣藏收集品",
+     "content": "黄金骷髅蜘蛛，击败后掉落蜘蛛代币，是本作标志性全收集内容。",
+     "href": "",
+     "img": "https://image.gcores.com/d8d285fc670e414fcf3bbc0186637d03-600-337.jpg"
+    },
+    {
+     "at": 2867,
+     "title": "呀哈哈",
+     "content": "相比之下在《旷野之息》里收集呀哈哈，其中的谜题反而设计感更强一些。",
+     "href": "",
+     "img": "https://image.gcores.com/f19617f5dd93d667118cc08b93d0d583-960-600.png"
+    },
+    {
+     "at": 2962,
+     "title": "看林克的眼神办事",
+     "content": "他能帮你找到隐藏的收集品。",
+     "href": "https://www.bilibili.com/video/BV1FgW26xEEd/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/fc6fe0c577bb09eaad03d64fc74ad52d-618-533.png"
+    },
+    {
+     "at": 2990,
+     "title": "莎莉亚",
+     "content": "嘴角疯狂上扬。",
+     "href": "",
+     "img": "https://image.gcores.com/2b4bc58c64ed6b13d12d2fe57ac6bc6e-1561-869.png"
+    },
+    {
+     "at": 3031,
+     "title": "弹弓打窗户",
+     "content": "守卫马上会回以惩罚。",
+     "href": "https://www.bilibili.com/video/BV14BWx61E9Z/?spm_id_from=333.337.search-card.all.click&vd_source=bc539f90316a679c9f8de3029479618d",
+     "img": "https://image.gcores.com/91b81e9fbca62b4fca0257bc6147b749-939-752.png"
+    },
+    {
+     "at": 3084,
+     "title": "真实面具",
+     "content": "《时之笛》的真实面具，在原版中用来解读传言石的秘密，重制版追加了读心效果，戴上后和居民对话，能够看见角色隐藏的内心想法，是幸福面具店支线的奖励。",
+     "href": "",
+     "img": "https://image.gcores.com/15e4c551b8a47f74e0f0b9b528d7be1f-320-319.png"
+    },
+    {
+     "at": 3144,
+     "title": "露朵公主",
+     "content": "露朵在喂食神圣巨鲸加卜加卜的时候，意外被它吞进体内，同时她的卓拉蓝宝石也掉在了里面。她写了求救信封进瓶子，漂流到海利亚湖湖底，被林克捡到。",
+     "href": "",
+     "img": "https://image.gcores.com/5f2a53ee510a2b2c5002f2fcaf6b7834-1558-872.png"
+    },
+    {
+     "at": 3255,
+     "title": "被鸡哥揍",
+     "content": "越是说不要去惹鸡哥，玩家就越是要去。",
+     "href": "",
+     "img": "https://image.gcores.com/81983c74697fe67ea6e9aa49427018a3-1460-671.png"
+    },
+    {
+     "at": 3268,
+     "title": "哼歌",
+     "content": "借助NS2的麦克风功能，玩家可以直接用声音哼出旋律，游戏内就能识别出哼的是哪一首曲子。",
+     "href": "",
+     "img": "https://image.gcores.com/547bb9eb4f6d6fe83ddd3d79ce247343-1137-816.png"
+    },
+    {
+     "at": 3386,
+     "title": "入坑好时机",
+     "content": "从《旷野之息》才开始入坑塞尔达系列的玩家有福了。",
+     "href": "",
+     "img": "https://image.gcores.com/96878aaf54478d56f1dad64719640e3b-960-540.webp"
+    },
+    {
+     "at": 3468,
+     "title": "剧透了结局",
+     "content": "林克打败了盖农多夫。",
+     "href": "",
+     "img": "https://image.gcores.com/2489ff78cbc95ae87cb8a3368bfb49e2-1500-2000.jpg"
+    },
+    {
+     "at": 3567,
+     "title": "剧透了王国之泪",
+     "content": "塞尔达救了林克。",
+     "href": "",
+     "img": "https://image.gcores.com/4e7fce22f0d84084b034e5437dbf12ee-1500-2000.jpg"
+    },
+    {
+     "at": 3696,
+     "title": "日子人盖农多夫",
+     "content": "统治世界的目的只是想好好过日子。",
+     "href": "",
+     "img": "https://image.gcores.com/3ae9c15d63ac7308c8a0c273050c61e5-1147-829.png"
+    },
+    {
+     "at": 3781,
+     "title": "矛盾豆",
+     "content": "既不舍得通关，又想看结局。",
+     "href": "",
+     "img": "https://image.gcores.com/9e1dfcc86fd57974f72e5c136be3fd3c-1560-867.png"
+    },
+    {
+     "at": 3822,
+     "title": "挂毯",
+     "content": "重制版新增了 “时之丝线” 功能，附带一幅随主线逐步补全的叙事挂毯，用来记录林克的冒险历程。",
+     "href": "",
+     "img": "https://image.gcores.com/5765e0dfd86c883c6dfd89326f627466-750-686.png"
+    },
+    {
+     "at": 3869,
+     "title": "《缩小帽》的彩窗",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/1a1dff70b58b77fb6f230042d9b3b977-665-862.png"
+    },
+    {
+     "at": 3972,
+     "title": "弱引导设计",
+     "content": "建议要好好看NPC的对话，可以有效避免遇到卡关的情况。",
+     "href": "",
+     "img": "https://image.gcores.com/daef3f5ed62eed752c7798b953e065d4-1137-772.png"
+    },
+    {
+     "at": 4045,
+     "title": "塞尔达笔记",
+     "content": "重制版有官方配套应用「塞尔达笔记（Zelda Notes）」，内置陶笛演奏模拟器、地图收集追踪与游玩提示。",
+     "href": "",
+     "img": "https://image.gcores.com/6f301c5015c541be15cc95c15b1c5868-1080-607.png"
+    },
+    {
+     "at": 4079,
+     "title": "99分作品",
+     "content": "通关后瞬间理解了一切。",
+     "href": "",
+     "img": "https://image.gcores.com/ac246a20f549c857e70fedf258ec4447-883-163.png"
+    },
+    {
+     "at": 4245,
+     "title": "期待下一个塞尔达",
+     "content": "真的太期待了！！！",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4336,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，我们下期再见！记得玩游戏哦！",
+     "href": "",
+     "img": ""
+    }
+   ],
+   "tl_checked": 1,
+   "length": 69920092,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223159.json"
+  },
   "223160": {
    "id": "223160",
    "guid": "gcores-radio-223160",
@@ -41053,567 +41506,6 @@
    "length": 87841764,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218101.json"
-  },
-  "218100": {
-   "id": "218100",
-   "guid": "gcores-radio-218100",
-   "title": "刀光剑影，核周报 8.15",
-   "category_raw": "Gadio News",
-   "category": "Gadio News",
-   "published_at": "2026-08-15T23:00:00+08:00",
-   "duration": 5615,
-   "audio": "https://alioss.gcores.com/uploads/audio/3bf82430-a92d-4cd1-a15a-da38f68e7c34.mp3",
-   "page_url": "https://www.gcores.com/radios/218100",
-   "image": "https://image.gcores.com/3143665156ac14de3a8d305552e7ff3b-1600-900.png",
-   "summary": "核周报8.15汇总本周游戏要闻：《影之刃零》公布11分钟新实机并开启预购，《战锤40K：战争黎明4》延期至12月3日，SQUARE ENIX公布最新财报，索尼推出《漫威金刚狼》限定版主机及手柄，另有《黑神话：悟空》七折、《空之轨迹 the 2nd》预告等消息。",
-   "content_html": "<p>本期时间轴制作：西楼</p>\n<p>本期要闻：《影之刃零》公布11分钟新实机并开启预购；《战锤40K：战争黎明4》延期至12月3日发售；SQUARE ENIX公布最新财报；索尼宣布《漫威金刚狼》限定版主机及手柄；《黑神话：悟空》现已开启七折优惠；《空之轨迹 the 2nd》公布最新预告片；《绝地潜兵2》X《战锤40k》联动已于8月12日实装；《魔兽世界》12.1正式上线等。</p>",
-   "participants": [
-    "Ryoma",
-    "萝萝又卜卜",
-    "Nadya",
-    "雪豆"
-   ],
-   "media_id": "22505",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场BGM",
-     "content": "您现在收听到的是来自薄彩生的《九转功成 影之刃两周年纪念特别Remix》。",
-     "href": "https://music.163.com/song?id=431795042&uct2=U2FsdGVkX1+erI+lqnpvOQnMr9DZA0VNXtKQSEQLENg=",
-     "img": "https://image.gcores.com/39b38b730ffb2852279ad73c752e2f3a-300-300.jpg"
-    },
-    {
-     "at": 37,
-     "title": "欢迎收听",
-     "content": "本期节目成员：龙马、萝卜、Nadya和雪豆。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 47,
-     "title": "机核FM",
-     "content": "为了给大家提供原汁原味的电台收听体验，我们正式推出了全新“机核FM”功能。它是一个由机核运营团队精选整合的大容量专属播单。我们会以两周（半个月）为周期更换一次播单内容并结合节假日或当下的热门时间节点，推出限定的主题内容合集。\n更多详情请点击时间轴链接查看。",
-     "href": "https://www.gcores.com/articles/218165",
-     "img": "https://image.gcores.com/aa1fe3cd90aae4a00a9ead30a72b2606-1791-1007.webp"
-    },
-    {
-     "at": 122,
-     "title": "《影之刃零》预购开启",
-     "content": "伴随预售的开启，官方还公布了一支全新11分钟实机演示PV，本段视频由制作人梁其伟（Soulframe）与音乐制作人薄彩生共同创作完成，全片干货满满，曝光了大量从未公开的全新内容，包含了游戏剧情、场景、角色与战斗玩法新的细节。",
-     "href": "https://www.bilibili.com/video/BV1Hmuv68EWW/?spm_id_from=888.80997.embed_other.whitelist&t=6.73352&bvid=BV1Hmuv68EWW",
-     "img": "https://image.gcores.com/f0a86a194df2b2aff9472fc79cc1d2d7-1920-1080.jpg"
-    },
-    {
-     "at": 161,
-     "title": "《影之刃零》实体典藏",
-     "content": "同时《影之刃零》实体典藏版也正式公开，此次推出的实体收藏版礼盒，不仅包含豪华版游戏CD Key，还有大量极具中式武侠美学风格的实体周边：兼具把玩性与高品控的主角魂1/12可动人偶、收录游戏全部武器信息的兵器谱、镀真金工艺的精致烈焰狮头项链，白蟒赤炼钥匙扣，以及组织通缉令等，是收藏党与硬核动作玩家不可错过的绝佳藏品。",
-     "href": "https://www.gcores.com/articles/218342",
-     "img": "https://image.gcores.com/ff2ee477459dc703e82ff265c6e2808f-1125-1197.webp"
-    },
-    {
-     "at": 252,
-     "title": "分批预购",
-     "content": "错过第一波也没关系，8月17日18:00还有一波。",
-     "href": "",
-     "img": "https://image.gcores.com/e65d879fb97de7939c1de51e4adfb621-1045-573.webp"
-    },
-    {
-     "at": 305,
-     "title": "雕像和手办",
-     "content": "有些手办能摆各种姿势（鬼脑发动）。",
-     "href": "",
-     "img": "https://image.gcores.com/439512d670bdd4e3ada7a21550b2fcb3-464-631.png"
-    },
-    {
-     "at": 411,
-     "title": "核电波节目",
-     "content": "还没看的听众朋友快去看呀！",
-     "href": "https://www.bilibili.com/video/BV1i8gV64E8M/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/bbb83ffdf14accc18e05e90e510accf5-450-563.png"
-    },
-    {
-     "at": 523,
-     "title": "实机演示",
-     "content": "在演示中，可以看到主角拥有各式各样的武器，并且部分boss被击败后还可以获得其武器。",
-     "href": "",
-     "img": "https://image.gcores.com/e3388d6ad21d381cb13aa1c7d0a8a876-918-632.png"
-    },
-    {
-     "at": 586,
-     "title": "明星共创",
-     "content": "甄子丹深度参与了《影之刃零》的共创，从动作设计到动捕流程，与灵游坊一同搭建中式功夫动作体系，并尝试把传统功夫电影的经验转化为属于现代动作游戏的新表达。",
-     "href": "https://www.bilibili.com/video/BV1e2gH62EKS?spm_id_from=333.788.recommend_more_video.-1&trackid=web_related_0.router-related-2479604-tn27s.1786781017569.348&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/3f31d58710c42e372891d81ebe68f825-1920-1080.jpg"
-    },
-    {
-     "at": 671,
-     "title": "马车追逐战",
-     "content": "听众朋友们对这段追逐戏的感受是怎样的？不妨在评论区留下你的想法。",
-     "href": "",
-     "img": "https://image.gcores.com/dd6e1b96d598c3f59d8b1e0f8791778f-1002-547.png"
-    },
-    {
-     "at": 767,
-     "title": "编排的合理性",
-     "content": "两兄弟还挺讲武德。",
-     "href": "",
-     "img": "https://image.gcores.com/7f32bfd94bf766fcc624b090f58fa9d7-914-501.png"
-    },
-    {
-     "at": 840,
-     "title": "这马梆硬",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/8bb3d3e02d66ebeff010647472420803-1075-579.gif"
-    },
-    {
-     "at": 909,
-     "title": "降低预期",
-     "content": "降低预期，放平心态，可能达不到你心中的最好的程度，但是绝对在普遍的水准之上了。",
-     "href": "",
-     "img": "https://image.gcores.com/271bf63d4ce7a08352151603ac0c05d7-1092-568.png"
-    },
-    {
-     "at": 1001,
-     "title": "绝对不存在的游戏",
-     "content": "世界上不存在你脑中的完美游戏。\n但是！机核有！\n由机核编辑部出品的桌游——《绝对不存在的游戏》，\n这款游戏由机核嘉宾杨治学老师设计，主打毛线嘴炮，热闹欢乐，最适合玩游戏的好友们聚会时互相逗趣。\n游戏的规则十分简单，易于上手，叫上你的三五好友，一起来玩吧！",
-     "href": "https://www.gcores.com/videos/199465",
-     "img": "https://image.gcores.com/15d95124f2a0960fa7a41511806dfa18-271-379.png"
-    },
-    {
-     "at": 1047,
-     "title": "生化9骑摩托",
-     "content": "一本正经地胡闹。",
-     "href": "",
-     "img": "https://image.gcores.com/f3fe705abcb4ac18c5c6db102e306d28-1110-560.png"
-    },
-    {
-     "at": 1130,
-     "title": "和电影比",
-     "content": "说明出圈了。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1240,
-     "title": "甄子丹",
-     "content": "太有影响力了。",
-     "href": "",
-     "img": "https://image.gcores.com/f2dd770aacd02869a28e9e812be7b7fb-1039-588.png"
-    },
-    {
-     "at": 1344,
-     "title": "放平心态",
-     "content": "还剩两个月，再打磨打磨，不要让玩家们失望！",
-     "href": "",
-     "img": "https://image.gcores.com/55f4c887bcd5303d458c69ecc43038c3-1186-677.png"
-    },
-    {
-     "at": 1424,
-     "title": "海外宣发",
-     "content": "十分重视国内市场的同时，海外也没落下，整体反响很不错。",
-     "href": "",
-     "img": "https://image.gcores.com/2cf0eee4ec4e96ae399d72ebdd4d6081-856-246.png"
-    },
-    {
-     "at": 1510,
-     "title": "全是黑幕",
-     "content": "很多事和你想得不一样，其实也不一定是黑幕。",
-     "href": "",
-     "img": "https://image.gcores.com/d8f8d9a758fd3e9cfd50034ddcbf3459-729-355.png"
-    },
-    {
-     "at": 1549,
-     "title": "机核是传统媒体",
-     "content": "送个锦旗裱起来。",
-     "href": "",
-     "img": "https://image.gcores.com/d9767d175d7ef5fef0696df7be4b616e-240-322.gif"
-    },
-    {
-     "at": 1631,
-     "title": "预售价格",
-     "content": "已严肃预购豪华版。",
-     "href": "",
-     "img": "https://image.gcores.com/22e9418d0b8056c05b67faa21dff9a24-854-477.png"
-    },
-    {
-     "at": 1697,
-     "title": "Lapis x Labyrinth",
-     "content": "《深渊狂猎》，由开发商日本一制作的一款2D横版动作角色扮演游戏，卖可贵了。",
-     "href": "",
-     "img": "https://image.gcores.com/03c3a3e2e6a7c0f1dcc8a21b6ad466c7-1258-500.webp"
-    },
-    {
-     "at": 1820,
-     "title": "卡普空",
-     "content": "卡普空游戏的豪华版内容很多都是装饰。",
-     "href": "",
-     "img": "https://image.gcores.com/bf8bde07858e2d14ff790aee584d5791-852-476.png"
-    },
-    {
-     "at": 1882,
-     "title": "优化问题",
-     "content": "电饭煲应该玩不了。",
-     "href": "",
-     "img": "https://image.gcores.com/d8509d2dc67d91a6e35813919d9e343a-730-301.png"
-    },
-    {
-     "at": 2003,
-     "title": "State of Play",
-     "content": "北京时间 8 月 18 日上午 10:00会有一期特别的 State of Play，内容基本聚焦《影之刃零》（Phantom Blade Zero），会放出接近 20 分钟的新实机演示。",
-     "href": "",
-     "img": "https://image.gcores.com/3fd659d0c3eb520b272a475d24db4dc9-1023-574.png"
-    },
-    {
-     "at": 2025,
-     "title": "《战锤40K：战争黎明4》延期",
-     "content": "开发商 King Art 宣布，由其开发的即时战略游戏《战锤40K：战争黎明4》无法如期在9月17日发售。为了进一步打磨游戏及提升玩家体验，团队决定将发售日推迟至12月3日，购买指挥官版的玩家可于11月30日提前进入游戏。对给玩家带来的不便，创意总监 Jan Theysen 深表歉意。",
-     "href": "https://www.gcores.com/articles/218285",
-     "img": "https://image.gcores.com/54299be043cbdd6f49b3815ffbe2dcba-716-403.webp"
-    },
-    {
-     "at": 2114,
-     "title": "SQUARE ENIX公布财报",
-     "content": "SQUARE ENIX公布了截至6月30日的第一财季财报。本期财报中， SE 营业利润同比增长88%，达到170亿日元。净利润同比增长175%，达到132亿日元。值得注意的是，尚未发售的《最终幻想14》新资料片“银海之天舟”仅凭揭晓便显著带动了收入。",
-     "href": "https://www.gcores.com/articles/218222",
-     "img": "https://image.gcores.com/1b7b89c831d17bfc983916c8fbcf3356-716-403.webp"
-    },
-    {
-     "at": 2245,
-     "title": "8.0开发者座谈会",
-     "content": "各个职业都极具个性。",
-     "href": "https://www.bilibili.com/video/BV19koUBTEcj/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/0e2629a31dcc646b41c21c871b3eb7ef-471-298.png"
-    },
-    {
-     "at": 2333,
-     "title": "吉田直树",
-     "content": "项目不转，是因为我不在。",
-     "href": "",
-     "img": "https://image.gcores.com/ee205c9fd79e21446ebf7fd5d7860ab0-537-296.png"
-    },
-    {
-     "at": 2443,
-     "title": "手游和主机",
-     "content": "经常玩主机游戏的听众朋友会转去玩手游吗？",
-     "href": "",
-     "img": "https://image.gcores.com/376c792483a170631ab169e7467c74de-505-598.png"
-    },
-    {
-     "at": 2531,
-     "title": "？",
-     "content": "没错，是我了。",
-     "href": "",
-     "img": "https://image.gcores.com/681ffb177780414b2ee43ef7098786c8-1180-1308.jpg"
-    },
-    {
-     "at": 2575,
-     "title": "为什么当T",
-     "content": "因为T牛逼。",
-     "href": "",
-     "img": "https://image.gcores.com/7798438d26cb152e33a64c802a91d1a4-1102-563.png"
-    },
-    {
-     "at": 2642,
-     "title": "《冒险家艾略特的千年奇谭》",
-     "content": "游戏采用融合像素角色与3D场景的HD-2D艺术风格，以蛮族横行的奇幻世界为背景，讲述冒险家艾略特与妖精菲伊（飞飞）在希泽王国发现遗迹后，跨越四个时代时空的冒险故事。玩家可通过即时战斗操控艾略特使用七种可升级武器，并搭配魔石自定义战斗风格，结合菲伊的支援技能进行探索与解谜。游戏支持单人及本地双人协作模式。",
-     "href": "",
-     "img": "https://image.gcores.com/c561c92fc873a22be323150278a4c8a9-1920-1080.jpg"
-    },
-    {
-     "at": 2785,
-     "title": "《最终幻想 7 Revelation》",
-     "content": "真·最终幻想要来了。",
-     "href": "https://www.bilibili.com/video/BV1qK7U65Ea4/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/06ca366f39e7ac8c4893ed93ff971d68-1280-720.jpg"
-    },
-    {
-     "at": 2847,
-     "title": "《最终幻想9》重制版",
-     "content": "网传开发许久的《最终幻想9》重制版已经停止开发，原因是史克威尔艾尼克斯现在把所有精力都扑在了《最终幻想7：启示录》上。",
-     "href": "",
-     "img": "https://image.gcores.com/960c4c2048c93c6746e835f3bd5840b7-1242-518.webp"
-    },
-    {
-     "at": 2946,
-     "title": "神罗战士",
-     "content": "雪豆还是太爱SE了。",
-     "href": "",
-     "img": "https://image.gcores.com/e5bedc22b902e40bb02ba6c76bfeb2fa-1672-941.png"
-    },
-    {
-     "at": 3037,
-     "title": "注水严重",
-     "content": "剧情拖沓，20小时的内容注水到80个小时。",
-     "href": "",
-     "img": "https://image.gcores.com/1f54f23f351c4a493b8084e2c22b7c06-2255-1691.jpg"
-    },
-    {
-     "at": 3123,
-     "title": "《漫威金刚狼》限定版主机",
-     "content": "索尼互动娱乐宣布推出《漫威金刚狼》限定版 PlayStation 5 硬件与配件系列。本次索尼推出了”战斗黄”以及“艾德曼金属”两种配色，相关产品将于8月19日上午10点开启预售。作为本次的主打产品，战斗黄限定版 PS5 数字版主机套装售价确认为649.99美元。",
-     "href": "https://www.gcores.com/articles/218217",
-     "img": "https://image.gcores.com/9af439374e685157367808c07667b21f-716-403.webp"
-    },
-    {
-     "at": 3184,
-     "title": "《黑神话》七折优惠",
-     "content": "到底谁还没买黑神话。",
-     "href": "https://www.gcores.com/articles/218221",
-     "img": "https://image.gcores.com/5a9e7dc2c7eac5774473f5aeaaac0e8e-716-403.webp"
-    },
-    {
-     "at": 3226,
-     "title": "《空之轨迹 the 2nd》新预告",
-     "content": "以《英雄传说 空之轨迹SC》为基础打造的系列第二部作品完全重制版、王道剧情RPG《空之轨迹 the 2nd》公布最新预告，将于9月17日全球同步发售。",
-     "href": "https://www.gcores.com/articles/218093",
-     "img": "https://image.gcores.com/67077d15e150dcf90fc04ba3f92f5d1a-716-403.webp"
-    },
-    {
-     "at": 3247,
-     "title": "类33高手",
-     "content": "😮那我可得玩玩了。",
-     "href": "https://www.bilibili.com/video/BV1wBuQ6rE3b/?spm_id_from=333.1387.search.video_card.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/0f6919cbc13405eb3e6af52a473b5ac0-262-199.png"
-    },
-    {
-     "at": 3325,
-     "title": "3代主角",
-     "content": "男主角是凯文·格拉汉姆，女主角是莉丝·亚尔珍特。",
-     "href": "",
-     "img": "https://image.gcores.com/37ee8a5c40afbb422a5b29b73e922107-2304-1296.jpg"
-    },
-    {
-     "at": 3416,
-     "title": "法老控",
-     "content": "豆哥朋友圈儿又发力了。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3490,
-     "title": "《守望先锋》新英雄",
-     "content": "糖蒜广播的demone（不是。\n《守望先锋》公布“D.Mon”英雄游戏预览。 前职业电竞选手李侑娜正式加入英雄阵容，成为全新的重装英雄。她驾驶机甲，以等离子剑贴身斩击敌人，并用强力屏障为队友撑起防线。",
-     "href": "https://www.gcores.com/articles/218113",
-     "img": "https://image.gcores.com/9680615adb8f86afb9aaa4283d7faa65-716-403.webp"
-    },
-    {
-     "at": 3598,
-     "title": "大锤",
-     "content": "你瞅你傻得。",
-     "href": "",
-     "img": "https://image.gcores.com/ed7eb0f51c3ad858d6d1a1016d8f74fd-566-578.png"
-    },
-    {
-     "at": 3680,
-     "title": "仓鼠球",
-     "content": "我，仓鼠球高手，速速加我。",
-     "href": "",
-     "img": "https://image.gcores.com/29150dc545076486f71f764d5d634972-2073-1296.jpg"
-    },
-    {
-     "at": 3723,
-     "title": "寻人启事",
-     "content": "听众朋友们如果有类似的症状，请立刻在站内联系我，谢谢。",
-     "href": "",
-     "img": "https://image.gcores.com/367530bd9e90152560c3479f0bc12908-339-301.png"
-    },
-    {
-     "at": 3793,
-     "title": "轻松的射击游戏",
-     "content": "瓦和cs强度太高，想玩点轻松的，听众朋友有什么推荐？",
-     "href": "",
-     "img": "https://image.gcores.com/a8654b841658a741b0a9e9f2a8fd93e4-645-639.png"
-    },
-    {
-     "at": 3824,
-     "title": "《人间炼狱：越南》",
-     "content": "跟随《Hell Let Loose: Vietnam》，踏入另一片枪炮轰鸣的战场。在有史以来最具标志性的战争中扮演关键角色；加入50对50的大规模玩家对抗；用团队合作、战术和威力惊人的武器，塑造出有利于己方团队的战场局势。",
-     "href": "https://www.bilibili.com/video/BV1vRuH67EdR/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/d87b1840eff69e5da6bb0ee131a471df-1280-720.jpg"
-    },
-    {
-     "at": 3921,
-     "title": "TGA定档",
-     "content": "由知名加拿大籍游戏主持人 Geoff Keighley 主持的游戏大奖(The Game Awards)定于2026年12月10日在洛杉矶微软剧院举办，更多细节和门票信息将于今年秋季公布。作为 “游戏界奥斯卡”,每年 TGA 的年度最佳游戏奖项被视为游戏业界中最为重要的荣誉之一。",
-     "href": "https://www.gcores.com/articles/218205",
-     "img": "https://image.gcores.com/d283669792eb3d6280c08c8cb337361d-2160-2700.webp"
-    },
-    {
-     "at": 3991,
-     "title": "《巅峰守卫》",
-     "content": "这款由《Apex英雄》和《泰坦陨落》老兵操刀的作品，在经历了峰值97,249人的亮眼开局后，短短几天内玩家数断崖式下跌。情况恶化到如此地步，以至于开发工作室不得不在游戏上线仅45天后就将其关停。\n\n《巅峰守卫》于2025年TGA颁奖典礼上作为压轴亮相，但当时就引发了不小的争议和负面反馈。随后Wildlight的长时间沉默，也让外界猜测他们可能已经意识到了预告片反响带来的问题。\n\n尽管如此，游戏还是在2026年1月26日硬着头皮上线了，结果正如所见——数据迅速崩盘，连带着开发工作室也进行了多轮裁员。",
-     "href": "",
-     "img": "https://image.gcores.com/a03ca2295f70f7c283e9923c8572bee5-760-428.webp"
-    },
-    {
-     "at": 4068,
-     "title": "今年的压轴",
-     "content": "甚至有些盼头了！期待今年的压轴游戏。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 4147,
-     "title": "魔爪",
-     "content": "好喝爱喝。",
-     "href": "",
-     "img": "https://image.gcores.com/7b2d3a9001d8c6fc0345c3800885698f-481-594.png"
-    },
-    {
-     "at": 4265,
-     "title": "《刺客信条》游玩人数暴涨",
-     "content": "随着电影《奥德赛》全球票房突破10亿美元，公众对《刺客信条：奥德赛》的关注也日益增加。值得一提的是，育碧已将《刺客信条：奥德赛》加入Xbox Game Pass和PlayStation Plus订阅服务，主机订阅用户无需额外付费即可直接游玩。日活跃用户从3.6万增至8.4万，增幅达134%。",
-     "href": "https://www.gcores.com/articles/218147",
-     "img": "https://image.gcores.com/c80ab9e8c0b417097c4772173371d7e2-716-456.webp"
-    },
-    {
-     "at": 4372,
-     "title": "《奥德赛》",
-     "content": "站内也有开开做的电影解析，看过电影的听众朋友可以点击时间轴链接观看。",
-     "href": "https://www.gcores.com/videos/218321",
-     "img": "https://image.gcores.com/01eca90d17e7f0568a5e06f3cbad8fa5-972-1440.jpg"
-    },
-    {
-     "at": 4436,
-     "title": "仲树对话诺兰",
-     "content": "感兴趣的听众朋友可以点击时间轴链接观看。",
-     "href": "https://www.bilibili.com/video/BV1vdGK6GEQE/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
-     "img": "https://image.gcores.com/790335788b74fee5ea3be1bba1867d07-1920-1080.jpg"
-    },
-    {
-     "at": 4460,
-     "title": "《欢迎来龙餐馆》",
-     "content": "还不错，有时间可以看看。",
-     "href": "",
-     "img": "https://image.gcores.com/8722fa3d5ce2d692e5a09160bbf4b995-1080-1542.jpg"
-    },
-    {
-     "at": 4499,
-     "title": "《肖申克的救赎》",
-     "content": "相信不少听众朋友都已经看过了，但依然很推荐大家闲暇时间去影院看看，相比在家看，有更强的沉浸感。",
-     "href": "",
-     "img": "https://image.gcores.com/d079eb93d1e35de51648e634eaa50ad6-1080-1600.jpg"
-    },
-    {
-     "at": 4566,
-     "title": "《真实的谎言》",
-     "content": "你小时候第一次去影院看的电影叫什么？",
-     "href": "",
-     "img": "https://image.gcores.com/3f9e30baaa10fe23227f46a030f424f2-600-888.jpg"
-    },
-    {
-     "at": 4625,
-     "title": "《黑客帝国》",
-     "content": "又名: 22世纪杀人网络。",
-     "href": "",
-     "img": "https://image.gcores.com/af2bfe796517907154325bef5bbe7ffb-1080-1602.jpg"
-    },
-    {
-     "at": 4687,
-     "title": "《追捕》",
-     "content": "为人正直的检查官杜丘（高仓健 饰）被人控告犯有抢劫、强奸罪，自知清白的他为了洗清冤屈，开始了一边躲避警察追捕、一边查找事实真相的逃亡。\n途中，杜丘于山中冒险救下牧场主的女儿真由美（中野良子 饰），两人生出真情。在真由美及其父亲的帮助下，历尽艰险的杜丘终于拨开重重迷雾，在一家精神 病院，他找到了诬告自己的横路进二，但对方已神智不清。为了将其中隐情一一揭出，杜丘装病住进这家医院，开始小心翼翼的调查求证，巨大的政治阴谋遂即浮出水面。",
-     "href": "",
-     "img": "https://image.gcores.com/33e8992f522723831f9171228af5b9d6-500-700.jpg"
-    },
-    {
-     "at": 4811,
-     "title": "Bethesda 40 周年",
-     "content": "活动已经结束啦。",
-     "href": "",
-     "img": "https://image.gcores.com/7c88bad09110dfb1a66aea781d3a9fdc-1849-522.png"
-    },
-    {
-     "at": 4907,
-     "title": "《绝地潜兵2》联动《战锤40k》",
-     "content": "在这场史诗级的联动中，孤注一掷，击溃超级地球的叛变之敌。手握强力的武器，身披坚不可摧的护甲，无需顾虑交战距离、视线，更不必在意目标生还的概率，为自由浴血奋战！",
-     "href": "https://www.gcores.com/articles/217798",
-     "img": "https://image.gcores.com/000286cd02552fe431201ed3f12ae93b-635-342.webp"
-    },
-    {
-     "at": 4993,
-     "title": "热熔地雷",
-     "content": "帝皇的装备就是好！",
-     "href": "",
-     "img": "https://image.gcores.com/113a4a88783b38545a98e4f138cb7e32-1164-632.png"
-    },
-    {
-     "at": 5056,
-     "title": "SEAF",
-     "content": "小杂兵，大升级！",
-     "href": "",
-     "img": "https://image.gcores.com/7dc2a450a21ea5ab24012dc42ed5e672-872-485.png"
-    },
-    {
-     "at": 5130,
-     "title": "Wretch",
-     "content": "在死亡空间里我唯唯诺诺，在绝地潜兵里我重拳出击！",
-     "href": "",
-     "img": "https://image.gcores.com/37210c13d104c3b42ea8210d6e1a7218-868-461.png"
-    },
-    {
-     "at": 5162,
-     "title": "Crusher",
-     "content": "血牛！",
-     "href": "",
-     "img": "https://image.gcores.com/9b7866a28a6cd7e8aa18ea717f832a04-861-468.png"
-    },
-    {
-     "at": 5243,
-     "title": "魔兽世界12.1",
-     "content": "“乌拉特克的诅咒”主线围绕阿曼尼巨魔展开。祖尔金的孙子祖尔加受到昔日妖术领主玛拉卡斯灵魂蛊惑，一心想恢复阿曼尼昔日荣光，因此前往盘蛇岛，寻找被祖先封印的禁忌力量。\n\n远古时期，阿曼尼曾利用名为“乌拉特克”的强大存在作为战争兵器，但其力量最终失控，只能将它和后代封印在地下设施阿塔尔·乌泰克。祖尔加得到关键神器“乌拉特克之牙”，试图借此获得超越洛阿的力量，却意外破坏封印，释放大量怪物，并让乌拉特克逐渐苏醒。\n\n玩家将与祖尔加的姐姐祖尔嘉拉、奥尔维娜和莉亚德琳等人追入地下，阻止玛拉卡斯完成仪式。",
-     "href": "",
-     "img": "https://image.gcores.com/3d9c8d1074dc5cbc9854c5f3fda3e937-1023-522.png"
-    },
-    {
-     "at": 5351,
-     "title": "乌拉泰克",
-     "content": "当年阿曼尼与亚基虫族战争时，面对上古之神麾下的克瑟拉基将领 基希克斯，几乎打不过，于是铤而走险，从奥恩裂隙里捞出了乌拉特克。她帮助阿曼尼扭转了战争。",
-     "href": "",
-     "img": "https://image.gcores.com/593ed91367b039a59717ffb662f1f730-952-536.png"
-    },
-    {
-     "at": 5485,
-     "title": "邓艾是哪国的？",
-     "content": "不过邓艾最后也永远留在蜀国了（",
-     "href": "",
-     "img": "https://image.gcores.com/7d967bec36c4b42eeda19f8b002aa875-1039-646.png"
-    },
-    {
-     "at": 5589,
-     "title": "感谢收听",
-     "content": "感谢收听本期节目，您现在收听到的是《影之刃》游戏原声《伤》，我们下期节目再见！",
-     "href": "https://music.163.com/song?id=27562504&uct2=U2FsdGVkX18Q2duJ71Ql9EWJ3j4hujulve8SxUWMgI8=",
-     "img": "https://image.gcores.com/59eebaa4833f64d6c4bbb627816ab2a8-900-900.jpg"
-    }
-   ],
-   "length": 89854656,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218100.json"
-  },
-  "218365": {
-   "id": "218365",
-   "guid": "gcores-radio-218365",
-   "title": "对话某幻君：如何从偷偷玩电脑到成为百大UP主？【视频播客音频版】",
-   "category_raw": "核电波",
-   "category": "核电波",
-   "published_at": "2026-08-15T12:00:00+08:00",
-   "duration": 3265,
-   "audio": "https://alioss.gcores.com/uploads/audio/467f1ded-cb7e-42c9-8bf4-4b4ab7dd2436.mp3",
-   "page_url": "https://www.gcores.com/radios/218365",
-   "image": "https://image.gcores.com/1f439f7b63719ce7ad78f2f54ce55f1c-1600-900.jpg",
-   "summary": "机核视频播客“核电波”邀请某幻君，与Nadya、西蒙、Ryoma聊他关于游戏的快乐回忆，以及如何从偷偷玩电脑到成为百大UP主。本期为节目音频版。",
-   "content_html": "<p>欢迎回到“核电波”！今天邀请到了某幻，和他聊聊关于游戏的快乐回忆！ 本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【<a href=\"https://www.gcores.com/link?target=https%3A%2F%2Fspace.bilibili.com%2F39861398%3Fspm_id_from%3D333.1369.opus.module_author_name.click\">核电波</a>】  </p>\n<p>本期主播：Nadya / 西蒙 / Ryoma <br/>本期嘉宾：某幻君 </p>",
-   "participants": [
-    "Ryoma",
-    "Nadya",
-    "西蒙"
-   ],
-   "media_id": "22499",
-   "timelines": [],
-   "length": 52245017,
-   "tl_checked": 1,
-   "chapters_url": ""
   }
  }
 }
