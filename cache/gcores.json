@@ -1,5 +1,670 @@
 {
  "items": {
+  "223157": {
+   "id": "223157",
+   "guid": "gcores-radio-223157",
+   "title": "在纽约看决赛、逛中央公园、吃披萨·英雄联盟 S16 决赛游记",
+   "category_raw": "Gadio Life",
+   "category": "Gadio Life",
+   "published_at": "2026-12-11T23:00:00+08:00",
+   "duration": 5730,
+   "audio": "https://alioss.gcores.com/uploads/audio/1f0a03c1-49d6-48fe-8616-4ca3a6ed0678.mp3",
+   "page_url": "https://www.gcores.com/radios/223157",
+   "image": "https://image.gcores.com/f595359ccbca3981deaddc3afa7822da-1600-900.jpg",
+   "summary": "作者代表机核网前往纽约现场观看《英雄联盟》S16全球总决赛，并与四十二、萝卜从出发讲起，回顾六天五夜旅程中赛场之外的中央公园、披萨等城市见闻。",
+   "content_html": "<p>本期时间轴制作：老斧子</p>\n<p>上个月，我代表机核网前往纽约，现场观看了《英雄联盟》S16全球总决赛的决赛。赛场之外，我也在这座城市有了不少新鲜的体验和见闻。所以今天就拉上四十二和萝卜从出发那天讲起，一起聊聊我的纽约六天五夜之旅。</p>",
+   "participants": [
+    "萝萝又卜卜",
+    "四十二",
+    "Akihabar"
+   ],
+   "media_id": "23590",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "欢迎收听",
+     "content": "欢迎收听本期节目，您听到开场BGM是来自Andrew Applepie的《Pokemon In NYC》",
+     "href": "https://music.163.com/song?id=1461668323",
+     "img": "https://image.gcores.com/c62df0d088f9b396d13c03e531e46204-1280-720.jpg"
+    },
+    {
+     "at": 92,
+     "title": "BLG斩获《英雄联盟》S16全球总决赛冠军",
+     "content": "哔哩哔哩电竞 BLG 于2026  年 11 月 15 日在纽约布鲁克林巴克莱中心以3比1击败韩国 LCK 赛区的 Gen.G， 首次夺得《英雄联盟》全球总决赛冠军。",
+     "href": "",
+     "img": "https://image.gcores.com/4461eb17ae78d82c72363a7c6aa7ec98-690-920.webp"
+    },
+    {
+     "at": 112,
+     "title": "机浪 Vol.134",
+     "content": "英雄联盟 S16 全球总决赛上，LPL战队 BLG最终 3‑1 战胜韩国 LCK 赛区的 Gen.G，夺得了他们梦寐以求的冠军。这是 BLG 队史上第一座 S 赛奖杯，也是 LPL 暌违五年的 S 赛冠军，实际上，BLG今年一年走来的路，有着极为丰富和跌宕的内容，办公室的铁杆BLG粉丝自然也忍不住分享——这是一期回望的Wave节目，如果不熟悉，你可以当故事来听；如果你早已熟悉，那可以再爽一次。",
+     "href": "https://www.gcores.com/radios/222412",
+     "img": "https://image.gcores.com/d6142142c34aafc05b054d51cec90bc3-1000-1000.png"
+    },
+    {
+     "at": 205,
+     "title": "致谢",
+     "content": "感谢腾讯游戏与Riot Games的盛情邀请，让机核网有机会现场见证2026英雄联盟全球总决赛的巅峰对决。",
+     "href": "",
+     "img": "https://image.gcores.com/7a80763a30f174724154079189b09119-528-378.jpg"
+    },
+    {
+     "at": 268,
+     "title": "国内最长航线",
+     "content": "深圳至喀什航线是我国历史上国内飞行时间最长的直飞航线‌，全程约 6.5 至 8 小时，航程超 5000 公里。‌‌‌其次是上海浦东至喀什航线，航程约 4960 公里。",
+     "href": "",
+     "img": "https://image.gcores.com/c99b377eb858f95e4436ca7781fe39aa-640-360.webp"
+    },
+    {
+     "at": 297,
+     "title": "高端经济舱",
+     "content": "高端经济舱（premium economy class）是介于经济舱与公务舱之间的舱等，部分航空公司称其为豪华经济舱、超级经济舱或优选经济舱，通过提供更宽敞的座椅、优先登机及升级服务吸引公商务旅客。其座椅宽度通常为19-19.5英寸，间距达38英寸，配备大尺寸娱乐屏、降噪耳机及电源插座，部分航司提供免费饮品、洗漱包及专用值机柜台。",
+     "href": "",
+     "img": "https://image.gcores.com/cb7d9f289bd6f9eb628813fa128c9120-477-324.webp"
+    },
+    {
+     "at": 370,
+     "title": "国际陪飞",
+     "content": "国际陪飞是第三方商业陪同服务‌，陪飞员陪同客户跨国飞行，协助出入境、语言沟通和照顾特殊旅客。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 461,
+     "title": "别用弹挂",
+     "content": "背这玩意属于自找麻烦。",
+     "href": "",
+     "img": "https://image.gcores.com/fad277534c872111c2eddd03c9b1a04b-384-432.png"
+    },
+    {
+     "at": 498,
+     "title": "时差",
+     "content": "假设是冬季北京时间中午12月11日12点北京起飞，飞11个小时到洛杉矶，是美国西部时间12月11日早上7点，体感仿佛这一天“重新来过”。‌‌",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 514,
+     "title": "拉玛·戴维斯",
+     "content": "拉玛·戴维斯，《GTA5》角色之一，富兰克林·克林顿从小长大的好朋友，他们共同成长于张伯伦地区，两人一同就读于圣戴维斯高中。",
+     "href": "",
+     "img": "https://image.gcores.com/2c8755e9415ea1bcd1620e79fa8dce15-536-402.webp"
+    },
+    {
+     "at": 678,
+     "title": "纽约市",
+     "content": "纽约市，美国第一大城市。由曼哈顿、布鲁克林、皇后区、布朗克斯、斯塔滕岛5个区组成。",
+     "href": "",
+     "img": "https://image.gcores.com/8ae7242e4ce87459e77731184121cb93-1500-1600.jpg"
+    },
+    {
+     "at": 701,
+     "title": "纽瓦克自由国际机场",
+     "content": "纽瓦克自由国际机场位于美利坚合众国新泽西州纽瓦克市与伊丽莎白市境内，东北距纽约州纽约市曼哈顿街区约24千米，西南距费城市中心97千米；是4E级国际机场、大型国际枢纽机场；是纽约都会区三大机场之一。",
+     "href": "",
+     "img": "https://image.gcores.com/8684fb46f5ea3a75c61107beccfcc43f-450-399.jpg"
+    },
+    {
+     "at": 795,
+     "title": "推荐的店",
+     "content": "司机小哥推荐的店。",
+     "href": "",
+     "img": "https://image.gcores.com/81bf85aeb054eb1d03cb08d397a2161c-563-621.png"
+    },
+    {
+     "at": 831,
+     "title": "Uber Eats",
+     "content": "Uber Eats是Uber Technologies公司旗下的在线食品订购和配送平台，成立于2015年。其核心业务是连接用户、餐厅与配送员，提供餐饮外卖配送服务，并已扩展至生鲜杂货、零售商品等即时配送领域。",
+     "href": "",
+     "img": "https://image.gcores.com/bb0acee4bb97ccf3923fb16427fd9e56-1280-853.jpg"
+    },
+    {
+     "at": 943,
+     "title": "胡椒博士",
+     "content": "胡椒博士（Dr Pepper），是一种焦糖碳酸饮料，也是特殊的果汁混合物，拥有独特的23种口味配方，创立于1885年，由药剂师查尔斯·奥尔登顿发明，是美国最古老的汽水品牌之一。",
+     "href": "",
+     "img": "https://image.gcores.com/584939e82590e09e04dd3eb16b7d429c-536-536.webp"
+    },
+    {
+     "at": 948,
+     "title": "Dr. Brown's",
+     "content": "Dr. Brown's‌，历史可追溯到1869年，发源于纽约，是当地熟食店文化经典搭配。常见口味包括原味奶油苏打、黑樱桃汽水以及芹菜籽风味的 Cel-Ray。‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/b1bbac042d39034c84a3492294f9dd2a-7277-3345.webp"
+    },
+    {
+     "at": 1010,
+     "title": "思乐冰",
+     "content": "思乐冰（Slurpee）是由全球性的便利商店7-ELEVEn研制的沙冰饮品，于1967年首次推出。思乐冰与其他冰品有所不同，它是将糖浆与碳酸水混合成的汽水冻结而成的冰沙，因此它的口感比汽水或冰沙凉快。",
+     "href": "",
+     "img": "https://image.gcores.com/21bf3e3162f9d4308f90054151d2e347-1200-744.jpg"
+    },
+    {
+     "at": 1050,
+     "title": "市区很少",
+     "content": "纽约市区的7-Eleven数量偏少，DoorDash收录纽约市区仅‌20家‌门店纽，约州统计590家‌，多数在郊区与上州。",
+     "href": "",
+     "img": "https://image.gcores.com/194548902a74fd0279be5286e15546e8-547-365.jpg"
+    },
+    {
+     "at": 1088,
+     "title": "Target",
+     "content": "Target成立于1902年，是美国第二大综合性零售企业，总部位于明尼苏达州明尼阿波利斯市。该公司通过“差异化商品+折扣价格”策略及持续数字化转型发展，非必需消费品占比达65%。",
+     "href": "",
+     "img": "https://image.gcores.com/43ff7f48e9fcc42a45e12bb4dd39cbae-536-536.webp"
+    },
+    {
+     "at": 1097,
+     "title": "Trader Joe's",
+     "content": "Trader Joe's，1967年由乔·库隆布在加州帕萨迪纳创立，总部位于加州蒙罗维亚。其前身为1958年开设的便利店Pronto Markets。门店以小型化、精选商品为特色，约80%为自有品牌，主打健康食品与高性价比，不设会员制、不做线上业务及传统广告，坪效远超行业平均水平。",
+     "href": "",
+     "img": "https://image.gcores.com/6f8818047d605ed48767cc37f1680d07-536-357.webp"
+    },
+    {
+     "at": 1106,
+     "title": "Cream Top Milk",
+     "content": "Cream Top Milk（非均质牛奶），是跳过均质工序的结果。未均质牛奶静置后，脂肪球上浮聚合成厚厚一层，卡在瓶口像固体塞子。",
+     "href": "",
+     "img": "https://image.gcores.com/d31cfc8cab100dd11b054cbab0de50c8-335-597.jpg"
+    },
+    {
+     "at": 1195,
+     "title": "多新鲜啊",
+     "content": "美国人英语那么好，他们学习一定很好吧！",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 1241,
+     "title": "地铁入口",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/a29df19c1dd9c6f17d76d173982c6b99-1001-746.png"
+    },
+    {
+     "at": 1256,
+     "title": "纽约地铁",
+     "content": "纽约地铁是车站数目最多的地下铁路系统，全球历史最悠久的公共地下铁路系统之一。其第一条线路通车于1904年10月27日，运行于市政府与145街/百老汇交叉口之间。虽其名为地铁，但约40%的路轨形式为地面或高架。",
+     "href": "",
+     "img": "https://image.gcores.com/5a8d1e7f9252c1549634dcc9eab3ab1c-1172-1522.png"
+    },
+    {
+     "at": 1312,
+     "title": "show case 现场图",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/a9bbdeb0007db3c82fb97c44aba8c624-1425-1070.png"
+    },
+    {
+     "at": 1409,
+     "title": "《英雄联盟：曙光》",
+     "content": "在2026英雄联盟全球总决赛期间，游戏研发团队正式揭晓了《英雄联盟：曙光》。这是一项涵盖游戏多个层面、上线以来最大规模的全面更新，预计将于2027年正式上线。 \n\n据悉，《英雄联盟：曙光》 将带来包括全面现代化升级的游戏客户端、焕然一新的召唤师峡谷地图与视觉表现、持续进化的游戏玩法，以及让玩家以全新方式体验自己喜爱的英雄等一系列精彩内容。",
+     "href": "https://www.gcores.com/articles/222374",
+     "img": "https://image.gcores.com/66551817d45e0c355433b361941560b3-690-387.webp"
+    },
+    {
+     "at": 1445,
+     "title": "赛事未来展望",
+     "content": "在2026全球总决赛期间的英雄联盟前瞻发布会上，拳头游戏首次分享了英雄联盟赛事未来发展的最新计划，包括国际赛事规划的更新、全新的赛事举办城市，以及将为2027赛季拉开序幕的特别版全球先锋赛。\n从季中冠军赛首次落地西班牙，到全球总决赛横跨日本和韩国两地举办，拳头游戏始终在探索更多可能，把最高水平的英雄联盟竞技盛宴带给世界各地的粉丝。",
+     "href": "https://www.gcores.com/articles/222361",
+     "img": "https://image.gcores.com/ebcf49ea7b7b5446bb2c750ad3101258-1080-584.webp"
+    },
+    {
+     "at": 1510,
+     "title": "Smeb",
+     "content": "宋坰浩，游戏ID：Smeb，韩国《英雄联盟》电子竞技选手，曾效力于LG-IM战队、ROX战队、KT战队担任上单选手选手，现已退役。\n\n在2013年加入LG-IM战队开始自己的职业生涯，在2015年取得LCK春季赛亚军 ，英雄联盟S5世界总决赛亚军。在2016年取得LCK春季赛亚军、LCK夏季赛冠军 、Kespa杯冠军。在2017年取得LCK春季赛亚军、KESPA杯冠军，在2018年取得LCK夏季赛冠军、S8全球总总决赛八强。",
+     "href": "",
+     "img": "https://image.gcores.com/cdde9e327b0ffba264848f96a2796361-536-804.webp"
+    },
+    {
+     "at": 1563,
+     "title": "活动现场",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/c8ae736b62a79c0047641e0efb68bf2c-1425-1071.png"
+    },
+    {
+     "at": 1667,
+     "title": "现场酒单",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/6d125e4c15c9926f202e42d77b3c2fce-802-1070.png"
+    },
+    {
+     "at": 1830,
+     "title": "《收获日3》",
+     "content": "《收获日3》是Starbreeze Studios推出的合作类型第一人称射击游戏。该作采用虚幻引擎开发，背景设定在纽约，玩家将扮演重出江湖的犯罪团伙成员实施抢劫行动。游戏延续系列核心玩法，支持最多4人合作实施复杂抢劫计划，包含潜行与强袭两种主要模式。劫案任务包含潜入美术馆窃取艺术品、突袭银行金库等多样化场景设计，新增警匪谈判环节与人质挟持机制，敌人AI行为逻辑得到增强。",
+     "href": "",
+     "img": "https://image.gcores.com/8a7896767c732f098c248ff91d177270-536-804.webp"
+    },
+    {
+     "at": 1890,
+     "title": "VIDEOGAMESNEWYORK",
+     "content": "VIDEOGAMESNEWYORK是纽约曼哈顿东村一家实体中古游戏店，主打复古主机、日版游戏和限定收藏品。",
+     "href": "",
+     "img": "https://image.gcores.com/64a54588b40f9c5d43bd0e552adf0e32-1360-901.png"
+    },
+    {
+     "at": 1910,
+     "title": "店内收藏",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/3065304b99a29399604cf2676714ca07-1427-1069.png"
+    },
+    {
+     "at": 1933,
+     "title": "买实体版",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/d36c9b6612e8fbb6c98f959e7c97e8c1-800-1069.png"
+    },
+    {
+     "at": 2010,
+     "title": "巴克莱中心球馆",
+     "content": "巴克莱中心球馆，是NBA布鲁克林篮网队的主场。球馆总造价超过10亿美元，成为当时全球首座建设耗资超过10亿美元的球馆。该场馆设有17,732个篮球座位和19,000个音乐会座位，配备101间豪华套房及卡塔尔航空俱乐部等配套设施。2023年至2025年间举办过多场重要演出活动，包括林俊杰“JJ20”世界巡回演唱会加场（2023年2月）及最终站（2025年2月）、周深纽约演唱会（2025年3月）和邓紫棋“I AM GLORIA”巡演（2025年3月）。",
+     "href": "",
+     "img": "https://image.gcores.com/1a87fb534c18e4e4f24c5a9621dbd0fb-900-500.jpg"
+    },
+    {
+     "at": 2049,
+     "title": "并不充裕",
+     "content": "纽约警力总量在全美大城市里排前列，但摊到850万人口和24小时地铁系统上，密度偏低，且分配严重不均。在曼哈顿核心区、旅游景点一带，见警率明显更高；夜间地铁和外围街区则相对薄弱。",
+     "href": "",
+     "img": "https://image.gcores.com/3e8a339e9e4a0da5725755cff38dc664-547-365.jpg"
+    },
+    {
+     "at": 2112,
+     "title": "决赛现场",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/40c9c050d76004036865877c3c47abc6-1024-577.jpg"
+    },
+    {
+     "at": 2145,
+     "title": "K/DA",
+     "content": "K/DA是拳头游戏于2018年推出的《英雄联盟》衍生虚拟女子音乐组合，由队长兼主唱阿狸、主唱伊芙琳、领舞卡莎、说唱歌手阿卡丽组成。",
+     "href": "",
+     "img": "https://image.gcores.com/1923f5df689fd7d5b813b4e9acd0c126-536-699.webp"
+    },
+    {
+     "at": 2199,
+     "title": "狂奔",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/ebc0c85ef5e137e5e1d52243d861d85a-764-401.jpg"
+    },
+    {
+     "at": 2245,
+     "title": "绕场",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/879a45899668f17da22acb35175e304e-616-411.avif"
+    },
+    {
+     "at": 2275,
+     "title": "冠军大巡游",
+     "content": "2026年纽约尼克斯队总冠军大巡游。",
+     "href": "",
+     "img": "https://image.gcores.com/2c7402f2e7247fa0938c687fc43b8491-678-452.jpg"
+    },
+    {
+     "at": 2308,
+     "title": "THIS IS OUR MOMENT",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/2c1fe1636f9d28f0630ca74f80fdc62e-739-415.jpg"
+    },
+    {
+     "at": 2378,
+     "title": "决赛现场",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/f323eac56070c65aa43a743aaba16da9-2048-1152.jpg"
+    },
+    {
+     "at": 2529,
+     "title": "无畏征召",
+     "content": "全局BP，又称无畏征召模式，是《英雄联盟》比赛中的一种赛制。己方队伍在同一系列赛已完成局中使用过的所有英雄，将无法在该场对局中再次选用。",
+     "href": "",
+     "img": "https://image.gcores.com/d9983bce364c835c1ce0e4e5f79610d5-536-295.webp"
+    },
+    {
+     "at": 2588,
+     "title": "分路任务",
+     "content": "分路任务是《英雄联盟》2026赛季上线的新系统，上路、中路、下路和辅助各自有专属任务，完成对局中的常规操作即可推进并获得强力奖励‌，打野沿用宠物任务仅做数值调整。‌‌",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2796,
+     "title": "中央公园",
+     "content": "中央公园位于美国纽约市曼哈顿区，南起第59街，北抵110街，东西两侧由第五大道和中央公园西大道所围合。面积达3.4115平方千米，园内步行道总长93千米。",
+     "href": "",
+     "img": "https://image.gcores.com/5cdfb54ee78eaf3b370b5dffaa81eb53-1800-1238.webp"
+    },
+    {
+     "at": 2860,
+     "title": "长椅铭牌",
+     "content": "致最爱的乔什叔叔——2011年9月11日。",
+     "href": "",
+     "img": "https://image.gcores.com/7e6bab529ce893a7625912ab73552074-1422-1069.png"
+    },
+    {
+     "at": 2921,
+     "title": "贝塞斯达露台",
+     "content": "贝塞斯达露台，是纽约中央公园的核心地标，位于公园中部的72街，被称作“公园的心脏”。‌ 它由公园共同设计者卡尔弗特·沃克斯设计，1859年动工，是园内最早建成的建筑之一。此处被称为全纽约最上镜的地点之一，几乎每周有剧组到访。",
+     "href": "",
+     "img": "https://image.gcores.com/004447f499d790505cd792019498b131-1424-1067.png"
+    },
+    {
+     "at": 3029,
+     "title": "Red Rooster",
+     "content": "LOCATION:310 Lenox Avenue，Harlem, NY  10027",
+     "href": "",
+     "img": "https://image.gcores.com/0b9397b59e49a5b8926c52583546c02a-600-400.jpg"
+    },
+    {
+     "at": 3060,
+     "title": "Dave's Hot Chicken",
+     "content": "Dave's Hot Chicken是‌源自美国洛杉矶的辣炸鸡连锁品牌，主打 Nashville 风格辣炸鸡‌，以停车场 pop-up 起步发展为连锁品牌，核心特色是七级辣度可选、现点现做。‌‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/b9a46bb6a7b9613601292d66f8feda66-335-597.jpg"
+    },
+    {
+     "at": 3208,
+     "title": "七级辣度",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/6b6f0b1fe898f6e63b6f1a9bb84965fd-1440-1689.png"
+    },
+    {
+     "at": 3241,
+     "title": "大都会艺术博物馆",
+     "content": "大都会艺术博物馆（Metropolitan Museum of Art），位于美国纽约第五大道82号，占地13万平方米。博物馆内有5大展厅，为欧洲绘画、美国绘画、原始艺术、中世纪绘画和埃及古董展厅。展览大厅共有3层，陈列室共有248个，分服装、希腊罗马艺术、原始艺术、武器盔甲、欧洲雕塑及装饰艺术、美国艺术、R.莱曼收藏品、古代近东艺术、中世纪艺术、远东艺术、伊斯兰艺术、19世纪欧洲绘画和雕塑、版画、素描和照片、20世纪艺术、欧洲绘画、乐器和临时展览18个陈列室和展室。",
+     "href": "",
+     "img": "https://image.gcores.com/9d71739822c01e837fe6791e139c1f27-3840-2160.avif"
+    },
+    {
+     "at": 3259,
+     "title": "丹铎神庙",
+     "content": "丹铎神庙是古罗马时期建造的埃及宗教建筑，约建于公元前15年至公元前10年，由罗马总督佩特罗尼乌斯受奥古斯都皇帝委托修建于下努比亚地区丹铎。该神庙采用风成砂岩建造，主体结构由大门、门廊、祭室和神堂组成，外墙雕刻运用凹陷技法呈现罗马皇帝献祭场景，立柱与基座装饰有纸草书、莲花等尼罗河文化符号。\n\n1963年因阿斯旺水坝建设导致水位上升，埃及政府于1965年将该神庙赠予美国以感谢其对努比亚遗迹保护的协助。神庙被拆解为800吨构件，分装640个集装箱运抵美国。1967年经总统约翰逊批准后确定由大都会艺术博物馆永久收藏，经过十年重建最终于1978年在其萨克勒展厅开放。",
+     "href": "",
+     "img": "https://image.gcores.com/9fc1b0b943db47df26c49d93a447d3c0-1425-1069.png"
+    },
+    {
+     "at": 3285,
+     "title": "河马威廉",
+     "content": "河马威廉是‌纽约大都会艺术博物馆收藏的一尊古埃及中王国时期蓝釉陶瓷河马塑像‌，也是该馆极具人气的“非官方吉祥物”。",
+     "href": "",
+     "img": "https://image.gcores.com/7020a9283d4a75db25b851ac41139158-1424-1067.png"
+    },
+    {
+     "at": 3299,
+     "title": "购买周边",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/5c2c1d1cb0ac35adb38028bb44587393-1422-1066.png"
+    },
+    {
+     "at": 3362,
+     "title": "旅游小电影: 纽约(第二集)",
+     "content": "",
+     "href": "https://www.bilibili.com/video/BV1Mx41167Yu",
+     "img": "https://image.gcores.com/1263ad357886bc6319c08359e3444d4f-273-228.png"
+    },
+    {
+     "at": 3376,
+     "title": "Nintendo NEW YORK",
+     "content": "Nintendo NEW YORK位于纽约洛克菲勒中心。",
+     "href": "",
+     "img": "https://image.gcores.com/57ae8b048ba2eadad7cc374b092c8246-1423-1061.png"
+    },
+    {
+     "at": 3458,
+     "title": "纽约时报广场",
+     "content": "纽约时报广场位于美国纽约曼哈顿中城区，别名时代广场，被称为“世界的十字路口”。该广场1904年因《纽约时报》总部迁入更名，周边聚集百老汇剧院群与近40家商场，以密集的霓虹光管广告闻名，是纽约市唯一强制设置亮眼宣传版的区域。广场内设美国广播公司等全球媒体演播室，常作为国际新闻背景画面呈现。2014年设置了面积达2320平方米、长度堪比足球场、拥有2400万像素的巨型电子广告牌，单次租赁费用超250万美元。",
+     "href": "",
+     "img": "https://image.gcores.com/914f53c092b2e415c32b2cb1496020e2-801-1069.png"
+    },
+    {
+     "at": 3563,
+     "title": "禁枪区",
+     "content": "持证持枪者及其他人，除非法律另有特别许可，不得携枪进入。",
+     "href": "",
+     "img": "https://image.gcores.com/a61f986340f2bf2bd7be1bb006ae7288-678-452.jpg"
+    },
+    {
+     "at": 3660,
+     "title": "草莓园",
+     "content": "草莓园（Strawberry Fields）位于中央公园西71街与74街之间，占地面积约0.01平方千米，其设计与公园的原始流动布局相呼应，两侧种植有高大的榆树、灌木、花卉及岩石。该区域被划定为中央公园的安静区。是约翰列侬遗孀—小野洋子为了纪念其夫于1980年遇刺，在住处（也是列侬遇害的地点）达科塔大厦前，出资修缮泪滴状花园。因这个花园中有来自世界各国的捐赠，故称为“国际和平公园”（International garden of peace）。",
+     "href": "",
+     "img": "https://image.gcores.com/251a2b047ef10eb2b12b73202b1f50a9-656-304.jpg"
+    },
+    {
+     "at": 3669,
+     "title": "Joe's Pizza",
+     "content": "‌Joe's Pizza 是一家源自纽约的经典披萨店‌，以超大尺寸、薄脆饼底和地道纽约风味出名，常被称为“最纽约的披萨”。‌‌\n创始人 Joe Pozzuoli 来自意大利那不勒斯，1975年在纽约西村开了第一家店，如今已成为纽约明星披萨品牌，在《蜘蛛侠2》《欲望都市》等影视作品里都出现过。‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/71a56121ca04abbeccbd63db6f0aae40-640-585.png"
+    },
+    {
+     "at": 3677,
+     "title": "蜘蛛侠2",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/6bddc94722e93b09aca999ca7a6d976c-1067-600.png"
+    },
+    {
+     "at": 3703,
+     "title": "披萨",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/9392b62977a3d3dac69c87c58c0d874b-848-635.png"
+    },
+    {
+     "at": 3757,
+     "title": "上东区与下东区",
+     "content": "纽约上东区（UES）与下东区（LES）分处曼哈顿东部南北两端‌，上东区以老钱、豪宅、博物馆闻名，下东区以移民历史、多元文化、潮流夜生活著称。‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/d0b692dd4b68eaec203b0ec2fa57f6a0-1122-1402.jpg"
+    },
+    {
+     "at": 3814,
+     "title": "美国房屋保险",
+     "content": "美国房屋保险是针对居民自有住宅及相关财产提供风险保障的金融产品，按HO编号分类，HO-3类保单因覆盖范围最广占全美80%投保量。赔偿范围通常涵盖个人财产、房屋结构、额外生活开销和意外责任赔偿四个方面。",
+     "href": "",
+     "img": "https://image.gcores.com/a038cf33a89bfd64e46f2d0faa5a8394-250-142.webp"
+    },
+    {
+     "at": 4111,
+     "title": "利用时差",
+     "content": "中国国内通个宵，直接和美国在白天工作的同事实时同步工作进程。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4183,
+     "title": "法拉盛",
+     "content": "法拉盛是美国纽约皇后区境内的一个区域，位于皇后区东北部。在1989年纽约市的市区合并前，法拉盛是皇后区的一个小镇，其原始村落由荷兰西印度公司于1645年建立，1657年签署的《法拉盛抗议书》成为北美信仰自由的重要历史文件。\n\n近年来，由于包括中国、韩国、印度、巴基斯坦、萨尔瓦多和希腊裔等移民的涌入，使法拉盛成为纽约市族裔最多元、皇后区内种族最繁多的社区，在这里使用的语言超过150种。根据《纽约》杂志的报道，法拉盛是全美第二大唐人街，华人新移民占亚裔移民总数的49% ，华人聚居规模超过曼哈顿华埠成为纽约乃至全美最大华人聚居地。哥伦比亚移民以4.1%的比例成为最大的非亚裔移民群体。",
+     "href": "",
+     "img": "https://image.gcores.com/d63f4b77b05e8d79a1730455dea56229-547-365.jpg"
+    },
+    {
+     "at": 4219,
+     "title": "布朗克斯区",
+     "content": "布朗克斯区，隶属美国纽约市，位于纽约最北部，东河上白石大桥连接皇后区与该区。人口约120万，非洲裔、拉丁裔为主，亚裔占2万余人。",
+     "href": "",
+     "img": "https://image.gcores.com/198afd41f7d9c36d365d0963f73c1ee4-677-453.jpg"
+    },
+    {
+     "at": 4261,
+     "title": "长岛",
+     "content": "长岛是一个美国纽约州东南的岛屿，从哈德逊河口由东北向东延伸190公里，宽19～37公里，面积4,463平方公里。分4个行政区：西部的皇后区和布鲁克林两区属美国纽约州纽约市区，人口464万；中、东部的纳苏郡和萨福克县则属于纽约都会区，人口232万，长岛是纽约大都市区的核心区域之一，中心区域人口密度极高。",
+     "href": "",
+     "img": "https://image.gcores.com/3743586810623d19112bcba5382b32e1-640-420.jpg"
+    },
+    {
+     "at": 4480,
+     "title": "用烟囱",
+     "content": "纽约依然有房子在烧煤。",
+     "href": "",
+     "img": "https://image.gcores.com/b255dbc4d18ef058b6a1ee07be0d6b7e-1500-1000.webp"
+    },
+    {
+     "at": 4524,
+     "title": "布朗克斯区",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/07324199957dd47d5273aa1e96d48f9d-739-415.jpg"
+    },
+    {
+     "at": 4583,
+     "title": "天际线",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/d645d011c348e035a25f104867221d15-612-344.jpg"
+    },
+    {
+     "at": 4595,
+     "title": "白特利公园",
+     "content": "白特利公园，又称炮台公园，是位于美国纽约市曼哈顿岛最南端的一处城市公园，占地21英亩，由填海而成。公园建造于19世纪，是曼哈顿下城的一块绿地。公园临近大海，风景如画，可从园内看到纽约港、新泽西州并眺望自由女神像。园内设有多座纪念碑，并包含克林顿城堡。",
+     "href": "",
+     "img": "https://image.gcores.com/61d0599303b0b11038b98bf9ffb8ec79-1280-960.jpg"
+    },
+    {
+     "at": 4605,
+     "title": "Liberty Bagels",
+     "content": "Liberty Bagels是纽约知名的贝果连锁店，主打手工揉制、水煮后烘烤的传统纽约贝果，也是“彩虹贝果”和“Liberty贝果”的招牌店。‌",
+     "href": "",
+     "img": "https://image.gcores.com/e91c4d31e951b81ee6c371635f697ac0-335-597.jpg"
+    },
+    {
+     "at": 4611,
+     "title": "各种贝果",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/4a905631ca99f11330639fa89bffdc89-1024-1365.jpg"
+    },
+    {
+     "at": 4629,
+     "title": "Everything Bagels",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/672deaef1c1d2ab710e10bf35437fdd2-1707-1280.jpg"
+    },
+    {
+     "at": 4650,
+     "title": "爱丽丝岛",
+     "content": "爱丽丝岛是一个人工岛，位于美国纽约东河与哈德逊河交汇处，离自由女神像约300米。该岛曾是纽约州堡垒和火药库，1892年至1954年间作为美国主要的移民检查站启用，超过1200万移民通过该岛进入美国，据说现在40%的美国人都可以从这个移民博物馆追溯其祖先。爱丽丝岛被视为美国移民的象征，岛上建有移民历史博物馆。",
+     "href": "",
+     "img": "https://image.gcores.com/fbbe9b5a61154c0b4169f8377d55c4d4-2096-1670.jpg"
+    },
+    {
+     "at": 4713,
+     "title": "大卫·科波菲尔",
+     "content": "大卫·科波菲尔，美国魔术师。1983年，当着众多现场观众及5000万电视观众，令纽约的自由女神像消失无踪",
+     "href": "",
+     "img": "https://image.gcores.com/16c705f37e126a7345ea5aa05508e3bf-521-788.webp"
+    },
+    {
+     "at": 4817,
+     "title": "曼哈顿日落",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/9640126992a71d99a97bd9ac5a501d26-612-408.jpg"
+    },
+    {
+     "at": 4849,
+     "title": "“9·11”国家纪念博物馆",
+     "content": "“9·11”国家纪念博物馆是为了纪念在2001年“9·11”恐怖袭击以及1993年世贸中心爆炸案中失去生命的近3000名遇难者，它分为国家纪念馆和国家博物馆两个部分，位于纽约世贸中心遗址。其建筑由以色列建筑师迈克尔·阿拉德和美国园林设计师彼得·沃克共同设计，并由戴维斯·布罗迪·邦德建筑事务所等团队合作完成，主体为地下结构，参观者通过名为“缎带”的坡道和“幸存者楼梯”深入地下70英尺，抵达原世贸中心塔楼的基础（基岩层）。",
+     "href": "",
+     "img": "https://image.gcores.com/572df284bce272d19a29d99c6e2fcf9e-1024-683.jpg"
+    },
+    {
+     "at": 4897,
+     "title": "Katz's Delicatessen",
+     "content": "Katz's Delicatessen是位于纽约曼哈顿下东区的传奇犹太熟食店‌，1888年开业，以手工切片烟熏牛肉三明治闻名，是《当哈利遇到莎莉》等电影的取景地 。‌‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/1d721c7599db45de914cd9513ff966e1-956-635.png"
+    },
+    {
+     "at": 4908,
+     "title": "小票",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/dc3f888082f5c46ba91994a891de3748-852-637.png"
+    },
+    {
+     "at": 4947,
+     "title": "烟熏牛肉三明治",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/14b642ba544c51e603e9eb8d42d89241-2880-2304.jpg"
+    },
+    {
+     "at": 5079,
+     "title": "你醒啦",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/86b776b5289181c6642a292666d03f57-447-447.jpg"
+    },
+    {
+     "at": 5267,
+     "title": "《纪元117 : 罗马和平》媒体试玩会游记",
+     "content": "萝卜与即视团队于4月26日出发前往意大利罗马，参加由育碧举办的《纪元117 : 罗马和平》媒体试玩会。作为萝卜人生中第一次出国旅行，他讲述了旅途中的衣食住行种种见闻和思考，也为大家带来了关于《纪元117 : 罗马和平》的试玩体验汇报。",
+     "href": "https://www.gcores.com/radios/198891",
+     "img": "https://image.gcores.com/aeef50696b6581d1876ae27f673026e6-1000-1000.jpg"
+    },
+    {
+     "at": 5425,
+     "title": "小费",
+     "content": "在纽约堂食餐厅的默认标准是‌账单金额（税前）的18%—20%‌，20% 是多数纽约人眼里的“基准线”，给低于 18% 通常会被当成对服务不满意。‌‌",
+     "href": "",
+     "img": "https://image.gcores.com/b4b1a768f4ddb4953f4f0009ee7d3782-679-452.jpg"
+    },
+    {
+     "at": 5606,
+     "title": "纽约警察",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/b491ca8bdbef2b1bb392e78e40903bc0-335-597.jpg"
+    },
+    {
+     "at": 5699,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，您听到结尾 BGM 是来自《蜘蛛侠：崭新之日》的ED《oh yeah？》",
+     "href": "",
+     "img": "https://image.gcores.com/ab231f8ae09818fbc3125bc0797b41c3-1280-720.jpg"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 91683227,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223157.json"
+  },
+  "223414": {
+   "id": "223414",
+   "guid": "gcores-radio-223414",
+   "title": "锐评今年最夯的5款游戏【视频播客音频版】",
+   "category_raw": "核电波",
+   "category": "核电波",
+   "published_at": "2026-12-11T15:52:18+08:00",
+   "duration": 3892,
+   "audio": "https://alioss.gcores.com/uploads/audio/0b46fd38-eec7-4f89-81cf-43006e9b3865.mp3",
+   "page_url": "https://www.gcores.com/radios/223414",
+   "image": "https://image.gcores.com/78259efff43fba73d867bfff12272e39-1600-900.jpg",
+   "summary": "机核视频播客“核电波”年终特辑，Nadya、西蒙、Ryoma三位主播选出今年最爱的5款游戏并展开点评，本期为节目音频版。",
+   "content_html": "<p>欢迎回到“核电波”！又到年底，我们选出了今年最爱的5款游戏。本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【<a href=\"https://www.gcores.com/link?target=https%3A%2F%2Fspace.bilibili.com%2F39861398%3Fspm_id_from%3D333.1369.opus.module_author_name.click\">核电波</a>】  </p>\n<p>本期主播：Nadya / 西蒙 / Ryoma</p>",
+   "participants": [
+    "西蒙",
+    "Ryoma",
+    "Nadya"
+   ],
+   "media_id": "23613",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 62273947,
+   "chapters_url": ""
+  },
   "223033": {
    "id": "223033",
    "guid": "gcores-radio-223033",
@@ -40692,820 +41357,6 @@
    "length": 66305999,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218561.json"
-  },
-  "218493": {
-   "id": "218493",
-   "guid": "gcores-radio-218493",
-   "title": "【解密回】我将为你摘下星辰 特别篇·星空下的疑问",
-   "category_raw": "会员专享",
-   "category": "会员专享",
-   "published_at": "2026-08-18T21:00:00+08:00",
-   "duration": 3793,
-   "audio": "https://alioss.gcores.com/uploads/audio/653f2619-340d-42fd-a21c-40a1884f9751.mp3",
-   "page_url": "https://www.gcores.com/radios/218493",
-   "image": "https://image.gcores.com/e1f2f1829e0b451b3a9f7d1ea4d042b1-1600-900.jpg",
-   "summary": "《我将为你摘下星辰》完结后，几位玩家代听众向DM猫牧师提问，从背景设定到带团心得回顾故事来龙去脉；节目还预告机核会员跑团新篇章《机核探灵实录》即将上线。",
-   "content_html": "<p>本期时间轴制作：Tcho_tcho</p>\n<p>《我将为你摘下星辰》的大冒险已经堂堂完结！几位前任巫王的代行者们也再度跨越时空汇聚一堂。虽然云雾散去，但星空之下依然满是疑问。</p>\n<p>今天，几位玩家也代听众们向 DM 猫牧师提出了一些问题。从背景设定到带团心得，相信听完本期节目，大家会对故事的来龙去脉有更深的了解。</p>\n<p>最后，机核会员跑团新篇章——<a href=\"https://www.gcores.com/albums/294\">《机核探灵实录》</a>即将上线，敬请期待！</p>\n<p><a href=\"https://www.gcores.com/albums/294\">机核跑团丨探灵实录：机核拯救者</a></p>",
-   "participants": [
-    "蛙子蛙子蛙",
-    "困鼠",
-    "说书人Jerry",
-    "萝萝又卜卜",
-    "猫牧师"
-   ],
-   "media_id": "22534",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场音乐",
-     "content": "您现在的听到的音乐是岩崎英則的《Mocking Bop》，来自游戏《灵视异闻 FILE23 本所七大不可思议》原声集。",
-     "href": "",
-     "img": "https://image.gcores.com/c612edb5a9b6c327d77ddf1a6122ccfc-700-700.jpg"
-    },
-    {
-     "at": 30,
-     "title": "最终复盘",
-     "content": "本期节目为《我将为你摘下星辰》",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 88,
-     "title": "傻多滚少",
-     "content": "《傻【哔】太多，摇滚太少》是机核制作的第一套电台跑团节目，是一个设定于 20 世纪 70 年代，发生在美国一场伍德斯托克音乐节前的“青春公路片”。\n还没听过的朋友可以点击时间轴链接收听，非常推荐！",
-     "href": "https://www.gcores.com/radios/126430",
-     "img": "https://image.gcores.com/88e76ae85ab13de58c072300d0b29dba-905-973.png"
-    },
-    {
-     "at": 134,
-     "title": "《远征屏障峰》",
-     "content": "本模组是Origins II 展会的官方《高级龙与地下城》竞赛剧本。感谢罗伯特·昆茨（Rob Kuntz）先生，他为模组里的各种遭遇提供了大量想法。此版本为适配《高级龙与地下城》游戏系统进行了仔细的修订和更新。书内包含玩家背景信息、与竞赛所用基本相同的团队数值、DM 注意事项、带有遭遇表格的六层地图以及旨在增加参与者乐趣的众多冒险场景插图。还有许多为本剧本设计的全新特殊怪物，在其他任何地方都不会出现。本模组位于灰鹰世界地图上（TSR 出版的《灰鹰世界》奇幻世界设定）。",
-     "href": "",
-     "img": "https://image.gcores.com/ed3dfc452091822ddae2b113d68a11f6-2195-1588.jpg"
-    },
-    {
-     "at": 235,
-     "title": "当年的时髦设定",
-     "content": "奇幻实际上是科幻，在当年，这种设定很流行。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 385,
-     "title": "老版地下城",
-     "content": "配图是当年的地图",
-     "href": "",
-     "img": "https://image.gcores.com/a1367b1465a47851e1544f90c7a12dd5-948-948.jpg"
-    },
-    {
-     "at": 445,
-     "title": "《拯救机核：探灵实录》",
-     "content": "《拯救机核：探灵实录》将会作为中元节跑团节目上线。\n8 月 24、25、26 三日连更，各位听众朋友们，敬请期待！",
-     "href": "",
-     "img": "https://image.gcores.com/d32aae26a0dd260ea724ae56437841e1-1058-798.png"
-    },
-    {
-     "at": 487,
-     "title": "类似 DND 的 COC",
-     "content": "本来《拯救机核：探灵实录》是要带一个从其他模组改编过来的 COC，原模组讲的是一帮美国油管主拍探灵节目，结果探出真的了，把自己传送到了苏联地下工程里。",
-     "href": "",
-     "img": "https://image.gcores.com/1174f4a93c46f3bcf3856b02ae519da4-1000-1000.jpg"
-    },
-    {
-     "at": 571,
-     "title": "DM 补天",
-     "content": "猫牧在原模组的基础上增加了很多内容，尤其是为每个角色制作的定制化内容",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 610,
-     "title": "小公主",
-     "content": "出现在你面前的是艾瑞莉娅·维斯特公主",
-     "href": "",
-     "img": "https://image.gcores.com/fd1993bbf199c4493d95660b130fef36-417-625.webp"
-    },
-    {
-     "at": 686,
-     "title": "这不合适",
-     "content": "客户就是客户啊，客户是不可能成为挚友的。",
-     "href": "",
-     "img": "https://image.gcores.com/cc8cfd4f4ef0f2732203e33a0e615094-417-625.webp"
-    },
-    {
-     "at": 759,
-     "title": "挽救计划",
-     "content": "如何拯救小公主？",
-     "href": "",
-     "img": "https://image.gcores.com/4eca6fabf67c76178041f747e73b321f-1024-1536.jpg"
-    },
-    {
-     "at": 837,
-     "title": "两副面孔",
-     "content": "人之常情",
-     "href": "",
-     "img": "https://image.gcores.com/fa34316ebf33537d8728f948f0bb78dc-1024-1536.jpg"
-    },
-    {
-     "at": 899,
-     "title": "小人鱼",
-     "content": "配图没有放节目里的那张，作者亚壬老师在机组动态发了一张角色草稿，可能很多朋友没有看到这张草稿，于是在这里放一下，点击时间轴链接，可以跳转到亚壬老师的机组动态。",
-     "href": "https://www.gcores.com/talks/1219427",
-     "img": "https://image.gcores.com/c3b85f28ce13e8c8c195a271118006b9-1600-2528.webp"
-    },
-    {
-     "at": 981,
-     "title": "随行小公主",
-     "content": "给队里配了一个牧师",
-     "href": "",
-     "img": "https://image.gcores.com/76128dc9088b60aaa501e344b0a9c708-1024-1536.jpg"
-    },
-    {
-     "at": 1061,
-     "title": "熔炉效应",
-     "content": "美国的熔炉效应指不同种族、文化和宗教的移民群体在美国社会中相互融合，逐渐放弃原有文化特征，形成一种统一且同质的“美国人”身份与价值观。这一理念曾主导移民政策，强调英语和美国生活方式，但现实中常伴随文化冲突与种族不平等，现更多被“沙拉碗”比喻所补充。",
-     "href": "",
-     "img": "https://image.gcores.com/201f12dd0144b12ef72efef5dcdd94a8-957-1434.png"
-    },
-    {
-     "at": 1096,
-     "title": "藏一手",
-     "content": "DM is watching you.",
-     "href": "",
-     "img": "https://image.gcores.com/c27ac328a5e94aac4ea414f9fd70fb0f-1000-1000.webp"
-    },
-    {
-     "at": 1177,
-     "title": "妈！",
-     "content": "鼠鼠角色的背景里，最重要的人际关系就是角色的母亲。",
-     "href": "",
-     "img": "https://image.gcores.com/a1031b4ef0df4562b656208d68f09b1e-965-1717.png"
-    },
-    {
-     "at": 1241,
-     "title": "抓住内在矛盾",
-     "content": "角色的内在矛盾既可以帮助玩家扮演，又可以帮助 DM 设定故事，双方共同营造人物弧光。\n对鼠鼠的角色“梅瑞德斯”而言，想要获得母亲的认可，是这个角色最核心的动因。",
-     "href": "",
-     "img": "https://image.gcores.com/2ef3d59e2fedcf4f5d62ec98ef6559dd-1000-1000.webp"
-    },
-    {
-     "at": 1325,
-     "title": "叙事抓手",
-     "content": "角色卡上的这些问题给跑团提供了叙事的抓手，既加深了玩家对自己角色的理解，也给了主持人更多调整故事的灵感。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1402,
-     "title": "反权威角色",
-     "content": "就结果来看，萝卜扮演得很成功。",
-     "href": "",
-     "img": "https://image.gcores.com/f023543fae29e03c66e556484fbe6061-1000-1000.webp"
-    },
-    {
-     "at": 1500,
-     "title": "巫王大人！",
-     "content": "在故事开头，夏尔是坚定的巫王支持者\n\n配图引用自机组用户“白瓶”老师的动态，感兴趣的朋友可以点击时间轴链接，查看原动态。",
-     "href": "https://www.gcores.com/talks/1203481",
-     "img": "https://image.gcores.com/f9c27be8f19ab1a852038b661f0ec8ab-1200-1600.webp"
-    },
-    {
-     "at": 1590,
-     "title": "众仙归位",
-     "content": "故事过了中段，大家都越来越进入状态，骰子也很给力！",
-     "href": "",
-     "img": "https://image.gcores.com/7dde9cc504465c2e5a6c4b42cdb7edf2-1914-1073.webp"
-    },
-    {
-     "at": 1631,
-     "title": "别的团",
-     "content": "猫牧师录制前测试过好几遍，现在开始聊聊别的团的内容。",
-     "href": "",
-     "img": "https://image.gcores.com/8fdcb48454f43e0a0e44b5cfa2597d7b-1379-912.png"
-    },
-    {
-     "at": 1685,
-     "title": "米捷装置",
-     "content": "阅读原文可以看配图，时间轴这里总结一下要点：\n首先，DND 五版规则中，施法者只能使用在自己准备法术列表中的法术；\n米捷装置改变了这个机制，同调了米捷装置的施法者可以使用非准备法术；\n但使用法术前必须用智力属性进行奥秘检定，使用的非准备法术，环阶越高，DC 越高（数值=10+2×法术环阶），检定失败会从对应环阶的随机表里选一个法术使用。\n猫牧这里提到的魔法飞弹是一环法术（DC=10+2=12），假如一个角色的奥秘加值为 +11，那使用魔法飞弹就能百分百成功。",
-     "href": "",
-     "img": "https://image.gcores.com/a96077b5715b3e00139e2c151314593c-1064-678.png"
-    },
-    {
-     "at": 1754,
-     "title": "扰神之词 Unsettling Words",
-     "content": "3级 雄辩学院（吟游诗人子职业）特性\n你可以编造一些带有魔力的话语，扰乱一个生物的心神，使其自我怀疑。消耗一个附赠动作，你可以消耗一个诗人激励骰，选择一个你可见的距你 60 尺以内的生物。掷出诗人激励骰，在你的下一个回合开始前，该生物的下一次豁免检定将会减去这个激励骰所投出的值。",
-     "href": "",
-     "img": "https://image.gcores.com/8deb5b0504b073c3acf33f5dd96beb69-267-510.webp"
-    },
-    {
-     "at": 1839,
-     "title": "500 金币",
-     "content": "笑点解析：使用五环法术死者复活（Raise Dead）需要消耗一颗至少价值 500 金币的钻石。\n\n配图截取自灰机wiki",
-     "href": "",
-     "img": "https://image.gcores.com/561a1254807ee420e5159ba03a417b75-934-905.png"
-    },
-    {
-     "at": 1889,
-     "title": "加速术",
-     "content": "加速术（Haste）法术终止时，被加速的目标将泛起一阵倦意使其不能移动也无法执行动作，并持续至其下一回合结束。\n\n配图截取自灰机wiki",
-     "href": "",
-     "img": "https://image.gcores.com/f2556dfd7b7b0e3dd00709570803039c-730-699.png"
-    },
-    {
-     "at": 2035,
-     "title": "德拉肯海姆之墟",
-     "content": "《德拉肯海姆之墟》是一个非常受欢迎的 D&D 5e 第三方战战役模，德拉肯海姆是该模组故事发生的舞台，曾是王国首都，15 年前被流星带来的“畸变风暴”摧毁。灾难核心发现了一种蕴含能量、被命名为“妄质”的神秘晶体，这种晶体带来了致命的污染，使得整座城市被“污霭”笼罩。探险者（玩家）将面临污染变异的风险，并周旋于五个争夺城市未来的敌对派系之间。\n\n不太恰当的一句话总结：COC 风味的奇幻城市搜打撤，再加入一些王位争夺的政治权谋内容。",
-     "href": "",
-     "img": "https://image.gcores.com/5f4b2b8534378ddc14a91ea97a3c7f00-474-621.webp"
-    },
-    {
-     "at": 2061,
-     "title": "孤星",
-     "content": "孤星（Lonetrail），为手游《明日方舟》的第 61 次活动，活动类型为 SideStory。简中版于 2023 年 5 月 1 日开启并于 2024 年 5 月 24 日开启复刻；海外版于 2023 年 11 月 7 日开启。\n主线关卡【未来将至】10 关，另有剧情关卡 4 关，教学关卡 2 关；挑战关卡【过往未尽】8 关（含突袭）；挑战关卡【紧握当下】8 关，1 关含突袭。\n\n介绍文字引自萌娘百科，使用 CC BY-NC-SA 3.0 CN协议。",
-     "href": "",
-     "img": "https://image.gcores.com/30515941c35910156b95d31e0cd511cd-1080-608.jpg"
-    },
-    {
-     "at": 2127,
-     "title": "巫王的诞生",
-     "content": "先有老婆，后有巫王。",
-     "href": "",
-     "img": "https://image.gcores.com/f58a1cb8c36ce36082f884af5c7a3557-512-768.webp"
-    },
-    {
-     "at": 2327,
-     "title": "谁是好人？",
-     "content": "左右都不像好人。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2382,
-     "title": "远方的战争",
-     "content": "星空的彼端，无休止的战争正在进行，主角团的故事，只是这宏大战争的一角。",
-     "href": "",
-     "img": "https://image.gcores.com/e56982a3d1b32de96e98a7c9c607b62d-807-1434.png"
-    },
-    {
-     "at": 2542,
-     "title": "世外桃源",
-     "content": "巫王也想过自己的小日子，打了一辈子仗，还不能享受享受？",
-     "href": "",
-     "img": "https://image.gcores.com/1f5807b9a7d3334b8475a414226e90dd-1280-720.jpg"
-    },
-    {
-     "at": 2717,
-     "title": "关键场景",
-     "content": "一些 DM 的恶意……",
-     "href": "",
-     "img": "https://image.gcores.com/334dca2edb511744704dfe0a51c23c41-300-300.webp"
-    },
-    {
-     "at": 2883,
-     "title": "莫尔加罗斯",
-     "content": "这哥们出自第十期节目《天堂或是电影院》",
-     "href": "https://www.gcores.com/radios/213168",
-     "img": "https://image.gcores.com/03e446cc368d9fe0134a0947634d330c-546-750.webp"
-    },
-    {
-     "at": 2987,
-     "title": "异怪 Aberration",
-     "content": "异怪是地道的异界生物。他们多拥有天生的魔法能力，其力量多来自生物的异界意志而非世上的神秘力量。典型的异怪包括底栖魔鱼、眼魔、夺心魔以及史拉蟾。\n\n配图为一位侏儒邪教徒向全知的底栖魔鱼寻求启示",
-     "href": "",
-     "img": "https://image.gcores.com/2e392b6d75bc1d8ae1426d360300e3ec-1700-1091.webp"
-    },
-    {
-     "at": 3142,
-     "title": "也算复活",
-     "content": "就是有点侮辱人……",
-     "href": "",
-     "img": "https://image.gcores.com/92351b2544f4c6e469a9d240add257c6-1094-1730.png"
-    },
-    {
-     "at": 3192,
-     "title": "早有准备",
-     "content": "人工智能，小子！",
-     "href": "",
-     "img": "https://image.gcores.com/4e1b30e54e524c31b2fd95207e730fd1-500-750.webp"
-    },
-    {
-     "at": 3312,
-     "title": "邪魔的契约",
-     "content": "别签来路不明的合同……",
-     "href": "",
-     "img": "https://image.gcores.com/46a14520de4f0a451117d260df9937f2-700-735.jpeg"
-    },
-    {
-     "at": 3477,
-     "title": "羽落术并非万能",
-     "content": "羽落术可以让人像羽毛一样安全落地，非常实用的法术。只不过这个法术用的是反应动作，要是没反应过来什么时候用，那结果就有点糟糕了。\n\n配图截取自灰机wiki",
-     "href": "",
-     "img": "https://image.gcores.com/b5c49cac0682860b1b5a4cc5bbb33a01-708-608.png"
-    },
-    {
-     "at": 3537,
-     "title": "影灵 Shadar-kai",
-     "content": "影灵是堕影冥界的精灵，从前被鸦后带来了这个阴森可怖的世界。几个世纪以来，他们中的一些仍然继续侍奉于她，而另一些则冒险进入了物质位面来造就属于自己的命运。\n和他们的精灵亲族一般，影灵们曾是精类，而如今他们为堕影冥界的可怕能量所改变，变成了介于生与死之间的存在。\n影灵们有着灰白的肤色，当他们在堕影冥界时，他们还会变得干枯憔悴，反映出了这个黑暗位面的阴沉本质。\n和其他精灵一样，影灵能够活到750岁以上。",
-     "href": "",
-     "img": "https://image.gcores.com/ea7b8273b2132f3231673e04a7f7bd14-378-1000.png"
-    },
-    {
-     "at": 3617,
-     "title": "太邪恶了",
-     "content": "现在你感觉如何？感觉如何了！？\n\n配图为一些影灵官图",
-     "href": "",
-     "img": "https://image.gcores.com/a22b682ee0244f9a307f689c15fe6b1f-2000-1000.avif"
-    },
-    {
-     "at": 3747,
-     "title": "《姜文不会告诉你的事儿》",
-     "content": "好奇！",
-     "href": "",
-     "img": "https://image.gcores.com/42dbf013f8a40158fc8c3a5cd0238bc9-1000-1000.jpg"
-    },
-    {
-     "at": 3760,
-     "title": "结尾音乐",
-     "content": "您现在的听到的音乐是岩崎英則的《Mocking Bop》，来自游戏《灵视异闻 FILE23 本所七大不可思议》原声集。",
-     "href": "",
-     "img": "https://image.gcores.com/dc7aecde9cf14e37bb7d901e46156fd4-700-700.jpg"
-    }
-   ],
-   "length": 60690718,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218493.json"
-  },
-  "218101": {
-   "id": "218101",
-   "guid": "gcores-radio-218101",
-   "title": "在东北，我们用什么枪打鬼子？",
-   "category_raw": "Gadio Pro",
-   "category": "Gadio Pro",
-   "published_at": "2026-08-16T23:00:00+08:00",
-   "duration": 5490,
-   "audio": "https://alioss.gcores.com/uploads/audio/6a779121-5d2b-462f-ab94-7434c15a3b74.mp3",
-   "page_url": "https://www.gcores.com/radios/218101",
-   "image": "https://image.gcores.com/af1a117ace114523d870e1742fa98f36-1600-900.jpg",
-   "summary": "借《抵抗者》实机演示与试玩，节目围绕东北抗联在雪原作战时使用的轻武器展开，梳理当年东北平原上抗联广泛使用的枪械种类、来源，以及收集、缴获、修理和制造轻兵器的相关故事。",
-   "content_html": "<p>本期时间轴制作：天行</p>\n<p>前一段时间，《抵抗者》放出了实机演示与线下试玩，内容主题是东北抗联在雪原中与日本侵略军的鏖战。这恰好进入了最近正在研读抗联史的老白头的舒适区：在当年的东北平原上，有哪些武器是被抗联广泛使用的？它们的来源都是哪里？收集、缴获、修理、制造轻兵器，都有哪些故事值得挖掘？请听本期节目</p>",
-   "participants": [
-    "白广大",
-    "萝萝又卜卜"
-   ],
-   "media_id": "22514",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场BGM",
-     "content": "欢迎收听本期节目！您现在听到音乐来自游戏《抵抗者》。",
-     "href": "",
-     "img": "https://image.gcores.com/f4616ea74eeba5d75f02b1672a4f6238-460-215.jpg"
-    },
-    {
-     "at": 32,
-     "title": "《抵抗者》实机演示",
-     "content": "中国抗日题材第一人称射击游戏《抵抗者》（The Defiant）于7月31日发布了最新实机预告，展示了游戏在东北敌后战场的战斗场景与过场动画。",
-     "href": "",
-     "img": "https://image.gcores.com/d06c97da9fce4109095a23fb470f8fce-686-386.jpg"
-    },
-    {
-     "at": 91,
-     "title": "《二战轻兵器串讲》",
-     "content": "想要考古的朋友可以往这边走",
-     "href": "https://www.gcores.com/radios/16268",
-     "img": "https://image.gcores.com/3f81ec615e89eb7fd1e25009084a8275-519-634.png"
-    },
-    {
-     "at": 163,
-     "title": "轻兵器之东北抗联",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/26a9943fcf1b542b0bb7597c9783874e-1080-607.webp"
-    },
-    {
-     "at": 217,
-     "title": "莫辛纳甘m1891",
-     "content": "莫辛步枪 （俄语：Винтовка Мосина），官方名称：“三线M1891步枪”（俄语：трёхлинейная винтовка образца 1891 года）。是俄罗斯帝国于1891年采用的栓式步枪，名称是来自步枪的设计者俄国陆军上校谢尔盖·伊凡诺维奇·莫辛。“莫辛-纳甘”最初是比利时为了回避版权争议而使用的称谓，事因当初设计其枪机的比利时枪械设计师埃米尔·纳甘曾就莫辛上校未获自己同意下“借用”其阻隔器的设计而控告沙俄政府，最终沙俄政府向其支付200,000卢布才解决争议。该枪未被正式叫作“莫辛-纳甘”，不过“莫辛-纳甘”至今仍是俄语国家以外的地区的常用称谓。多种型号的莫辛步枪都曾在俄罗斯帝国军队以及苏联红军作为制式武器服役，它们参与了自义和团之乱以来到第二次世界大战的多场武装冲突。即使在苏军退役后仍然有其他国家使用，并出现在越南战争及1979年阿富汗战争等多场现代战争。尽管在21世纪，莫辛步枪已从大部分国家的前线部队中退役，许多落后地区的民兵及非正规武装力量仍然有使用，同时它也是民用步枪中的常见型号。",
-     "href": "",
-     "img": "https://image.gcores.com/b7021b5ee6070f9f35849fe012764d25-2450-900.jpg"
-    },
-    {
-     "at": 260,
-     "title": "东北猎人民族",
-     "content": "十七世纪中叶以前，鄂伦春人狩猎的主要工具是弓箭、扎枪、驯鹿和猎犬，迁到黑龙江以南以后，猎马取代驯鹿。18世纪中叶，鄂伦春人已经开始使用火枪，但并未马上废弃弓箭，弓箭与火枪并用。鄂伦春人最早使用的是火绳枪、火镰枪和炮子枪等三种火枪。从19世纪末开始，陆续使用过各种步枪。",
-     "href": "",
-     "img": "https://image.gcores.com/3383e304aff80282cba8c96b0d0d5f09-1000-662.jpg"
-    },
-    {
-     "at": 338,
-     "title": "“炮手”",
-     "content": "当时东北把枪法好的人叫做“炮手”。",
-     "href": "",
-     "img": "https://image.gcores.com/b34a2181d6db66d9590919776e2b56fd-827-580.jpg"
-    },
-    {
-     "at": 398,
-     "title": "奉天军械厂",
-     "content": "1921年，奉系军阀张作霖下令设立修械及制造枪弹工厂，称为奉天军械厂。\n\n1922年4月张作霖大力整顿奉军，将奉天军械厂改为东三省兵工厂。在大东边门外，重新辟地建厂，并于厂房西侧，修筑站台，铺设铁轨，火车可直通厂内。先后增建炼钢厂，机器厂，锅炉房，水塔，水道等设备，并设立兵工学校。\n\n1928年扩建完成，为当时全国规模最大的兵工厂。\n\n1931年，试制10发自动步枪，并生产出样枪。九一八事变后，日军占领沈阳，改东三省兵工厂为关东军野战兵器厂，后改为奉天造兵所株式会社。\n\n1944年12月7日及21日，美军两度空袭兵工厂，使之生产大受影响，1946年7月7日全厂复工。11月9日，成立兵工署第90工厂。\n\n1947年成立辽阳、文官屯、抚顺三个分厂。试制成功美式冲锋枪。\n\n中国共产党于1945年10月14日成立东北局军工部，1948年12月2日军工部接收沈阳兵工厂，使之成为当时最大的枪支生产中心。",
-     "href": "",
-     "img": "https://image.gcores.com/3625fd67fd28720e4ffaf8637e501072-1090-649.jpg"
-    },
-    {
-     "at": 483,
-     "title": "2000年",
-     "content": "直到2000年前后这种民间枪支泛滥的情况才有所改变。",
-     "href": "",
-     "img": "https://image.gcores.com/d06cec1d14a6954e5b3e731d44dc2975-650-434.jpg"
-    },
-    {
-     "at": 554,
-     "title": "以战养战",
-     "content": "没有枪，没有炮，敌人们给我们造。",
-     "href": "",
-     "img": "https://image.gcores.com/f57e16106fc074062ea3a7ff4e8aafcf-542-369.jpg"
-    },
-    {
-     "at": 661,
-     "title": "30发子弹",
-     "content": "放现在就一个弹匣。",
-     "href": "",
-     "img": "https://image.gcores.com/fe841f5547b01d356fa67fea7ed48886-500-300.jpg"
-    },
-    {
-     "at": 710,
-     "title": "三八大盖",
-     "content": "三八式步枪，为栓动步枪，日本陆军于日俄战争同年（1905年，明治三十八年）正式采用为制式武器，一直到第二次世界大战。三八式步枪在中国一向俗称为三八大盖，由于其枪栓上有一个随枪机连动的防尘盖以及机匣上刻有“三八式”字样而得名。",
-     "href": "",
-     "img": "https://image.gcores.com/fafdeed8549526d1a57203d716edb26e-640-452.jpg"
-    },
-    {
-     "at": 789,
-     "title": "杨靖宇",
-     "content": "杨靖宇（1905年2月13日—1940年2月23日），本名马尚德，字骥生，河南确山人，中国军事人物，中国抗日战争名将和烈士。杨靖宇是中国共产党党员，曾任东北抗日联军第一路军总司令和中共满洲省委的军委代理书记。\n\n杨靖宇缺少稳定的后方支援，但善于团结其他反日势力及游击作战，成功带领部队在中国东北的恶劣自然环境中同日军对抗近8年之久，毙敌过万。杨靖宇在阵亡前被大批敌军追击数日，最后身边只余两名警卫。他在饥寒交迫已久的情况下，仍然明确拒绝对方劝降，最终战死在吉林省濛江县三道崴子。日军经尸检发现他当时粒米未进，而且身患肺病。",
-     "href": "",
-     "img": "https://image.gcores.com/82f59ba9e7884878436fd05192c95089-200-257.jpg"
-    },
-    {
-     "at": 822,
-     "title": "换装比赛",
-     "content": "其实比的是战斗和后勤。",
-     "href": "",
-     "img": "https://image.gcores.com/681c8e1353da0226a1472ed182dbd50d-477-358.jpg"
-    },
-    {
-     "at": 955,
-     "title": "一体两面",
-     "content": "刺刀对着谁，很重要。",
-     "href": "",
-     "img": "https://image.gcores.com/783b3dcd4921a82901b7c34e41b7dfc3-720-429.webp"
-    },
-    {
-     "at": 993,
-     "title": "三八式刺刀",
-     "content": "刺死砍伤，街头械斗中捅比砍杀伤性大得多。",
-     "href": "",
-     "img": "https://image.gcores.com/ed880983ab176982760d26bc8250d614-640-433.jpg"
-    },
-    {
-     "at": 1077,
-     "title": "辽十三式",
-     "content": "1924年开始生产13式79步枪，据说主要仿自捷克毛瑟98/22式步枪，但是也有说是从奥地利买来了图纸，13式和国内仿造的其他毛瑟有许多不同的地方，几乎是毛瑟和日式三八步枪的混合。最大的差异是枪栓的构造，枪栓内的撞针部，采用内部弹簧的设计，拉柄头为橄榄状，枪栓上无导引柱，因此与平常的毛瑟枪栓不能互换。",
-     "href": "",
-     "img": "https://image.gcores.com/5cfdc3acd7a55a2a8f6389dbf2604e58-1523-786.png"
-    },
-    {
-     "at": 1131,
-     "title": "冰趟子战役",
-     "content": "冰趟子战役，又称黑风口阻击战，是1937年3月7日至8日，由东北抗日联军第三军军长赵尚志指挥，在黑龙江省通北县（今属北安市）附近山区对日伪军进行的一次伏击战，是抗日战争时期以少胜多的经典战例。\n\n1937年3月初，赵尚志率领东北抗联第三军远征部队300余人西征至海伦与通北交界山区，遭遇日伪军讨伐队尾追。为摆脱追击并打击敌人，赵尚志决定诱敌深入，选择在名为“冰趟子”的狭窄冰川山沟设伏。3月7日傍晚，日军竹内部队守田大尉率日伪军约800人进入伏击圈，抗联部队凭借有利地形开火。敌人因冰面光滑难以行动，加之夜间气温骤降至零下三四十度，战斗力严重受损。抗联战士依托木营工事，轮流烤火取暖以保持战斗力，持续打击敌人。至8日凌晨，残余敌军试图向沟口撤退，又遭预先部署的堵截部队阻击。此战，东北抗联以牺牲7人的较小代价，毙伤日伪军300余人，其中击毙200余人（包括守田大尉等多名军官），并缴获大批武器弹药和军需物资。此战沉重打击了日伪军的嚣张气焰，此后日伪军一度不敢轻易从此路进山“讨伐”，为北满地区抗联部队后续的游击活动创造了有利条件。",
-     "href": "",
-     "img": "https://image.gcores.com/dc8089ede1ca7dd944a9553d021bdda5-690-459.jpg"
-    },
-    {
-     "at": 1268,
-     "title": "李延禄",
-     "content": "李延禄（1895年4月1日—1985年6月18日），曾用名张德福、杨明、徐阿六、李士林，吉林省延吉县人（现延吉市）。1931年加入中国共产党。李延禄早年入伍东北军，历任连长，随后派任中国国民救国军吉林总部参谋长等职，随后组建东北抗日游击总队，并扩编为东北抗日救国游击军。1931年，他整编并创建东北抗日联军第四军，指挥近百次战斗。",
-     "href": "",
-     "img": "https://image.gcores.com/b82593b511f82ebd3edda05bee46176e-536-698.webp"
-    },
-    {
-     "at": 1302,
-     "title": "墙缝战斗",
-     "content": "墙缝战斗（1932年3月13日至27日发生的战斗）是1932年3月13日镜泊湖连环战的首战，由共产党员李延禄指挥的抗日救国军补充团在吉林镜泊湖地区伏击日军天野旅团的战役。\n\n1932年日军天野旅团对镜泊湖地区发动“征讨”，李延禄率700余人依托“墙缝”险要地形（牡丹江与山壁间狭道）设伏。“墙缝”是夹在牡丹江和一个山坡中间的一条5华里长小路，路边耸立一人多高的石壁，时断时续，隔一段有个裂口，被称“墙缝”。小的缝隙只能露脸，大的缝口数米宽。埋伏两端可形成交叉火力。",
-     "href": "",
-     "img": "https://image.gcores.com/f9ec37e454780b93f7a1b6eab18d2ff0-472-317.webp"
-    },
-    {
-     "at": 1389,
-     "title": "爱国猎户",
-     "content": "1932年3月13日清晨，当地爱国猎户陈文起为日军“带路”，将日军诱入我军埋伏圈，李延禄率700名补充团官兵随即打响战斗。\n“墙缝”战场长5华里，陈文起把日军带到最远端的5号阵地后，李延禄一声令下，5华里长的战场上30多个袭击点（缝口）同时对敌发动袭击，令7000多人的日军被分散在30多个岩石缝口，优势兵力被化解。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1512,
-     "title": "战果",
-     "content": "李延禄调动中共地下党领导的部队和义勇军等，先后部署5次伏击，5战4胜，基本歼灭了日本关东军天野旅团7000人。特别是第一战“墙缝”战斗，以地下共产党员为骨干的补充团700人利用有利地形和日军骄狂心态，以手榴弹为主要武器，在10小时战斗中毙伤日军，而自己只牺牲7人，从而创造了自“九一八事变”以来日军伤亡人数最多、我方损失最小的战斗记录，也为镜泊湖连环战取得了首战和决定性的胜利，彻底打破了日军不可战胜的神话。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1561,
-     "title": "马枪",
-     "content": "卡宾枪（英语：carbine，法语：carabine），原意骑兵步枪，又称卡柄枪、马枪、骑枪，是构造和普通步枪基本相同但枪管短于一般步枪、射程略近的轻便步枪，便于骑兵使用。",
-     "href": "",
-     "img": "https://image.gcores.com/218d459b6f90bb66bbfc9559266c1310-1024-567.jpg"
-    },
-    {
-     "at": 1629,
-     "title": "“三老四少”枪",
-     "content": "就是送。",
-     "href": "",
-     "img": "https://image.gcores.com/6406f593c5ef9b07ab0676322b1cffda-500-277.jpg"
-    },
-    {
-     "at": 1786,
-     "title": "九九式步枪",
-     "content": "九九式步枪是日本于1939年定型投产的旋转后拉枪机式军用步枪，以三八式步枪为基础改进，采用7.7mm口径弹药，其子弹头较短，击中目标后易翻滚，显著提升杀伤力。",
-     "href": "",
-     "img": "https://image.gcores.com/8370116743a07c6bda7e4e207afb0894-660-697.webp"
-    },
-    {
-     "at": 1828,
-     "title": "“歪把子”",
-     "content": "大正十一式轻机枪是日本陆军在1920年代战间期开始配发的轻机枪，亦称“11年式轻机枪”，在1922年（大正十一年）定型成为制式装备而得名。因其枪托为便于贴腮瞄准而向右弯曲，故在中国俗称“歪把子”机枪。",
-     "href": "",
-     "img": "https://image.gcores.com/c47c7c78c0f44f2b428a41c92dc83703-1280-770.jpg"
-    },
-    {
-     "at": 1833,
-     "title": "杨南镇老师",
-     "content": "夺过鞭子抽敌人！听杨老师讲日本歪把子、拐把子机枪。",
-     "href": "https://www.bilibili.com/video/BV1iN411G7ov/?spm_id_from=333.1387.search.video_card.click&vd_source=c50c1753d4defc2ea97046d7c12899ef",
-     "img": ""
-    },
-    {
-     "at": 1893,
-     "title": "不好使",
-     "content": "理论上只要不断向弹斗中装填弹夹即可持续射击，但是由于弹药装填繁琐，实际射速不能达到理论中的每分钟500发。在实战中亦存在枪管过热（枪管固定，不能更换）、人机工程恶劣、对气象环境变化敏感、结构复杂易出故障，枪托歪使得射击时会偏向等缺点。当1931年日军对下一代轻机枪进行概念探讨时，直接决定以弹夹进弹排除其它选项，显而易见这把机枪为日军基层带来的麻烦远大过枪械工程师的巧思。",
-     "href": "",
-     "img": "https://image.gcores.com/6252133e8291c002ffeb5794fd313841-910-675.jpg"
-    },
-    {
-     "at": 1966,
-     "title": "叛徒",
-     "content": "张奚若，原籍辽宁本溪，1935年参加东北抗日联军，任第一军第一师部机枪连射手。1938年6月随程斌叛变，在伪通化省集中训练中获特等射手称号，系《满洲国治安小史》记载杀害杨靖宇的机枪射手。1940年1月在蒙江县错草顶子战斗中被杨靖宇击伤，后参与围剿行动时受岸谷指令开枪致杨靖宇牺牲。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2028,
-     "title": "不好用",
-     "content": "起到一个氛围组的作用。",
-     "href": "",
-     "img": "https://image.gcores.com/e05dc9a9e1ba16aa5dbf87b584d65463-512-192.gif"
-    },
-    {
-     "at": 2126,
-     "title": "九二式重机枪",
-     "content": "92式重机枪为日本陆军在1930年代改良三年式重机枪开发的重机枪，口径从6.5mm改为7.7mm，改用九二式7.7×58毫米有坂弹。另外将握把从框式改为折叠式，将扳机从扣动式改为压铁式。盟军士兵因为其特殊的联发间隔声响取其外号称啄木鸟。中国军人则是认为它的连发时射击噪音像是母鸡下蛋后的叫声，因此称其为鸡脖子。",
-     "href": "",
-     "img": "https://image.gcores.com/3cb40eacd1f3032ac19a7ab1bd2d64b7-4752-3168.jpg"
-    },
-    {
-     "at": 2177,
-     "title": "“王八盒子”",
-     "content": "南部手枪是一系列由日本东京炮兵工厂（小石川工厂）生产的半自动手枪。该系列有四种衍生型，包括：1902年大型甲型（也被称为“祖父南部”） 、1902年大型乙型（也被称为“爸爸南部”）、小型（也被称为“婴儿南部”）以及十四年式。这种手枪使用南部式8毫米子弹，瞄准基线较长，精度较高，但这种子弹穿透力很弱，用5层棉被就能挡住，此外该枪采用的设计结构，必须严格保养才能保证可靠性，否则击发后容易出现第2发子弹上膛不到位的现象，导致射击停顿，需要手动上膛，变成了一把“手动手枪”。",
-     "href": "",
-     "img": "https://image.gcores.com/91d16d25b7668497bd7fcb02d46f0a0e-1280-923.jpg"
-    },
-    {
-     "at": 2318,
-     "title": "日军军官佩刀",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/35fcaa22abfb33702a15f555c354c973-403-496.jpg"
-    },
-    {
-     "at": 2403,
-     "title": "七星砬子兵工厂",
-     "content": "1936年夏，抗联第11军在黑龙江省东北部的双鸭山市集贤县附近的七星砬子山建立起兵工厂、被服厂、随营学校、医院等抗联密营群，为这一区域的抗日斗争提供了保障。七星砬子抗联密营遗址于1999年被公布为黑龙江省级文物保护单位。",
-     "href": "https://www.krzzjn.com/show-1188-67183.html",
-     "img": "https://image.gcores.com/d8c70b161baad7f4c3120a6589b51193-600-333.jpg"
-    },
-    {
-     "at": 2496,
-     "title": "“老鸪翎”m1903",
-     "content": "1936年冬，七星砬子兵工厂生产出首批100多支“匣撸子”手枪。由于手枪在喷漆时使用豆油烤制，颜色很像乌鸦的黑翅膀，所以大家干脆叫它“老鸹翎”。",
-     "href": "",
-     "img": "https://image.gcores.com/89540d460e1d19912da581ec574dd339-1080-755.png"
-    },
-    {
-     "at": 2549,
-     "title": "巨大代价",
-     "content": "筹建工作的第一大困难，是我军没有技术人员，事情也巧，奉天兵工厂的七名失业工人，听说下江地区的抗日斗争很活跃，他们满怀爱国激情，由共产党员胡志刚引导，通过佳木斯的一个裁缝，在依兰二区找到了抗日联军独立师。兵工厂的工人在这个时候赶来，祁致中感到格外高兴。胡志刚又派两人回奉天，不久又动员来了二十多名工人。建厂工作开始了，敲石声、锯木声，人们的欢声笑语，冲破了原始森林的沉寂。抗联战士用原木和石头垒起了数间厂房。第一造枪间、弹药车间和修械所设在老道沟，第二造车间设在小白砬子。\n\n在地方党的协助下，胡志刚和一工厂在佳木斯一家铁工厂买到了一台能用的旧机床，过几天，又通过集贤镇商业救国会在东北火磨厂又买来两台零件不全的机床，又经过一番周折终于买全配齐。三派镇东北有一个开铁匠炉的赵师傅，此人会修枪，工具也整齐。我们说明了兵工厂的重要意义和难处，赵师傅说：“我们不会别的，只有这么点技术。抗日救国人人有责，只要信得过，人和工具一块去!“几天后，他和几个伙计携带全部工具，高高兴兴进山了。地方组织，多次发动群众捐款，购买了大量的铁料、铜料、为修理枪支提供了原料。",
-     "href": "",
-     "img": "https://image.gcores.com/a9d83e333dc9de8a93c1e0f289a51fcb-1524-719.jpg"
-    },
-    {
-     "at": 2760,
-     "title": "筑坝发电",
-     "content": "山里没有电，机床无法运转。为解决动力电的问题，兵工厂的工人们利用附近哈达密河丰富的水资源，筑起了一条小水坝，用水轮带动发电机发电。冬季河水结冰进入枯水期，工人们又开动脑筋，将缴获的敌人汽车上的发电机拆下来，用煤油发电。有时油料短缺，工人们就把一个大铁轮装在木架上，挂上皮带，由4个人轮换摇动，使机头旋转，用人工办法解决供电难题。",
-     "href": "",
-     "img": "https://image.gcores.com/1d5963917d36e663d7ae0dfe55247d48-800-533.png"
-    },
-    {
-     "at": 2903,
-     "title": "兵工奇迹",
-     "content": "七星砬子抗联密营遗址于1999年被公布为黑龙江省级文物保护单位。",
-     "href": "",
-     "img": "https://image.gcores.com/2557577b607c48ddc9e6cb5cdb2ac0a7-1008-672.jpg"
-    },
-    {
-     "at": 2987,
-     "title": "将领配枪",
-     "content": "枪=身份",
-     "href": "",
-     "img": "https://image.gcores.com/a3ec54a49a1dc2df0051109a77465ac7-640-428.jpg"
-    },
-    {
-     "at": 3062,
-     "title": "毛瑟c96",
-     "content": "毛瑟C96最初是由德国毛瑟兵工厂的菲德勒三兄弟（Fidel、Friedrich、Josef Feederle）利用空闲时间所设计出来，后来与毛瑟兵工厂的老板商定为职务发明以毛瑟为名申请了专利。毛瑟C96是德国毛瑟兵工厂于1895年12月11日申请的专利，次年正式开始生产。1939年毛瑟厂停止生产C96，截止共生产了约一百万把毛瑟C96，而其它国家亦仿制了约数百万把。",
-     "href": "",
-     "img": "https://image.gcores.com/412523d09fa8ea47e284a96850e1839e-1600-1261.jpg"
-    },
-    {
-     "at": 3209,
-     "title": "五个张凤岐，一部抗战史",
-     "content": "张凤岐，1938年入党，东北抗联军校第三期学员，曾任抗联第三军第三师一团团长。",
-     "href": "https://www.gcores.com/radios/205792",
-     "img": "https://image.gcores.com/a7df70959ddec0eaddd91be59c1c2df8-448-604.webp"
-    },
-    {
-     "at": 3357,
-     "title": "周保中",
-     "content": "周保中（1902年2月7日—1964年2月22日），原名奚李元，号绍璜，白族，出生于云南省大理市湾桥村。1926年，在国民革命军第6军中任团长、副师长。1927年参加中国共产党。\n\n1931年，九一八事变后回国。1932年7月，到哈尔滨，任中共满洲省委军委书记。周保中是东北抗日联军的主要创始人和东北地区抗日游击战争的主要领导人之一。1945年9月中旬，东北抗日联军教导旅扩建为东北人民自卫军，任总司令兼政治委员。中华人民共和国成立后，曾任云南省人民政府副主席、西南军政委员会政法委员会主任兼民政部长等职。1955年，被授予一级八一勋章、一级独立自由勋章和一级解放勋章。",
-     "href": "",
-     "img": "https://image.gcores.com/bb5e1a1094de4865e14996927ac68419-536-645.webp"
-    },
-    {
-     "at": 3430,
-     "title": "许亨植",
-     "content": "许亨植（1909年5月21日－1942年8月3日），朝鲜族，又名李熙山、李三龙，生于朝鲜庆尚北道善山郡，东北抗日联军高级指挥员。1913年因父亲参与朝鲜\"义兵运动\"失败流亡中国东北，1930年加入中国共产党，曾任东北反日游击队哈东支队政治指导员、东北人民革命军第三军三团政治部主任。",
-     "href": "",
-     "img": "https://image.gcores.com/1a1412432803c11ef4195033e4180462-536-719.webp"
-    },
-    {
-     "at": 3439,
-     "title": "金机满轮通天扳",
-     "content": "东北烈士纪念馆里陈列着一支德国造毛瑟匣枪，此匣枪枪号33151，特点是：金机，满轮，通天扳。它的主人便是为民族独立和人民解放而英勇献身的许亨植烈士。\n\n许亨植生于朝鲜庆尚北道善山郡，因其父参加朝鲜反抗日本帝国主义侵略的“义兵运动”失败，全家流亡到中国东北。耳闻目睹着中国共产党的救国主张和革命活动，许亨植毅然走上了革命道路。他学会了一口流利的汉语，且很注意学习革命理论，觉悟提高得很快，于1930年加入中国共产党，成为一名无产阶级先锋战士。\n\n1937年7月，中共北满临时省委决定由许亨植担任东北抗联第九军政治部主任。为了改造这支部队，提高广大指战员的思想觉悟，增强部队的战斗力，许亨植开办了三期短训班，训练了一百多人，使部队军政素质有了显著提高。1939年4月，许亨植担任东北抗联第三军军长，后任改编后的东北抗日联军第三路军总参谋长并兼任十二支队政委。\n\n1939年，东北抗联十二支队组成了一支有五六十名战士参加的精干小部队。一天晚上，许亨植根据群众提供的情况，率领队伍干净利落地缴了伪警察局的枪械，活捉了伪镇长，打开了敌人的银行、仓库，给群众发放物资。这是十二支队进入三肇地区取得的第一个胜利，广大群众拍手称快。\n\n东北抗联部队接二连三的胜利引起了日寇的恐慌和极端仇视。1941年以后，日寇疯狂地“围剿”东北抗联，东北抗日斗争逐渐处于极端困难的局面。北满地区的东北抗联部队大部转移到苏联境内整训，但许亨植仍率部继续坚持战斗。",
-     "href": "http://www.dangjian.cn/xsml/2025/04/22/detail_202504227815716.html",
-     "img": ""
-    },
-    {
-     "at": 3520,
-     "title": "缴回圣遗物",
-     "content": "1942年的一天，许亨植结束检查工作后在返程途中露营。次日清晨，警卫员起来生火做饭。由于地势低洼且无风，炊烟不散，三人被山上的伪警察发现并包围，许亨植终因寡不敌众英勇牺牲。许亨植当时战斗用的匣枪被伪警察大队队长国长友得到。1946年，许亨植的老战友率部队到庆安剿匪，击毙国长友，缴回此匣枪。如今，这支匣枪静静地陈列在东北烈士纪念馆，向人们诉说着许亨植光荣的一生。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3671,
-     "title": "伪军装备",
-     "content": "伪军装备的整齐度有的还不如抗联。",
-     "href": "",
-     "img": "https://image.gcores.com/9211880a722ecdb894432c6bfb9ef524-629-398.webp"
-    },
-    {
-     "at": 3800,
-     "title": "“奉天毛瑟”辽十三式",
-     "content": "1924年开始生产13式79步枪，据说主要仿自捷克毛瑟98/22式步枪，但是也有说是从奥地利买来了图纸，13式和国内仿造的其他毛瑟有许多不同的地方，几乎是毛瑟和日式三八步枪的混合。最大的差异是枪栓的构造，枪栓内的撞针部，采用内部弹簧的设计，拉柄头为橄榄状，枪栓上无导引柱，因此与平常的毛瑟枪栓不能互换。",
-     "href": "",
-     "img": "https://image.gcores.com/1ce3f914ab0c0712cb00c2ce4b4414b7-1523-786.png"
-    },
-    {
-     "at": 3945,
-     "title": "汉阳造",
-     "content": "汉阳八八式步枪，俗称“汉阳造”，是中国最早开始生产的具有旋转后拉式枪机设计的步枪之一。由在清末建立的汉阳兵工厂获得德国Gewehr 88步枪制造商路德维希·洛伊公司（Ludwig Loewe & Company，后并入Deutsche Waffen- und Munitionsfabriken）的授权生产并因地制宜地进行部分改进仿制而来。该枪在清末的新军一直到第二次中日战争、国共内战以及朝鲜战争都是中国各势力武装力量的主要步枪枪型之一，作为制式步枪在军队中服役超过60年，可以说是20世纪初中国军队的代表性轻武器装备之一。",
-     "href": "",
-     "img": "https://image.gcores.com/41b961b40a61454264e75fac3be73a13-597-335.jpg"
-    },
-    {
-     "at": 3973,
-     "title": "ZH29",
-     "content": "捷克ZH-29半自动步枪是由捷克布鲁诺兵工厂的传奇枪械设计师伊曼纽尔·哈力克设计的一型半自动步枪。该枪于1920年末开始研制，是应中国要求而设计的。\n\nZH-29主要出口至中国，由张作霖的东北军使用，在1930年至1932年间销售了510支。该枪曾送往美国测试，结论是工艺复杂、造价昂贵且受污染后易故障。德国吞并捷克后，该枪也曾被德军使用。张作霖曾希望仿制此枪，但因“九一八”事变未果。",
-     "href": "https://zhuanlan.zhihu.com/p/50396465",
-     "img": "https://image.gcores.com/5ae468d0352c780e3bf6a79b688a1080-640-284.jpg"
-    },
-    {
-     "at": 4039,
-     "title": "对手枪的称呼",
-     "content": "可谓是百花齐放",
-     "href": "",
-     "img": "https://image.gcores.com/892a7b9f06f72e396a222fb4831d0927-398-502.jpg"
-    },
-    {
-     "at": 4129,
-     "title": "通用枪法",
-     "content": "我们都是神枪手，一颗子弹消灭一个敌人。",
-     "href": "",
-     "img": "https://image.gcores.com/91aa969547c96c482c5fccbe2d9959e6-1000-662.jpg"
-    },
-    {
-     "at": 4205,
-     "title": "“十步装枪”",
-     "content": "我来同你比砌枪，就赌他条命！",
-     "href": "",
-     "img": "https://image.gcores.com/3e38cf8e73f1a747ccf304b31d4e6794-507-316.jpg"
-    },
-    {
-     "at": 4286,
-     "title": "“水连珠”",
-     "content": "莫辛纳甘步枪在中国被俗称作水连珠步枪或连珠枪。连珠枪原本是对所有手动连发步枪的统称，至于为什么叫水连珠，较多的一说是因该枪的枪声清脆有如水落珠盘，故而得名。",
-     "href": "",
-     "img": "https://image.gcores.com/f53eebf4fcbee30bfc25ff162f00c14c-700-326.jpg"
-    },
-    {
-     "at": 4394,
-     "title": "张桃芳",
-     "content": "张桃芳（1931年7月4日—2007年10月29日），男，别名秋小，出生在江苏兴化县陈堡乡，江苏兴化人，中国人民志愿军狙击手、第一代战斗机飞行员。他被誉为“志愿军神枪手”、“冷枪英雄”、“上甘岭狙神”。在抗美援朝时期，在31天的狙击战中，能以436发子弹，毙敌214名，创造了中国人民志愿军在朝鲜战场上冷枪杀敌的最高纪录。他被誉为“中国狙击之王”。\n\n1959年，张桃芳使用的莫辛-纳甘M1944型步枪，由庆祝中华人民共和国成立十周年筹备委员会抗美援朝分会交给中国人民革命军事博物馆收藏。",
-     "href": "",
-     "img": "https://image.gcores.com/d82c1b3c8608df38f40bd355aab978b2-640-360.jpg"
-    },
-    {
-     "at": 4434,
-     "title": "PPSh-41",
-     "content": "PPSh-41冲锋枪，俗称波波沙冲锋枪，是一款由苏联在二战期间所研制及生产的冲锋枪，发射7.62×25毫米托卡列夫手枪子弹。",
-     "href": "",
-     "img": "https://image.gcores.com/e7218f2aa0e10152efcd27176fbd07d4-448-604.webp"
-    },
-    {
-     "at": 4453,
-     "title": "虎头要塞之战",
-     "content": "苏联红军解放虎头战役是1945年8月9日至26日苏联红军与侵华日军在黑龙江省虎林市虎头镇爆发的军事战役，被认为是第二次世界大战的最终战事之一。\n\n太平洋战争后期日军兵力抽调导致虎头要塞防御空虚，守军为第15国境守备队。苏军第35集团军于8月9日零时发起炮击并强渡乌苏里江，逐步攻占虎北山、猛虎山等外围阵地。日军依托地下工事（含指挥所、弹药库及2-3米厚混凝土结构）进行抵抗，战役持续18天至8月26日全歼守敌1348人，苏军493人阵亡。日军指挥官大木正则因质疑天皇投降广播真实性而拒绝停战。战后苏联在原址修建纪念塔，该战役因结束于日本宣布投降11天后被认定为二战终结地。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 4552,
-     "title": "大刀不多",
-     "content": "大刀太显眼了，但是东北用手斧。",
-     "href": "",
-     "img": "https://image.gcores.com/db3445ab8545a7dd49891918370e7d54-259-195.jpg"
-    },
-    {
-     "at": 4664,
-     "title": "九一式手榴弹",
-     "content": "91式手榴弹是日本陆军1931年列装的多用途手榴弹，为日军装备的第一种现代化手榴弹，别称“甜瓜手雷”。全弹质量520克，弹体直径49.5毫米，主装药为60克TNT，杀伤半径7-10米。该弹改进自大正10年式手榴弹，通过上下定心环提升掷弹筒发射稳定性，兼具手投、掷弹筒发射及枪挂发射功能。\n\n弹体表面设有纵横向凹槽以控制破片散布，采用黄铜制10年式延期引信，初期型号延期时间约8秒。配备高低压发射原理药筒，掷弹筒发射射程65-175米。衍生型号包括带尾翼的枪榴弹和白磷燃烧弹。其采用“双重引信”设计，但黄铜材质引信消耗战略资源，后期尝试改用钢材未实现量产。大正10年式手榴弹在九一八事变和一·二八事变后逐步停止使用，被91式及其改进型97式取代。主要缺陷包括体积质量偏大、引信延期时间过长导致易被反投",
-     "href": "",
-     "img": "https://image.gcores.com/9bf41206b0dce18813be9f079103fa3c-278-182.jpg"
-    },
-    {
-     "at": 4839,
-     "title": "“秘营”",
-     "content": "",
-     "href": "https://hlj.cnr.cn/hljyw/20210918/t20210918_525606557.shtml",
-     "img": "https://image.gcores.com/751e6621eada75c39b3dbe38bae4cd83-1080-809.png"
-    },
-    {
-     "at": 4998,
-     "title": "南北的冷",
-     "content": "大家都觉得自己所在的地方更冷。",
-     "href": "",
-     "img": "https://image.gcores.com/16192f9becba5cc4438557342b852b81-640-427.webp"
-    },
-    {
-     "at": 5041,
-     "title": "冻伤",
-     "content": "冻伤是由于长期处于极为寒冷的状态下，而引起的人体局部或全身性的伤害。轻时可造成皮肤组织的红肿、局部血液流通不畅，并会产生发痒、刺痛、麻木等感觉，需要治疗；重时则会伴随失温，皮肤发黑、血管坏死，然后丧失知觉，造成全身永久性的损伤，可能危及性命，需及早进行治疗。",
-     "href": "",
-     "img": "https://image.gcores.com/2c5d20097922f37111a44c9dd1d842f7-720-720.jpg"
-    },
-    {
-     "at": 5158,
-     "title": "丰富的战场",
-     "content": "游戏时间线设定在全面侵华战争爆发三年后的1940年代，以上海租界区沦陷和鲁南苏北东北抗日根据地的斗争为叙事核心，章节将会跨越中国的不同战场，涵盖林海雪原、城镇街巷和敌后村庄等场景，玩家将以不同的身份投入到抵抗侵略者的行动中。",
-     "href": "",
-     "img": "https://image.gcores.com/00a89dd1e63285b880e561bc99e3070c-686-386.jpg"
-    },
-    {
-     "at": 5220,
-     "title": "木炮打宾州",
-     "content": "木炮打宾州是1934年5月赵尚志指挥的东北反日游击队进行的一个经典战役。1934年3月，珠河反日游击队在半截河召开抗日义勇军、山林队首领会议，成立了“东北反日联合军总司令部”，赵尚志被推举为总司令。5月初，在五区小街，赵尚志和义勇军首领议定，为打击日伪军，纪念红五月，联合进攻宾县县城——宾州。5月9日，宾县伪警备队突然进攻反日联合军，当即被珠河反日游击队和义勇军各部击退，反日联合军乘胜追击，兵临宾州城下。根据赵尚志事先制定的攻城计划，反日联合军分东、南、西三路进军，主力放在攻打南门上，由赵尚志亲自指挥。北门故意“围三缺一”，留作敌人逃跑之路，并派部队在北门外埋伏，准备截击敌人。攻城部队曾用一门木制大炮轰击城墙。这门大炮炮身是用湿柳木包着一截粗铁管制成，炮身架在一辆炮车上。这尊木炮能装十多斤火药，三四十斤碎铧铁和大秤砣等物，在战斗中发挥了重要作用。游击队少年连十几名战士顺着木炮轰开的缺口冲入城内约500米，后因大部队未能攻入，旋即退出。激战至次日上午，由哈尔滨调集的数百名日伪军即将到来，敌人又出动飞机扫射反日联合军，赵尚志命令停止进攻，随后有秩序地撤离阵地。游击队在西撤途中与来援之敌遭遇，经激战，歼敌70余人。“木炮打宾州，声威震敌胆”，这场珠河反日游击队和抗日义勇军的联合战斗，一直被人们传为美谈。",
-     "href": "",
-     "img": "https://image.gcores.com/a425bf1563fb9a3c06a0e8c84c873040-1000-644.jpg"
-    },
-    {
-     "at": 5402,
-     "title": "杨南镇老师",
-     "content": "杨南镇，海军大校，两栖战专家、海军学术研究所研究员，中国海军陆战队创始人之一，曾任中国海军陆战旅的首任旅长。",
-     "href": "https://space.bilibili.com/1070859358?spm_id_from=333.1391.0.0",
-     "img": "https://image.gcores.com/ffb19807641a7fb1f302c50a4aa2d09a-672-378.webp"
-    }
-   ],
-   "length": 87841764,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218101.json"
   }
  }
 }
