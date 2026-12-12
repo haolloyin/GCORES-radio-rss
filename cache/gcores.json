@@ -1,5 +1,1059 @@
 {
  "items": {
+  "223158": {
+   "id": "223158",
+   "guid": "gcores-radio-223158",
+   "title": "高朋满座，核周报 12.12",
+   "category_raw": "Gadio News",
+   "category": "Gadio News",
+   "published_at": "2026-12-12T23:00:00+08:00",
+   "duration": 7732,
+   "audio": "https://alioss.gcores.com/uploads/audio/6315662e-0f25-411e-afa5-8c25458ccc14.mp3",
+   "page_url": "https://www.gcores.com/radios/223158",
+   "image": "https://image.gcores.com/21290c8cd814592a2dfdcaec5a1d34ef-1600-900.png",
+   "summary": "本期核周报盘点TGA奖项结果：《GTA6》独揽含年度游戏在内7项大奖，《影之刃零》获最佳动作游戏；典礼还公布《生化奇兵 永昼》《不义联盟3》等新作及多款游戏新预告。",
+   "content_html": "<p>本期时间轴制作：佟和</p>\n<p>本期要闻：TGA公布奖项结果，GTA6独揽包括年度游戏在内的7项大奖，《影之刃零》夺得最佳动作游戏，颁奖典礼公布《生化奇兵 永昼》、《深渊传说 重响》、《丧尸围城：大清算》、《不义联盟3》、《装甲核心：囚徒守夜》等众多新作，《星球大战：旧共和国武士 重制版》、《巫师4》、《最终幻想7启示录》、《地铁2039》、《黄昏血族》、《大迁离》、《犹大》、《生化危机 维罗妮卡》等游戏放出全新预告。</p>",
+   "participants": [
+    "Ryoma",
+    "Nadya",
+    "说书人Jerry"
+   ],
+   "media_id": "23616",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场音乐",
+     "content": "现在播放的音乐是来自《GTA 6》原声集的《Go Easy》。",
+     "href": "https://music.163.com/#/song?id=3463218072",
+     "img": "https://image.gcores.com/accd719a4a634c28f6fc003a3e24d1c7-1425-1425.jpg"
+    },
+    {
+     "at": 30,
+     "title": "Gadio News",
+     "content": "欢迎各位听众朋友收听 Gadio News，本期核周报由龙马、Nadya 以及 Jerry 主持。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 84,
+     "title": "吉考斯新品",
+     "content": "伴随着今晚淘宝「双十二」活动的开启，「吉考斯工业 × 女神异闻录5 皇家版」秋冬新品也将在今晚八点同步开售。\n\n此次联名系列包含棒球外套、针织毛衣、拉链外套、Polo 衫等多款秋冬主打单品。在设计上我们将游戏中的校园生活与怪盗团，两种截然不同的人物状态应用在服饰设计上，力求演绎 P5R 的核心美学，希望大家喜欢！",
+     "href": "https://www.gcores.com/articles/223076",
+     "img": "https://image.gcores.com/8d319a324c459bafa6bfa49b52bb7296-1600-900.webp"
+    },
+    {
+     "at": 111,
+     "title": "GPASS冬季特惠",
+     "content": "GPASS冬季特惠正式开始，我们终于可以把这次GPASS带来的内容和变化，更完整地介绍给大家。\n\n今年秋天，GPASS以“回归游戏”为主题，公布了新一季会员节目单。我们希望从一款具体的游戏、一家公司或一段创作经历出发，聊聊游戏产业、游戏文化、游戏与社会，以及玩家自己的生活。这些节目需要查阅资料、采访亲历者，也需要留出足够的制作时间。现在，它们正在按照此前公布的计划陆续与大家见面。",
+     "href": "https://www.gcores.com/articles/223281",
+     "img": "https://image.gcores.com/97c00b4e6c936786caa9ffbccf8d4b65-1600-900.webp"
+    },
+    {
+     "at": 144,
+     "title": "新功能",
+     "content": "除了继续更新内容，这次冬促也带来了一些功能上的变化：\n·机核播客已新增字幕功能，同时可以识别说话人，让大家在不方便播放声音，或者需要快速找到某段内容时，也能更方便地阅读和定位节目。\n·GPASS会员还将解锁专属的收听时长与使用偏好页面。过去一段时间听了多久、偏爱哪些节目、又在机核留下了怎样的收听轨迹，都可以通过更直观的方式回顾。\n\n我们希望这些能够真实地改善每一次使用，让属于大家的收听记录能被更好地被留下。",
+     "href": "https://www.gcores.com/articles/223281",
+     "img": "https://image.gcores.com/58a295f7ead03e49357fbd5f61ca4f9b-1600-900.webp"
+    },
+    {
+     "at": 201,
+     "title": "TGA 2026",
+     "content": "《侠盗猎车手6》获得了年度最佳游戏、最佳游戏指导、最佳动作/冒险、最佳叙事、最佳配乐/音乐、最佳音效设计、玩家心声奖，共计 7 项大奖。\n\n同时，最佳表演由出演了《GTA6》女主角露西亚的 Manni L. Perez 获得。",
+     "href": "https://www.gcores.com/articles/223375",
+     "img": "https://image.gcores.com/7311b7f8d40763e42ea19cca7bdcdc96-875-493.webp"
+    },
+    {
+     "at": 304,
+     "title": "最具影响力游戏",
+     "content": "《大步走》。",
+     "href": "",
+     "img": "https://image.gcores.com/5cb8a2b2fb4145435b9b20d5891f547a-2560-1440.png"
+    },
+    {
+     "at": 308,
+     "title": "最佳持续运营游戏",
+     "content": "《巫师3：狂猎》。",
+     "href": "",
+     "img": "https://image.gcores.com/0497907274b30f640be645e92a5c8506-596-335.jpg"
+    },
+    {
+     "at": 315,
+     "title": "最佳社区支持游戏",
+     "content": "《红色沙漠》。",
+     "href": "",
+     "img": "https://image.gcores.com/6a98aaeb67e67f948f45fd33b0637ccb-616-353.jpg"
+    },
+    {
+     "at": 339,
+     "title": "最佳独立游戏",
+     "content": "《挖掘者米娜》。",
+     "href": "",
+     "img": "https://image.gcores.com/4d896bae4440e012fe86d16198652424-590-338.jpg"
+    },
+    {
+     "at": 366,
+     "title": "最佳首秀游戏",
+     "content": "《轨道双子星》。",
+     "href": "",
+     "img": "https://image.gcores.com/29c040fc33504dc0b385bae56fadea3c-596-335.jpg"
+    },
+    {
+     "at": 373,
+     "title": "最佳AR/VR游戏",
+     "content": "《小小梦魇VR：异境回响》。",
+     "href": "",
+     "img": "https://image.gcores.com/a18eb34e40c5a93c0b72bc8131f83508-738-387.jpg"
+    },
+    {
+     "at": 378,
+     "title": "最佳动作/冒险游戏",
+     "content": "《侠盗猎车手6》。",
+     "href": "",
+     "img": "https://image.gcores.com/2b811298d6f92e1d25154cded3fcb437-2160-2700.jpg"
+    },
+    {
+     "at": 379,
+     "title": "最佳格斗游戏",
+     "content": "《漫威斗魂》。",
+     "href": "",
+     "img": "https://image.gcores.com/bba64ffdb5f8e961faf2c98c86fd9eff-258-387.jpg"
+    },
+    {
+     "at": 383,
+     "title": "最佳家庭游戏",
+     "content": "《宝可梦 Pokopia》。",
+     "href": "",
+     "img": "https://image.gcores.com/d800b5ad5409d648021baa0ccfde2ebf-554-554.jpg"
+    },
+    {
+     "at": 389,
+     "title": "最佳角色扮演游戏",
+     "content": "《黎明行者之血》。",
+     "href": "",
+     "img": "https://image.gcores.com/759b07e9cd1b7c5ec6eb64f12d144cd6-875-493.webp"
+    },
+    {
+     "at": 400,
+     "title": "最佳动作游戏",
+     "content": "《影之刃零》。",
+     "href": "",
+     "img": "https://image.gcores.com/c09e8119c0494b2fdc3faf903e5cb371-258-387.jpg"
+    },
+    {
+     "at": 405,
+     "title": "最佳手机游戏",
+     "content": "《燕云十六声》。",
+     "href": "",
+     "img": "https://image.gcores.com/37e4908e175870f8675d083a0155746f-718-426.jpg"
+    },
+    {
+     "at": 423,
+     "title": "无障碍创新奖",
+     "content": "《漫威金刚狼》。",
+     "href": "",
+     "img": "https://image.gcores.com/d637aad8689e5cdfc99b42ee0a0de4f7-285-348.jpg"
+    },
+    {
+     "at": 429,
+     "title": "最佳模拟/策略游戏",
+     "content": "《宝可梦 Pokopia》。",
+     "href": "",
+     "img": "https://image.gcores.com/bc6e91a6e4e38fa6cb34f9f5e6b7dfc4-600-600.webp"
+    },
+    {
+     "at": 460,
+     "title": "最佳体育/竞速游戏",
+     "content": "《星球大战：银河赛车手》。",
+     "href": "",
+     "img": "https://image.gcores.com/69c5345adb071ad0a60b400caaec4859-300-450.jpg"
+    },
+    {
+     "at": 483,
+     "title": "最佳多人游戏",
+     "content": "《大步走》。",
+     "href": "",
+     "img": "https://image.gcores.com/534d5006d5e0e6e28336883ee37f099e-738-414.jpg"
+    },
+    {
+     "at": 485,
+     "title": "最佳改编作品",
+     "content": "《生化危机：爆发夜》。",
+     "href": "",
+     "img": "https://image.gcores.com/1a27a41ca1b310ff6a6ea10fc3a4c71c-259-385.jpg"
+    },
+    {
+     "at": 500,
+     "title": "年度内容创作者",
+     "content": "iShowSpeed。",
+     "href": "",
+     "img": "https://image.gcores.com/e150a93c2f64dff648b2200d3b090e4f-452-678.jpg"
+    },
+    {
+     "at": 505,
+     "title": "最受期待游戏",
+     "content": "《巫师4》。",
+     "href": "",
+     "img": "https://image.gcores.com/9cb44c4d197d690a544bd77a0b0e3e52-690-388.webp"
+    },
+    {
+     "at": 507,
+     "title": "用户创作奖",
+     "content": "《A Dream of Silence: Revamped》（《博德之门3》MOD）。",
+     "href": "",
+     "img": "https://image.gcores.com/1e83a3a6888b9f53731dfc0e1772ffb7-739-415.jpg"
+    },
+    {
+     "at": 515,
+     "title": "最佳电竞游戏",
+     "content": "《英雄联盟》。",
+     "href": "",
+     "img": "https://image.gcores.com/6175ba16bc7f6864e4605dbf1daf7399-597-335.jpg"
+    },
+    {
+     "at": 517,
+     "title": "最佳电竞选手",
+     "content": "Yatoro（Team Spirit）。",
+     "href": "",
+     "img": "https://image.gcores.com/9600e97d00ec3f0f654e750360767a37-250-375.png"
+    },
+    {
+     "at": 521,
+     "title": "最佳电竞战队",
+     "content": "Team Vitality（《反恐精英2》）。",
+     "href": "",
+     "img": "https://image.gcores.com/6fa775a4c9e06889a597235e88574941-532-375.jpg"
+    },
+    {
+     "at": 525,
+     "title": "玩家心声奖",
+     "content": "《侠盗猎车手6》。",
+     "href": "",
+     "img": "https://image.gcores.com/327385e850b4aa4b5cefee71596bc247-3840-2160.webp"
+    },
+    {
+     "at": 549,
+     "title": "最佳艺术指导",
+     "content": "《塞尔达传说：时之笛》。",
+     "href": "",
+     "img": "https://image.gcores.com/42ea5db27c8affd16ec3a30505cc9242-1000-562.webp"
+    },
+    {
+     "at": 567,
+     "title": "游戏资讯",
+     "content": "在今年的 TGA 游戏大奖评选中，各大游戏公司也公布了旗下游戏的最新资讯，其中不乏重磅新作。",
+     "href": "https://www.gcores.com/articles/223376",
+     "img": "https://image.gcores.com/640135d105609b32effd4e3bf4b803ce-1600-900.webp"
+    },
+    {
+     "at": 630,
+     "title": "《C2135》",
+     "content": "《C2135》正式公布。\n\n本作是一款黑暗而忧郁的冒险游戏，故事发生在一座由梦境塑造的纪念碑中。挑战虚空，探索垂直开放世界，攀登泰坦巨像，并调查一座本不该存在的塔楼。",
+     "href": "",
+     "img": "https://image.gcores.com/8430797f045541b41eb429fa4b410a50-875-493.webp"
+    },
+    {
+     "at": 663,
+     "title": "《围攻小队》",
+     "content": "《围攻小队》正式公布。\n\n本作是一款合作攻城游戏，打造脑洞大开的战争机器，将它们开上战场并手忙脚乱地想办法保住小命！赢得战利品解锁更多建造部件和装备，在一场接一场的攻城战中，尽情享受物理破坏的乐趣。",
+     "href": "",
+     "img": "https://image.gcores.com/066f78c24f904b125059159c878c1249-875-493.webp"
+    },
+    {
+     "at": 686,
+     "title": "《怪物猎人：荒野》",
+     "content": "《怪物猎人荒野凌越》现已开启公开测试。\n\n玩家可体验于全新原野“云居遗迹群”中狩猎群居型新怪物“喷冲鸟”的任务，以及于涌油谷挑战古龙“炎王龙”的讨伐任务。此外，还可于各项任务及训练场中抢先体验全新动作系统“增幅动作”！",
+     "href": "",
+     "img": "https://image.gcores.com/f3700b98b636981261457e5e56cfa915-875-493.webp"
+    },
+    {
+     "at": 708,
+     "title": "《人类2》",
+     "content": "《人类2》公布了最新画面，将于2027年发售。\n\n在这款历史题材回合制策略游戏中，玩家将有机会建立一个跨越时代的文明。融合不断演变的文化，建设城市，统率军队，扩张帝国；随着气候变化重塑世界，历史进程与发展道路也将随之改变。",
+     "href": "",
+     "img": "https://image.gcores.com/ca90b87c4be037dd8f90ed5297d241ac-875-492.webp"
+    },
+    {
+     "at": 715,
+     "title": "《熙末拉的陨落》",
+     "content": "《熙末拉的陨落》正式公布。\n\n在这款引人入胜的解谜冒险游戏中，化身四位独具个性的主人公，解决错综复杂的谜题，利用环环相扣的蝴蝶效应，改写整座城市的命运。能否找出挽救熙末拉的关键，抑或它终究难逃覆灭？",
+     "href": "",
+     "img": "https://image.gcores.com/1fcd2ad246cbcff44c777b86940e1cd1-875-493.webp"
+    },
+    {
+     "at": 745,
+     "title": "《Veera》",
+     "content": "《Veera》正式公布。\n\n本作出自 BAFTA 获奖作品《Venba》（薇妮巴一家）的团队之手。如今神明已死……而且是你所致！三个孩子被迫在暗中扮演神明，而这正是他们的冒险。切换角色（同时还会切换游戏视角？！），追踪调查入侵的强盗，并将其一一击溃，让村庄的祈愿成真。",
+     "href": "",
+     "img": "https://image.gcores.com/defa24f13d3768a0c8af742ccead2f8c-875-493.webp"
+    },
+    {
+     "at": 784,
+     "title": "《Ovates of the Wheel》",
+     "content": "《Ovates of the Wheel》正式公布。\n\n在这款低多边形3D动作冒险游戏中，驾驭四季的魔力。玩家将探索一个沉浸式的手工打造世界，这里遍布地牢、秘密和奇遇，追捕那些威胁要腐蚀现实结构的邪恶势力。",
+     "href": "",
+     "img": "https://image.gcores.com/2bee9b7ee57c9cced23b1bbe3da482cc-875-493.webp"
+    },
+    {
+     "at": 834,
+     "title": "《风中行者》",
+     "content": "《风中行者》将于2027年3月4日结束抢先体验并正式发售。\n\n一路畅快突进、俯冲、大杀四方，穿梭于大气旋毁坏的浮岛之间，体验《死亡细胞》团队带来的超快节奏轻度类 Rogue 动作游戏。单人出击，或者最多三人在线组队，用切换武器触发的特殊攻击击败头目，配出强到离谱的构筑，兑现你怎么都想不起来的一个诺言……",
+     "href": "",
+     "img": "https://image.gcores.com/abdbd81d9eed997e6d5c33d115242c6c-875-493.webp"
+    },
+    {
+     "at": 846,
+     "title": "《祝你好潜》",
+     "content": "《祝你好死》和《非常英雄》背后的独立开发团队倾力打造的《祝你好潜》正式公布，即将带来一场充满奇趣的海岛冒险！支持最多 4 人在线合作。\n\n在宁静温馨的岛屿上稍作休憩，结识一群性格古怪却惹人喜爱的居民。驾驶可不断升级的潜艇，深入危机四伏的深海，与变异生物展开激战，打造关键装备，潜入深渊，揭开未知世界的秘密！",
+     "href": "",
+     "img": "https://image.gcores.com/b5104a3c8fd10e7dd5c97a11e3b48c9d-875-493.webp"
+    },
+    {
+     "at": 860,
+     "title": "《坦克狂途》",
+     "content": "《坦克狂途 TankRat》宣布将于2027年1月15日发售。\n\n濒死的世界里，钢铁是唯一的规则。被腐化的机兽，成群地游荡于荒芜废土之上。游荡、摧毁、搜刮、拆解……玩家将从残骸中重铸自我，以掠夺铸新生。唯一的目标：穿越废土，抵达高点城。",
+     "href": "",
+     "img": "https://image.gcores.com/856dc033b168c67fa5066a5d6d2f36ea-875-493.webp"
+    },
+    {
+     "at": 917,
+     "title": "蒂法参战",
+     "content": "卡普空宣布，蒂法将于1月26日参战《街头霸王6》。",
+     "href": "",
+     "img": "https://image.gcores.com/1683fc5ee1604b1fc704c369298bcca7-875-493.webp"
+    },
+    {
+     "at": 967,
+     "title": "《深渊传说》重制",
+     "content": "《深渊传说》的重制版《深渊传说 重响》正式公布！\n\n受预言支配的世界里，丧失过往记忆的青年“路克”的命运就此揭开序幕――保留2005年发售的名作《深渊传奇》的魅力，重新谱写故事篇章。搭配爽快的动作战斗以及全新的画面，“知晓诞生的意义的RPG”，即将再度奏响。",
+     "href": "",
+     "img": "https://image.gcores.com/bd9f87695b35cbc09a0037bca648a2a9-875-493.webp"
+    },
+    {
+     "at": 999,
+     "title": "《生化奇兵》新作",
+     "content": "《生化奇兵》新作《生化奇兵 Memento Mori》正式公布！",
+     "href": "",
+     "img": "https://image.gcores.com/ae16fbdcc1a14dfdc303bcf11f1dbdf1-875-493.webp"
+    },
+    {
+     "at": 1053,
+     "title": "《生化奇兵》重制",
+     "content": "《生化奇兵》初代重制正式公布，将于2028年发售。",
+     "href": "",
+     "img": "https://image.gcores.com/ddb8570d3812643cf57d4706de8eaf73-875-493.webp"
+    },
+    {
+     "at": 1121,
+     "title": "《巫师4》",
+     "content": "《巫师4》公布最新预告，将于2028年发售。\n\n一场凶险的巨变即将到来。天球交汇将再度发生。随着无数世界逐渐逼近，现有的魔法秩序开始崩塌，异象在大陆各处蔓延，前所未见的生物相继现身，古老的恐惧也随之苏醒。\n\n面对接踵而至的恐怖威胁，希里选择踏上属于自己的猎魔之路，成为一名以猎杀怪物为生的职业猎魔人。万般阴影之下，这个世界需要的并非天选之人 —— 而是猎魔人。",
+     "href": "",
+     "img": "https://image.gcores.com/82bc296b74ad31f5934e055b1d9a6deb-875-492.webp"
+    },
+    {
+     "at": 1131,
+     "title": "Lady Gaga",
+     "content": "此外，Lady Gaga 确认出演《巫师4》。\n\n辛特拉是希里作为公主长大的地方，也是尼弗迦德入侵后大屠杀的发生地。本作中，辛特拉首次作为可探索区域登场，效忠尼弗迦德的势力与渴望独立的辛特拉爱国者之间的矛盾一触即发。其中，Lady Gaga 将饰演奥蕾莉亚·范德霍夫，尼弗迦德驻辛特拉总督。",
+     "href": "",
+     "img": "https://image.gcores.com/d8f35d48b5b69070d6b24507285646c4-875-493.webp"
+    },
+    {
+     "at": 1217,
+     "title": "《丧尸围城》新作",
+     "content": "《丧尸围城 Wreckoning》正式公布，将于2028年发售。",
+     "href": "",
+     "img": "https://image.gcores.com/da4dcdacef3d701af938d60dcc0b402d-875-493.webp"
+    },
+    {
+     "at": 1282,
+     "title": "RE引擎",
+     "content": "得益于卡普空在过去两年里对RE引擎底层逻辑的持续重构（特别是针对CPU负载和海量NPC同屏的优化），《龙之信条2》的DLC在各平台的运行表现与2024年游戏本体首发时相比，游玩体验得到大幅提升。",
+     "href": "",
+     "img": "https://image.gcores.com/13d96b6583b14dda5a98dfd4aff087ae-550-309.jpg"
+    },
+    {
+     "at": 1396,
+     "title": "《Witchfire》",
+     "content": "《Witchfire》宣布，将于2027年2月16日结束抢先体验并正式发售。\n\n本作是一款第一人称黑暗奇幻角色扮演射击游戏，玩家将扮演一名被改造成猎巫人的罪大恶极之徒，为了获得救赎而执行最后的任务。",
+     "href": "",
+     "img": "https://image.gcores.com/c326c9dc51d85bad62bf4817acfa7cf6-875-493.webp"
+    },
+    {
+     "at": 1435,
+     "title": "《恐龙猎人》",
+     "content": "《恐龙猎人：起源》宣布，将于2027年春季发售。",
+     "href": "",
+     "img": "https://image.gcores.com/8293bf38a60d697bf6cc366b6a4c94c9-875-493.webp"
+    },
+    {
+     "at": 1469,
+     "title": "《堡垒之夜》联动",
+     "content": "《堡垒之夜》与《最终幻想VII》的联动宣布将于2027年1月实装。",
+     "href": "",
+     "img": "https://image.gcores.com/d519f08d28560d1931e1e0fcc5fd5b17-875-492.webp"
+    },
+    {
+     "at": 1476,
+     "title": "《最终幻想7》",
+     "content": "《最终幻想7 Revelation》公布最新画面，将于2027年4月8日发售。",
+     "href": "",
+     "img": "https://image.gcores.com/e9c4f8d4e4d4a8889320a281038d905a-875-492.webp"
+    },
+    {
+     "at": 1509,
+     "title": "《王国之心4》",
+     "content": "《王国之心4》宣布将于2027年末发售，游戏将包括迪士尼的幽灵公馆以及疯狂动物城经典 IP。",
+     "href": "",
+     "img": "https://image.gcores.com/f7b7b779715d3262cd041ed4d9530f8f-875-493.webp"
+    },
+    {
+     "at": 1574,
+     "title": "三上真司",
+     "content": "三上真司现场登场，一口气宣布了三款游戏，其中包括《Project Sanguis》《Codename Rain》以及《露芙娜：隐光夜曲》。",
+     "href": "",
+     "img": "https://image.gcores.com/740475ee22725c91d9de111c02343545-875-493.webp"
+    },
+    {
+     "at": 1725,
+     "title": "《辐射》剧集",
+     "content": "《辐射》影视剧第三季公布最新画面，将于2027年夏季推出。",
+     "href": "",
+     "img": "https://image.gcores.com/eca58f723935f6619b5754cfaf3f5026-875-493.webp"
+    },
+    {
+     "at": 1744,
+     "title": "《007 初露锋芒》",
+     "content": "《007 初露锋芒》揭晓最新更新详情，全新任务将于2027年2月发布。\n\n团队推出了“加倍或死亡”：一款可以反复游玩的战术模拟系统 Roguelite 模式。来杯马提尼，挑好强化，推门而入，看看能在好运耗尽之前走多远。面向想要真正挑战的玩家，还有全新的“命只有一条”剧情模式：邦德在整个故事中只有一条命，一旦失败，存档就将不复存在。",
+     "href": "",
+     "img": "https://image.gcores.com/221f5bbe9d4311b36cf0c47d637cf767-875-493.webp"
+    },
+    {
+     "at": 1776,
+     "title": "《地铁2039》",
+     "content": "《地铁2039》公布最新画面，将于2027年2月5日发售。\n\n本作是 4A Games 推出的又一款里程碑式第一人称射击游戏，依旧延续了广受好评的重叙事风格。后末日之下，踏上一场直抵莫斯科黑暗腹地的苦痛之旅，在事关地铁存亡的争斗中寻找出路。",
+     "href": "",
+     "img": "https://image.gcores.com/7402fdb8213e0d0679a167cf77e6ce28-875-493.webp"
+    },
+    {
+     "at": 1797,
+     "title": "《黄昏血族》",
+     "content": "FS社NS2独占游戏《黄昏血族》宣布，将于2027年3月18日发售。\n\n血族作为有着远超人类能力的族群，其动作性比FromSoftware此前的作品更加超人类和大胆，使用的武器和技能也会更加具有想象力。另外，在此世界中枪支普遍存在，所有角色都有远程攻击手段，这也是区别于此前作品的一大特色。",
+     "href": "",
+     "img": "https://image.gcores.com/c44b6d05f77bbda62ec570ade8560c03-875-493.webp"
+    },
+    {
+     "at": 1845,
+     "title": "《Exoprimal》",
+     "content": "卡普空宣布，以人类最强“动力装甲”击败史上最凶“恐龙”的团队对战动作游戏 《Exoprimal》将于2027年9月30日正式停服。",
+     "href": "",
+     "img": "https://image.gcores.com/d5594c5f06d0bcaf52a0552d265c74a9-1200-630.webp"
+    },
+    {
+     "at": 1921,
+     "title": "《Spellbreak》",
+     "content": "由 Proletariat 开发、于 2020 年 9 月 3 日推出的免费多人第三人称动作射击游戏。\n\n本作已于 2023 年 1 月 10 日正式停止运营。",
+     "href": "",
+     "img": "https://image.gcores.com/beeb51cee5e80b5076912f79f484d4c2-452-678.jpg"
+    },
+    {
+     "at": 1946,
+     "title": "《原子之心》衍生作",
+     "content": "《原子之心 The Cube》正式公布。本作是一款以《原子之心》宇宙为背景的共享世界RPG射击游戏。\n\n探索庞大且不断旋转的Cube，每一次转动，都会改变世界的模样，环境条件与潜藏的危险也会随之变化。在赤蔓建立自己的家园，去Cube展开科学探险，迎战超乎常理的强大首领。唯有随机应变、团结协作，才能揭开其中的秘密。",
+     "href": "",
+     "img": "https://image.gcores.com/287c33c367806b4a49d1056b1ad77ad5-875-492.webp"
+    },
+    {
+     "at": 2005,
+     "title": "《指环王》新作",
+     "content": "《指环王》系列新作《指环王Legolas》正式公布。本作由Crystal Dynamics打造。\n\nLegolas 是《指环王》系列中的精灵角色，由奥兰多·布鲁姆饰演。他是黑森林王国的精灵王子，父亲是国王瑟兰杜伊，名字在辛达精灵语中意为“绿叶”。",
+     "href": "",
+     "img": "https://image.gcores.com/dec3aec968e954bb883cd190e2bb010f-875-493.webp"
+    },
+    {
+     "at": 2064,
+     "title": "《暗影魔多》",
+     "content": "《中土世界：暗影魔多》是 由Monolith Studios 开发、华纳兄弟发行的动作冒险游戏，2014 年 10 月 7 日发售。",
+     "href": "",
+     "img": "https://image.gcores.com/9d007c59e8d6f55fec6b4905c2077325-270-400.jpg"
+    },
+    {
+     "at": 2131,
+     "title": "《大迁离》",
+     "content": "《大迁离 EXODUS》宣布在各大平台推出试玩 Demo。\n\n在遥远未来的全新科幻宇宙中，体验电影级单人动作角色扮演冒险。从拾荒匠成长为巡星使，探索饱受时间摧残的全新世界；踏遍宇宙险域，寻找人类延续的关键。",
+     "href": "",
+     "img": "https://image.gcores.com/56e10555bc9b10d96728b64af7cb8868-875-492.webp"
+    },
+    {
+     "at": 2169,
+     "title": "《CLUTCH 离合》",
+     "content": "《CLUTCH 离合：红线》宣布将于2027年3月8日发售。\n\n本作是一款电影级开放世界动作飙车游戏，在这里，职业赛场的荣耀与地下街头的狂野，将在法国蔚蓝海岸彻底碰撞。",
+     "href": "",
+     "img": "https://image.gcores.com/934dc819232638c0702fc576e40e7347-875-493.webp"
+    },
+    {
+     "at": 2271,
+     "title": "《Vindictus》",
+     "content": "《Vindictus：Defying Fate》公布最新画面。\n\n本作是一款基于凯尔特神话的黑暗奇幻动作RPG，与2010年网游《洛奇英雄传》共享世界观。",
+     "href": "",
+     "img": "https://image.gcores.com/4f0d82cbd9542d21eea528df3a873982-875-493.webp"
+    },
+    {
+     "at": 2354,
+     "title": "《无畏契约》",
+     "content": "《无畏契约》公布动画短片的先导预告，完整版将于1月22日放出。",
+     "href": "",
+     "img": "https://image.gcores.com/9b2599b7c47c598bc49c9016d0d84e5a-875-493.webp"
+    },
+    {
+     "at": 2454,
+     "title": "《战神：劳菲》",
+     "content": "《战神：劳菲》公布最新画面。\n\n为了拯救挚爱，菲必须在众神的死后世界“万时界”中杀出一条血路。在这片充斥着危险魔法的土地上，来自各大神话的无情神祇正在争夺权力。运用菲的速度、自制力和不屈不挠的精神，发挥利落致命的精准度，压制最凶猛的敌人。",
+     "href": "",
+     "img": "https://image.gcores.com/6287aa379a8450559bcc50c39dc64f7d-875-492.webp"
+    },
+    {
+     "at": 2598,
+     "title": "杀出冥界",
+     "content": "劳菲准备杀出冥界。",
+     "href": "",
+     "img": "https://image.gcores.com/d446bdbb59dc5c6a46b5bbae0ac02bee-626-321.png"
+    },
+    {
+     "at": 2708,
+     "title": "《杀手》更新",
+     "content": "《杀手》难以捉摸的目标确认将由吉安卡洛·埃斯波西托扮演，将于2月实装。",
+     "href": "",
+     "img": "https://image.gcores.com/2104bbc90d8e494755f95f0ece93ded9-875-493.webp"
+    },
+    {
+     "at": 2727,
+     "title": "《生化危机9》DLC",
+     "content": "《生化危机：安魂曲》Echoes of Spencer DLC 正式公布，将于3月19日发售。",
+     "href": "",
+     "img": "https://image.gcores.com/d40fb7449433a6ed00eeee2a1bcd794c-875-493.webp"
+    },
+    {
+     "at": 2873,
+     "title": "《生化危机》动画",
+     "content": "《生化危机》系列动画短片《生化危机：fragments》正式公布，将于2027年播出。\n\n各集标题与制作团队：\n• 第 0 集：Genesis（制作：Platige）\n• 第 1 集：Bravo Team（制作：Sun Creature）\n• 第 2 集：Two to Tango（制作：MAPPA）\n• 第 3 集：Red Note（制作：Studio Orange）\n• 第 4 集：A Peasant's Tale（制作：Shadowmachine）\n• 第 5 集：Sheva's Mission（制作：Squeeze）\n• 第 6 集：Dizang in the Chrysalid（制作：大火鸟文化 / Big Firebird）\n• 第 7 集：Eveline（制作：WIT STUDIO）\n• 第 8 集：Lady Dimitrescu（制作：Quebico）",
+     "href": "",
+     "img": "https://image.gcores.com/6e1ec23ded0cde7a1a1d295848fe5ef4-875-493.webp"
+    },
+    {
+     "at": 3002,
+     "title": "《生化危机9》纪念版",
+     "content": "该动画短片集预计于 2027 年推出，其中前三集（Ep 0 至 Ep 2）将作为特典收录于 2027 年 3 月发售的《生化危机：安魂曲》周年纪念版中。\n\n值得一提的是，对应《生化危机 6》的第 6 集《中地藏》是由中国动画工作室“大火鸟文化”负责制作的。",
+     "href": "",
+     "img": "https://image.gcores.com/d8729de7ca0f62f83a0aeaecc77d2449-875-493.webp"
+    },
+    {
+     "at": 3111,
+     "title": "《辛普森一家》重制",
+     "content": "《辛普森一家：横冲直撞》重制版正式公布，将于2027年夏季发售。\n\n原版由Radical Entertainment开发，于2003年发售。它的玩法非常类似《侠盗猎车手3》（GTA3），采用了沙盒开放世界设计。重制版由动视（Activision）旗下子公司 Beenox 开发。该工作室曾负责广受好评的《古惑狼赛车：氮气爆冲》重制版。",
+     "href": "",
+     "img": "https://image.gcores.com/f463e84c6709340c929a262527fd8d7d-875-493.webp"
+    },
+    {
+     "at": 3184,
+     "title": "《双人成行2》",
+     "content": "《双人成行2》正式官宣。冒险在《双人成行2》中再启新篇！\n\n这回，科迪将与女儿罗斯踏上一段暖心之旅，穿越家门外惊险刺激的世界，迎接无处不在的意外挑战。",
+     "href": "",
+     "img": "https://image.gcores.com/6ebf340f5945953cc39df0f7c893a364-875-492.webp"
+    },
+    {
+     "at": 3244,
+     "title": "《落逝录》",
+     "content": "来自Cygames的《Lost Order》公布最新画面，将于2027年在 Steam、iOS 和 Android 平台全球同步上线，支持免费游玩。\n\n本作集恢弘的世界观、厚重的剧情与精美的画面于一身，是堪称“电影式RPG”的巅峰之作。经典的回合制指令战斗和阵容搭配将带来丰富深奥的策略乐趣。",
+     "href": "",
+     "img": "https://image.gcores.com/ac0f403a84d51a1761918bd1bb404830-875-493.webp"
+    },
+    {
+     "at": 3347,
+     "title": "制作阵容",
+     "content": "由《最终幻想》系列名导松野泰己担任开发总监，负责剧本与世界观；《最终幻想》与《尼尔》系列的美术总监吉田明彦负责美术设计。",
+     "href": "",
+     "img": "https://image.gcores.com/e2d1ca06a3ee884103b150a52b9a9130-875-493.webp"
+    },
+    {
+     "at": 3367,
+     "title": "《喋血复仇2》",
+     "content": "《喋血复仇2》正式公布。\n\n本作同样由备受好评的《求生之路》系列创作者打造，是一款惊险刺激的合作第一人称射击游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/5400a2513bfd4409d798ba09196b59b5-875-492.webp"
+    },
+    {
+     "at": 3412,
+     "title": "《Warrants》",
+     "content": "《Warrants》正式公布。本作是基于《严阵以待》的单人射击游戏。\n\n预算削减掏空了洛斯苏埃诺斯警方，逮捕搜查令却不断下发。总得有人上门执行任务。警员单独行动，没有搭档，不着制服，毫无支援。每扇门后都是他人崩塌的世界；一旦出事，孤立无援。",
+     "href": "",
+     "img": "https://image.gcores.com/5269104d42f6f287d091a47754ac89f3-875-492.webp"
+    },
+    {
+     "at": 3454,
+     "title": "Gadio Pro",
+     "content": "本期节目不含任何GTA6的剧透，而是围绕着在许多现代写实的警匪题材作品里，警用无线电里那个没什么情绪，专业，清晰的女性声音展开，潜潜介绍一下GTA6里的警察系统是为何改成了如今这个样子的。\n\n感兴趣的朋友欢迎点击时间轴链接收听《这是一期去美国发财的保姆级教程》。",
+     "href": "https://www.gcores.com/radios/223160",
+     "img": "https://image.gcores.com/3b62a65ed28f8795def0b7cff77e7f4b-1000-1000.jpg"
+    },
+    {
+     "at": 3563,
+     "title": "《小龙斯派罗》",
+     "content": "《小龙斯派罗：天外国度》公布最新画面，将于2027年4月2日发售。\n\n当小龙斯派罗意外被困异界，踏上寻找归途的旅程时，一群被称为Scavs的凶残入侵者突然出现，打断了他的计划。在这个世界被彻底改变之前，小龙斯派罗必须结交新的盟友，挺身而出保护这片土地。感受自由飞行的畅快，在绚丽多彩的景观上空翱翔，于树梢之间穿行，从宏伟地标一跃俯冲，以振翼之姿探索这片全新领域，体验小龙斯派罗™迄今最大胆的一次进化。",
+     "href": "",
+     "img": "https://image.gcores.com/96e199d652191afaa58ce9666315908f-875-493.webp"
+    },
+    {
+     "at": 3603,
+     "title": "小龙斯派罗",
+     "content": "游戏史上最具代表性的3D平台跳跃IP之一。\n\n这只紫色小龙最初由 Insomniac Games（失眠组）为 PS1 主机打造，后来IP被动视收购，经历了多次重启与玩法革新。",
+     "href": "",
+     "img": "https://image.gcores.com/8a1bafd5b8448641f6d5f276d72e1635-281-305.jpg"
+    },
+    {
+     "at": 3634,
+     "title": "《SUNDOWN》",
+     "content": "由 Gylee Games 和 Post Malone 联手打造的《SUNDOWN》正式公布。本作是一款科幻西部卡牌决斗游戏。玩家需要构筑自己的牌组，在战术网格上移动。",
+     "href": "",
+     "img": "https://image.gcores.com/00f50e86bcb3d5c1d7f98e6532064040-875-493.webp"
+    },
+    {
+     "at": 3679,
+     "title": "《直到黎明2》",
+     "content": "《直到黎明2》公布最新画面。游戏采用独立的全新故事，舞台转移至热带地区，主角是一支名为“Dead True”的虚构灵异频道团队。游戏延续系列“电影式互动恐怖”玩法，包含大量剧情分支与道德抉择，并保留了“所有人都可能活下来，也可能全部死亡”的核心设计以及“蝴蝶效应”系统。神秘角色心理医生Dr. Hill也将在本作中回归。",
+     "href": "",
+     "img": "https://image.gcores.com/bee5c9be040b5b6639963dbd8c4588db-875-493.webp"
+    },
+    {
+     "at": 3704,
+     "title": "《漫威争锋》",
+     "content": "《漫威争锋》“毁灭博士”将于1月8日实装。",
+     "href": "",
+     "img": "https://image.gcores.com/27840aad2233f06c57c444238cd8c14d-875-493.webp"
+    },
+    {
+     "at": 3760,
+     "title": "《复仇者联盟5》",
+     "content": "《复仇者联盟5：毁灭之日》定于2026年12月16日在中国内地等地区抢先上映，12月18日登陆北美院线。",
+     "href": "",
+     "img": "https://image.gcores.com/82413dd213d33b8a72e7ee5f5012e995-465-660.jpg"
+    },
+    {
+     "at": 3782,
+     "title": "正反双方",
+     "content": "主角阵营有新老复联、X战警、神奇四侠以及一些独立英雄；反派阵营有毁灭博士、浩克、奇异博士、猩红女巫、女洛基、克里女王、哨兵机器人。",
+     "href": "",
+     "img": "https://image.gcores.com/3e4420f7eeec83f09e272d67d9181d7c-1920-2400.jpg"
+    },
+    {
+     "at": 3891,
+     "title": "富兰克林",
+     "content": "富兰克林·理查兹，神奇四侠成员“神奇先生”与“隐形女”的儿子，拥有操纵时间、空间、因果律以及创造宇宙的强大能力。在漫画设定中，他被视为“欧米茄级”的存在，是漫威宇宙中最强大的角色之一。",
+     "href": "",
+     "img": "https://image.gcores.com/d300f27f0a02cf1571b67ace625b3f50-174-290.jpg"
+    },
+    {
+     "at": 3901,
+     "title": "彩蛋",
+     "content": "为了给《复联5》造势，漫威在《复联4》重映版、《雷霆特工队》、《神奇四侠：初露锋芒》、《蜘蛛侠：崭新之日》、《惊奇队长2》、《奇异博士2：疯狂多元宇宙》、《幻视任务》等电影与剧集中添加了与之关联的彩蛋内容。",
+     "href": "",
+     "img": "https://image.gcores.com/cb4b7ba851eba839ede589bd0434edad-600-276.webp"
+    },
+    {
+     "at": 3937,
+     "title": "《纳克园》",
+     "content": "《纳克园：最后的乐园》正式公布。本作是一款以韩国都市为背景的多人丧尸生存游戏。\n\n白天要管理住所，晚上则需探索危险城市，寻找资源。在感染者与其他幸存者混杂的城市中，利用专属于自己的策略搜集资源。生存没有标准答案。为了生存，不择手段。记住，不要轻易相信任何人。",
+     "href": "",
+     "img": "https://image.gcores.com/ea90f29672f9263cfed37feb105f1c57-875-493.webp"
+    },
+    {
+     "at": 3978,
+     "title": "《For The Stars》",
+     "content": "《For The Stars》正式公布，邀请玩家一起来探索广袤的宇宙，踏上形形色色的星球并于之上定居的奇妙之旅。\n\n每个星球都有独特的奇观和神秘等着玩家去揭开。在恶劣的外星生物中克服重重挑战，结成盟友，打造横跨银河系的辉煌传奇。",
+     "href": "",
+     "img": "https://image.gcores.com/2caad10f1d5352731b0423d62e27ef64-875-493.webp"
+    },
+    {
+     "at": 4002,
+     "title": "《夜之城物语》",
+     "content": "CDPR宣布，《赛博朋克》系列衍生动画《夜之城物语》将于2027年播出。",
+     "href": "",
+     "img": "https://image.gcores.com/59a480d5a5211a173c09508b9d93889c-875-493.webp"
+    },
+    {
+     "at": 4088,
+     "title": "《装甲核心》新作",
+     "content": "《装甲核心》系列新作《装甲核心 Prisoner's Vigil》正式公布。本作确认支持跨平台多人游戏和合作模式，将于2027年发售。",
+     "href": "",
+     "img": "https://image.gcores.com/bfec4f169a8db38a687bc3245d65e83b-875-493.webp"
+    },
+    {
+     "at": 4170,
+     "title": "忙不过来",
+     "content": "机战PVP玩法有些太垂直了……怀疑只有轮椅侠和 Newtype 在玩PVP。",
+     "href": "",
+     "img": "https://image.gcores.com/62aa9ad8b563583bfdfa9f119aba9827-1600-900.jpg"
+    },
+    {
+     "at": 4324,
+     "title": "《Judas》",
+     "content": "《Judas》正式公布。\n\n一艘正在瓦解的星际飞船，一场孤注一掷的逃亡计划。玩家将扮演才智过人却麻烦缠身的犹大，想要活下去，只能在昔日的敌人之间周旋，结盟或决裂。是与他们联手收拾自己留下的烂摊子，还是任由一切化为焦土？",
+     "href": "",
+     "img": "https://image.gcores.com/503cb01ccf3fb2ace32133a20141a6c2-875-493.webp"
+    },
+    {
+     "at": 4381,
+     "title": "《星穹铁道》联动",
+     "content": "《崩坏：星穹铁道》宣布将与《最终幻想7》联动，蒂法也将登场。",
+     "href": "",
+     "img": "https://image.gcores.com/a17e7ced1e7beb6ef70663a2a931382f-875-493.webp"
+    },
+    {
+     "at": 4392,
+     "title": "《Nazi Hunter》",
+     "content": "《Nekome: Nazi Hunter》公布最新画面。这是一款单人第三人称格斗游戏。\n\n在这款游戏中，玩家将扮演 Vano Nastasu，一位年轻的罗姆人，因家人惨遭纳粹士兵残忍杀害而深陷悲痛之中。",
+     "href": "",
+     "img": "https://image.gcores.com/b52089fb2c9ac90a76a5910fac2b3d61-875-493.webp"
+    },
+    {
+     "at": 4454,
+     "title": "《白银之城》",
+     "content": "乐元素旗下虚幻引擎5大世界侦探ARPG《白银之城》发布全新预告片，向全球玩家展示了更多剧情谜团、角色战斗等精彩内容。\n\n目前，游戏全球预约人数已突破3500万，全球公测将于12月14日正式开启，游戏PC、iOS、安卓预下载现已开放。",
+     "href": "",
+     "img": "https://image.gcores.com/60a752912c41f4b4590992c4adfcc76a-1268-714.webp"
+    },
+    {
+     "at": 4475,
+     "title": "《女神异闻录6》",
+     "content": "《女神异闻录6》登场，并再度放出了Logo。\n\n本作在继承长年备受玩家喜爱的系列独特世界观与创新游玩体验的同时，将在全新的舞台中为玩家们带来全新的故事。",
+     "href": "",
+     "img": "https://image.gcores.com/002d2b027f8cdd5fa963cb5c6258d62a-875-492.webp"
+    },
+    {
+     "at": 4558,
+     "title": "《维罗妮卡》",
+     "content": "《生化危机：维罗妮卡》重制版公布最新画面。本作为首个生化危机外传游戏的重制作品。\n\n1998年12月，为了寻找哥哥克里斯·雷德菲尔德而潜入保护伞公司巴黎研究所的克莱尔·雷德菲尔德，因行踪暴露而遭到逮捕，并被押送到洛克福特岛的收容所。\n\n这个刑务所是由保护伞公司创始家族之一阿什福德家族所有，是个与外界隔绝的地方。在此时，岛上监狱发生T病毒外泄事件，克莱尔遇见了史蒂夫·伯恩赛德，两人的亡命之旅就此展开。",
+     "href": "",
+     "img": "https://image.gcores.com/4865d219c716141e8899e8017b1e2fe8-875-493.webp"
+    },
+    {
+     "at": 4603,
+     "title": "《穿越火线》新作",
+     "content": "主打史诗单人剧情的《穿越火线》新作公布最新画面。",
+     "href": "",
+     "img": "https://image.gcores.com/d7da8950e23a411f09a40f1d4ea997a6-875-492.webp"
+    },
+    {
+     "at": 4619,
+     "title": "核电波",
+     "content": "今年6月《穿越火线：潜伏》首爆，面对这款CF世界观下的第三人称潜行射击大作，我们和很多玩家一样第一反应是“啊”？上周我们找到了游戏的首席创意官 Taylor，想和他聊聊这到底是一款什么样的游戏？\n\n对本作感兴趣的朋友欢迎点击时间轴链接，收看《CF出新作，居然是3A单机？深度对话《穿越火线：潜伏》首席创意官【视频播客EP.64】》。",
+     "href": "https://www.bilibili.com/video/BV1PvuQ6CEwK",
+     "img": "https://image.gcores.com/17739f50b2fd28a08adbd5d22b213076-1600-900.jpg"
+    },
+    {
+     "at": 4779,
+     "title": "《破晓之焰》",
+     "content": "《破晓之焰》正式公布。本作是一款支持单人或合作游玩的奇幻角色扮演游戏。\n\n玩家将化身最后一名苏醒的符文守卫，击败可怕的暗厄，拯救充满魔法的卡隆世界。掌握符文战斗技巧，磨砺手中利剑，在黑暗吞噬又一个世界之前将其击退。",
+     "href": "",
+     "img": "https://image.gcores.com/d91323c1c56361efdcf05c8dc53a83d8-875-493.webp"
+    },
+    {
+     "at": 4806,
+     "title": "《不义联盟3》",
+     "content": "《不义联盟3》正式公布，将于2027年4月27日发售。",
+     "href": "",
+     "img": "https://image.gcores.com/40fd8fad22d8f33e69294b6df03582d2-875-493.webp"
+    },
+    {
+     "at": 4829,
+     "title": "《绿灯军团》",
+     "content": "2026年8月16日起在 HBO / HBO Max 首播，第一季共8集已完结。\n\n本作主要贴近侦探、犯罪与新黑色电影路线，讲述哈尔·乔丹与新人约翰·斯图尔特调查美国乡村地区一起神秘谋杀案时牵扯出的更大秘密。首季故事相对完整独立，主创已在探索潜在第二季方向。",
+     "href": "",
+     "img": "https://image.gcores.com/255727ddec70fd7086b229826e07169f-367-544.jpg"
+    },
+    {
+     "at": 4866,
+     "title": "《旧共和国武士》重制",
+     "content": "《星球大战：旧共和国武士》重制版正式公布，确认带来主角完整配音。",
+     "href": "",
+     "img": "https://image.gcores.com/749ddfa1e9ea7d2291ef577dc200f0a6-875-492.webp"
+    },
+    {
+     "at": 4900,
+     "title": "《地平线6》DLC",
+     "content": "《极限竞速：地平线6》首个扩展包正式公布，名为赛车天堂。",
+     "href": "",
+     "img": "https://image.gcores.com/20ce048d6c1ec8027810b2b1b87cb7e2-1584-889.png"
+    },
+    {
+     "at": 4957,
+     "title": "《逆转裁判》",
+     "content": "《逆转裁判》新作正式公布！",
+     "href": "",
+     "img": "https://image.gcores.com/2999035a7e97e9af04a7b9011aded9f8-875-493.webp"
+    },
+    {
+     "at": 5046,
+     "title": "牙琉雾人",
+     "content": "牙琉法律事务所所长，王泥喜法介的师父，检察官牙琉响也的哥哥。",
+     "href": "",
+     "img": "https://image.gcores.com/7d7ae52ab45b8d287edaae62929961cc-632-761.webp"
+    },
+    {
+     "at": 5110,
+     "title": "《鬼武者》",
+     "content": "IGN 于 2026 年 12 月 10 日正式公布了 IGN 2026 年度游戏大奖结果，获奖游戏如下：\n·年度最佳游戏：《侠盗猎车手VI》\n·最佳动作冒险游戏：《侠盗猎车手VI》\n·最佳动作游戏：《鬼武者：剑之道》\n·最佳角色扮演游戏：《黎明行者之血》\n·最佳格斗游戏：《漫威斗魂》\n·最佳策略/模拟游戏：《火焰纹章：万缕千丝》\n·最佳重制/复刻游戏：《塞尔达传说：时之笛重制版》\n·最佳平台独占游戏：《塞尔达传说：时之笛重制版》\n·最佳射击游戏：《识质存在》\n·最佳恐怖游戏：《生化危机9：安魂曲》\n·最佳无障碍游戏：《节奏天国：奇迹之星》",
+     "href": "",
+     "img": "https://image.gcores.com/ecab8ceb4b78570edf4ea9ed25289c9a-1920-1080.webp"
+    },
+    {
+     "at": 5162,
+     "title": "腾讯追加投资育碧",
+     "content": "腾讯宣布，将向育碧追加投资4.48亿欧元。\n\n据悉，其中1.75亿欧元用于认购育碧子公司 Vantage Studios （负责运营《刺客信条》《孤岛惊魂》和《彩虹六号》等育碧核心游戏系列）的增资股份，另外1.75亿欧元用于认购 Vantage Studios 发行的可转换债券。其余9800万欧元则用于认购育碧娱乐发行的10年期可转债，该债券年利率为3.6%。",
+     "href": "https://www.gcores.com/articles/223365",
+     "img": "https://image.gcores.com/1101701e880b61c63b5b02838d8a4212-745-390.webp"
+    },
+    {
+     "at": 5241,
+     "title": "持股比例上升",
+     "content": "按38亿欧元的投前估值计算，交易完成后腾讯将持有 Vantage Studios 29.56%的股本和投票权。如果第二部分的债券全部转股，腾讯在 Vantage Studios 的持股和投票权比例将进一步升至32.53%。",
+     "href": "",
+     "img": "https://image.gcores.com/e6b7f70c53d08e6aa4afd45b4e0eb7ed-550-309.jpg"
+    },
+    {
+     "at": 5287,
+     "title": "开源节流",
+     "content": "育碧在2025-2026财年（截至2026年3月31日）的净亏损高达14.75亿欧元（约合人民币107亿元），创下了公司成立40年来的最大亏损纪录。此外，育碧还需要在2027年11月前偿还腾讯的6.75亿欧元债券。\n\n为了控制成本，育碧启动了历史上最大规模的重塑计划，包括精简开发管线、关闭部分工作室、取消或延期多款游戏，导致全球员工数量较上年减少了约1200人。",
+     "href": "",
+     "img": "https://image.gcores.com/9692fbb8ea4a4b476c24bb8039151353-550-309.png"
+    },
+    {
+     "at": 5391,
+     "title": "最新动态",
+     "content": "育碧最新的作品为2026年12月3日正式发售的《雷曼：传奇再叙》，本作为2013年经典横版动作游戏的重制版。\n\n上一部作品是2026年7月发售的《刺客信条：黑旗 记忆重置》。",
+     "href": "",
+     "img": "https://image.gcores.com/0b3475567d1adacc56192a0e5c216b7e-1280-717.webp"
+    },
+    {
+     "at": 5426,
+     "title": "EA并入萨维",
+     "content": "据路透社与《金融时报》报道，由沙特主权财富基金（PIF）正推进将 EA 并入旗下游戏业务母公司 Savvy Games Group。",
+     "href": "",
+     "img": "https://image.gcores.com/1b3d26cf67f9b49c4bc9b6dc21767f4f-1665-957.jpg"
+    },
+    {
+     "at": 5467,
+     "title": "沙特收购EA",
+     "content": "由沙特主权财富基金（PIF）牵头、联合银湖资本与 Affinity Partners（特朗普的女婿）组成的财团已于 2026 年 8 月以 550 亿美元完成对 EA 的私有化收购，EA 随之从纳斯达克退市，CEO Andrew Wilson 留任。",
+     "href": "",
+     "img": "https://image.gcores.com/5d54b3ff24f8e31f1f26ca082332763f-544-363.jpg"
+    },
+    {
+     "at": 5526,
+     "title": "动视收购老兵团队",
+     "content": "2026年12月3日，微软旗下动视宣布收购游戏工作室 Methodical Games，并将《光环》系列下一款新作的开发权交给该团队。\n\n该团队由 Infinity Ward 创始成员 Frank Gigliotti 领导，核心成员拥有《使命召唤》《泰坦陨落》《Apex 英雄》《堡垒之夜》及部分早期《光环》项目的开发经验。",
+     "href": "",
+     "img": "https://image.gcores.com/9b36f0680e85d72bac6608a22b376d81-600-315.jpg"
+    },
+    {
+     "at": 5618,
+     "title": "下一个《COD》",
+     "content": "真能吗？",
+     "href": "",
+     "img": "https://image.gcores.com/f418fdaed526d236a8d576af4eb81d91-1920-1081.jpg"
+    },
+    {
+     "at": 5660,
+     "title": "《马拉松》共生更新",
+     "content": "《失落星船：马拉松》的“共生”更新于北京时间 2026年12月9日正式上线。这是游戏自发售以来规模最大、方向转变最明显的更新。",
+     "href": "",
+     "img": "https://image.gcores.com/e102062c8e1671a123cc36003fe299ae-1080-607.jpg"
+    },
+    {
+     "at": 5713,
+     "title": "远征模式",
+     "content": "PvE合作Roguelite模式：\n·玩家可以单人，或组成双人或三人队伍，对抗AI敌人。每局包含三次难度递增的“连续疾行”。前两场用于收集装备和完成合约，最后一场进入高难度的“关键事件”。\n·在局内开启宝箱可获得随机增益，随着游戏深入，这些增益会不断叠加升级。\n·在远征中获取的信用点、经验值、材料和图纸等奖励都会得到保留，提升你的主账号进度。",
+     "href": "",
+     "img": "https://image.gcores.com/02aea1daa7426fd4bd24e44055f59adf-739-415.jpg"
+    },
+    {
+     "at": 5831,
+     "title": "相辅相成",
+     "content": "PVE模式可以稳定提升PVP模式的体验。",
+     "href": "",
+     "img": "https://image.gcores.com/ef211dc30cbcfa08f8beeb0ffb8d42df-800-447.webp"
+    },
+    {
+     "at": 5891,
+     "title": "偶遇",
+     "content": "在PVE模式中偶遇其他玩家或小队，可以与他们一同攻略BOSS，分享奖励。",
+     "href": "",
+     "img": "https://image.gcores.com/92e11cee03953ba44fd791562e8ea4cf-1080-608.webp"
+    },
+    {
+     "at": 5989,
+     "title": "救救《马拉松》",
+     "content": "就这么一棵独苗儿了！",
+     "href": "",
+     "img": "https://image.gcores.com/f450003bbfee11b731d62488ad4c3e3b-960-540.webp"
+    },
+    {
+     "at": 6029,
+     "title": "外挂泛滥",
+     "content": "部分玩家反映，作弊者被封禁后似乎没有真正被处理，同一批作弊者反复出现，被作弊者击杀后损失的高价值装备也无法追回。\n\n尽管 Bungie 在技术层面做了不少工作，但外挂问题在排位赛和高段位中依然严重。",
+     "href": "",
+     "img": "https://image.gcores.com/55d48b922e958287e0049aebe11a8bf1-640-359.jpg"
+    },
+    {
+     "at": 6114,
+     "title": "光盘停产",
+     "content": "据 Game File 报道，索尼互动娱乐已正式设定 PlayStation 实体游戏光盘的最终生产截止日期。据悉，发行商必须在2027年12月1日前提交光盘生产订单。除少数例外情况外，在此之后的 PlayStation 平台的新作将仅允许发行数字版。\n\n值得注意的是，在2027年12月1日前完成光盘订单提交的游戏仍可在2028年发售，因此2028年初市场上仍会出现部分新游戏的实体光盘。即便过了上述截止日期，索尼仍将允许开发者对现有的 PlayStation 游戏进行光盘续订。",
+     "href": "https://www.gcores.com/articles/223326",
+     "img": "https://image.gcores.com/336af1e61db20ecee5bc28b2ff3db80b-800-450.webp"
+    },
+    {
+     "at": 6199,
+     "title": "盒装兑换码",
+     "content": "取消实体光盘后，索尼将与发行商合作，继续在实体零售店销售游戏。业内人士表示，其中一种可行方案是采用盒装兑换码形式，就像《GTA6》此前的实体版销售方式一样。尽管玩家针对索尼停产实体版发起了抵制活动，但这一抗议并未影响索尼的营收表现。",
+     "href": "https://www.gcores.com/articles/223326",
+     "img": "https://image.gcores.com/0563bad02ae48c6ea692f705ce8736c7-770-433.jpg"
+    },
+    {
+     "at": 6238,
+     "title": "《万缕千丝》更新",
+     "content": "任天堂宣布，《火焰纹章：万缕千丝》第2弹新增内容将于12月16日发布。免费更新1.2.0版本也将同步上线，未购买扩充票的玩家同样可以体验免费更新内容。",
+     "href": "https://www.gcores.com/articles/223240",
+     "img": "https://image.gcores.com/71b0ba788463ed9549c84a42dee84d8d-700-394.webp"
+    },
+    {
+     "at": 6277,
+     "title": "《塔罗斯的法则3》",
+     "content": "《塔罗斯的法则3》定于2027年3月12日发售。\n\n作为三部曲的终章，塔罗斯原班创作团队（约拿·基拉泽斯，维蕾娜·基拉泽斯和汤姆·朱伯特）将会带来一场以角色为中心的生命、死亡与崇高之旅，邀请玩家踏上这段充满哲思的道路。",
+     "href": "https://www.gcores.com/articles/223242",
+     "img": "https://image.gcores.com/4301a6156bacf291789d2812b6dba486-920-430.webp"
+    },
+    {
+     "at": 6295,
+     "title": "《Arkheron》",
+     "content": "由前暴雪首席创意官、《魔兽世界》首席设计师 Rob Pardo 联合创立的 Bonfire Studios 宣布，旗下俯视角PvPvE大逃杀游戏《Arkheron》将于2026年12月31日正式停服。\n\n这款耗时约六年、融资8000万美元开发的作品于11月27日发售，届时距离上线仅过去35天。与此同时，拥有百名员工的 Bonfire Studios 也将同步关闭。",
+     "href": "https://www.gcores.com/articles/223280",
+     "img": "https://image.gcores.com/e7a4d406e62be33bb5b88f873af0797c-920-430.webp"
+    },
+    {
+     "at": 6459,
+     "title": "《酒鬼女神的酒诡》",
+     "content": "Alliance Arts 宣布，本周二发售的《酒鬼女神的酒诡》销量突破一百万份。\n\n本作中，玩家与一位爱你爱到想杀了自己的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+     "href": "https://www.gcores.com/articles/223329",
+     "img": "https://image.gcores.com/588459f713f00ef6d3dab49b9f7a3aca-920-430.webp"
+    },
+    {
+     "at": 6565,
+     "title": "！？？！",
+     "content": "说什么呢？",
+     "href": "",
+     "img": "https://image.gcores.com/b3e9006f0b65b95ad46a3008864964f2-299-168.jpg"
+    },
+    {
+     "at": 6590,
+     "title": "《战争黎明4》",
+     "content": "新的黎明已至，克洛诺斯之战正式打响。《战锤40K：战争黎明4》现已在Steam正式发售。这一传奇即时战略游戏系列时隔近十年，终于迎来了玩家期待已久的回归。\n\n自11月30日开启抢先体验以来，指挥官们纷纷投身战场，在战火中奋力求生，并创下了系列同时在线玩家人数的新纪录。游戏目前在Steam的总体评测为“特别好评”，已累计收到超过2500条玩家评测。",
+     "href": "https://www.gcores.com/articles/223110",
+     "img": "https://image.gcores.com/f074f47d94034ee93fef9a51a40386ec-640-299.webp"
+    },
+    {
+     "at": 6692,
+     "title": "《丝之歌》DLC",
+     "content": "《空洞骑士：丝之歌》的免费DLC“悲恸之海”现已上线。与此同时，官方还公布了三款由 Team Cherry 发行的独立游戏新作，目前均已上线Steam页面。",
+     "href": "https://www.gcores.com/articles/222869",
+     "img": "https://image.gcores.com/119bbec8ce4ad57a2f8792af8cc2f1cf-800-450.webp"
+    },
+    {
+     "at": 6721,
+     "title": "《十字军之王3》",
+     "content": "《十字军之王3》于上月推出了大型扩展包《丝绸与白银》，但不少玩家在体验后发现，游戏中的部分事件文本存在措辞重复、语句生硬、叙事套路化等问题，怀疑开发团队使用了生成式AI。近日，游戏总监Alexander Oltner正式发文承认了此事。",
+     "href": "",
+     "img": "https://image.gcores.com/226c850209b3d75b435aed318c8569e7-850-481.webp"
+    },
+    {
+     "at": 6751,
+     "title": "后续更新",
+     "content": "Alexander Oltner表示，涉事的部分事件文本由他本人负责撰写，期间使用了AI辅助构思及润色。由于他个人偏好的写作风格与AI生成的文本较为接近，因此保留了过多AI提供的内容。更尴尬的是，由于他作为游戏总监拥有最终审批权，这些文本并未像其他开发人员的作品一样经过二次审核，便直接进入了游戏。\n\n他承认这是自己的失误，并表示将安排其他设计师重新撰写相关内容，预计于圣诞节前通过1.21.2版本更新进行替换。值得一提的是，此次争议还引发了玩家对游戏未在Steam商店页面披露AI使用情况的不满，并导致游戏遭遇大量差评。",
+     "href": "",
+     "img": "https://image.gcores.com/a3106ae95fa9da4715181732af377a6b-1407-1111.png"
+    },
+    {
+     "at": 6802,
+     "title": "《堡垒之夜》",
+     "content": "《堡垒之夜》“无限”第1赛季因战斗通行证皮肤、路牌及 Barrier Bay 地图素材疑似使用生成式AI引发玩家强烈质疑，Epic Games 创始人兼CEO蒂姆·斯威尼于12月7日公开否认内部正讨论调整AI策略，并重申公司“全面押注AI”的立场。",
+     "href": "",
+     "img": "https://image.gcores.com/991d9399b72ae1e2e00c9d3d528bafb4-1024-768.jpg"
+    },
+    {
+     "at": 6888,
+     "title": "Gadio Spec",
+     "content": "对 Epic 这家公司感兴趣的玩家欢迎点击时间轴链接，订阅、购买或试听《游戏帝国 第二季》系列节目。",
+     "href": "https://www.gcores.com/albums/207",
+     "img": "https://image.gcores.com/a026e1efbdb181182dbc7239da8f4abe-1001-1001.jpg"
+    },
+    {
+     "at": 6992,
+     "title": "《刺猬索尼克4》",
+     "content": "由美国派拉蒙影片公司出品、改编自全球知名游戏的电影《刺猬索尼克4》发布首支预告与首款海报。\n\n索尼克小队再度回归，这一次更有新成员艾咪加入，他们将携手对抗不同时空的蛋头博士以及神秘的机械索尼克，蛋头博士通过在不同时空制造混乱，让索尼克所在的宇宙毁于一旦，为了解决这场巨大危机，索尼克不得不穿越时空，从过去到未来，阻止蛋头博士的邪恶阴谋，改写历史拯救世界。",
+     "href": "https://www.gcores.com/articles/223343",
+     "img": "https://image.gcores.com/7697a533987fe03e865f7c20271148e3-1280-720.webp"
+    },
+    {
+     "at": 7028,
+     "title": "《流浪地球3》",
+     "content": "《流浪地球3》公布首支正片片段“蚂蚁”。片段首次曝光“感官投影”“丘脑”等概念，还揭开 MOSS 将代表人类文明的数据构建成光子存储平台，送往黑洞视界的计划。",
+     "href": "https://www.gcores.com/articles/223309",
+     "img": "https://image.gcores.com/1aa5867281260e60c21fa277ae99aa6f-1600-900.webp"
+    },
+    {
+     "at": 7209,
+     "title": "大年初一",
+     "content": "《流浪地球3（上）》计划于2027年2月6日（农历新年大年初一）上映，《流浪地球3（下）》则为2028年。",
+     "href": "",
+     "img": "https://image.gcores.com/77f61a6126ca007f47d7d35a36c60d68-447-447.jpg"
+    },
+    {
+     "at": 7243,
+     "title": "人与AI",
+     "content": "在这个变革的时代，愈发需要一些共同的契机引发我们的思考。",
+     "href": "",
+     "img": "https://image.gcores.com/350e3f52e5268a172938637af5c094a1-539-426.png"
+    },
+    {
+     "at": 7421,
+     "title": "观影活动",
+     "content": "怎么总有人瞎许愿。",
+     "href": "",
+     "img": "https://image.gcores.com/7ea4c7cd13e986c0d3bfa09e9cf81314-165-157.png"
+    },
+    {
+     "at": 7459,
+     "title": "《仙剑4》重制",
+     "content": "2026年12月11日，方块游戏与海外发行商DENMU ÉDITIONS共同宣布，将联合发行国产单机RPG《仙剑奇侠传四：重制》。游戏将于 2027 年 5 月 28 日全球同步发售，登陆 PlayStation 5 与 PC 平台。\n\nPS5 数字版定价 268 元港币；PC 数字版定价 198 元人民币，同步上线 Steam、Epic Games Store、蒸汽平台、方块平台、咪咕游戏平台。",
+     "href": "https://www.gcores.com/articles/223409",
+     "img": "https://image.gcores.com/32ea639ff6a39ac1a5bb7ea6aee0b4e2-700-394.webp"
+    },
+    {
+     "at": 7492,
+     "title": "Excel世界锦标赛",
+     "content": "在美国拉斯维加斯举行的2026年微软 Excel 世界锦标赛决赛中，中国选手张云翼在最后不到两分钟内实现反超，以840分高于澳大利亚选手 Andrew Ngai 的805分夺冠，获得2万美元奖金和一条冠军腰带。",
+     "href": "https://www.gcores.com/articles/223251",
+     "img": "https://image.gcores.com/79d247745b09bd9ab1767f76dc93181e-739-415.webp"
+    },
+    {
+     "at": 7658,
+     "title": "下周再见",
+     "content": "感谢各位听众朋友收听核周报，我们下周再见！\n\n结尾播放的音乐是来自《GTA 6》原声集的《Power Trip》。",
+     "href": "https://music.163.com/#/song?id=3463202355",
+     "img": "https://image.gcores.com/26e4fbe26730ea630f1d645741102a46-1425-1425.jpg"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 123713947,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223158.json"
+  },
   "223157": {
    "id": "223157",
    "guid": "gcores-radio-223157",
@@ -637,8 +1691,8 @@
      "img": "https://image.gcores.com/ab231f8ae09818fbc3125bc0797b41c3-1280-720.jpg"
     }
    ],
-   "tl_checked": 1,
    "length": 91683227,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223157.json"
   },
   "223414": {
@@ -661,8 +1715,8 @@
    ],
    "media_id": "23613",
    "timelines": [],
-   "tl_checked": 1,
    "length": 62273947,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "223033": {
@@ -40983,380 +42037,6 @@
    "length": 60323332,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218377.json"
-  },
-  "218561": {
-   "id": "218561",
-   "guid": "gcores-radio-218561",
-   "title": "青年小馗的奇幻漂流：《黑神话：钟馗》的最新先导片说了个什么样的故事？",
-   "category_raw": "Gadio Pro",
-   "category": "Gadio Pro",
-   "published_at": "2026-08-20T15:00:03+08:00",
-   "duration": 4144,
-   "audio": "https://alioss.gcores.com/uploads/audio/68c2dff2-667b-497e-a033-540de416bf91.mp3",
-   "page_url": "https://www.gcores.com/radios/218561",
-   "image": "https://image.gcores.com/2f4a4ff09afbc67d5b3c5ad04ddbdcf9-1600-900.jpg",
-   "summary": "机核作者根据《黑神话：钟馗》最新演示PV展开猜想，讨论钟馗冒险前的身份、大蚌真君与老鬼等角色，以及他所用的剑与符，并称演示观感强而有力。",
-   "content_html": "<p>本期时间轴制作：猪猪米</p>\n<p>强而有力，简称强力，这是我们看完《黑神话：钟馗》最新演示PV之后的一致想法。那么在这段演示之中，钟馗的身份到底是怎么样的？他在开始冒险之前是一个什么样的人？演示之中的大蚌真君以及老鬼又是什么人？钟馗使用的剑是什么剑？符又是什么符？二班赵夏抓住老白进行了一个光速的猜想，多有疏漏，权当为各位解馋。</p>",
-   "participants": [
-    "白广大",
-    "西蒙"
-   ],
-   "media_id": "22562",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场音乐",
-     "content": "欢迎收听本期节目！您现在听到的是《黑神话：钟馗》配乐。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 24,
-     "title": "欢迎收听",
-     "content": "大家好！欢迎收听一年一度的820加更节目，本期成员是老白和西蒙。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 66,
-     "title": "游科真有活",
-     "content": "听友们都看爽了吗，快来评论区分享一下感受吧~",
-     "href": "https://www.gcores.com/videos/218569",
-     "img": "https://image.gcores.com/65ace2bba50a11043feda7982c488e31-699-550.png"
-    },
-    {
-     "at": 96,
-     "title": "西蒙的感受",
-     "content": "15分钟实机看完，技术力拉满，拥有电影级的观感，光影材质全面升级，实机表现已是又一个次世代，相比《黑神话：悟空》进步非常明显。",
-     "href": "",
-     "img": "https://image.gcores.com/c8eafbf740a033f5537f415d94e282bd-1559-866.png"
-    },
-    {
-     "at": 179,
-     "title": "阴天效果难做",
-     "content": "阴天的光效与场景渲染难度极高，想出效果又掩盖技术短板，可以做黑夜场景，霓虹灯效，或是古风油灯烛影，实现成本更低。白天则要处理光照投影、材质交互、环境动态。唯独阴天最难，既要还原潮湿的材质质感与厚重氛围，又不能整体过暗，还得体现光线交互，把细节完整呈现出来。",
-     "href": "",
-     "img": "https://image.gcores.com/b1b0c270d8df8265adeaaf75199ad76f-1561-868.png"
-    },
-    {
-     "at": 252,
-     "title": "内敛的控制",
-     "content": "钟馗这支 PV 能感受到一种内敛克制。技术力明明更强，却刻意收敛了表现力。没有炫目的法术特效，没有华丽服饰，全程避开高饱和度的华丽视觉输出。",
-     "href": "",
-     "img": "https://image.gcores.com/968b87d073ac68f2c28df1dea063d05a-1555-871.png"
-    },
-    {
-     "at": 316,
-     "title": "镜头调度水准提升",
-     "content": "虽然表现克制，但运镜极其讲究。从过场到战斗无缝衔接，电影感爆棚。相比之前简单的正反打，这次运镜复杂度全面提升。",
-     "href": "",
-     "img": "https://image.gcores.com/95e1111684c13f9fb7344934cdeae780-1559-871.png"
-    },
-    {
-     "at": 352,
-     "title": "敌人配置的变化",
-     "content": "最大变化在敌兵配置，开局即多人混战，纯剑术格斗，未用法术。格挡和闪避的反馈极其丰富，动作交互和敌兵布局大幅提升。",
-     "href": "",
-     "img": "https://image.gcores.com/b35a4e1d9e0fcb8f873562db1d2bdad0-1555-865.png"
-    },
-    {
-     "at": 428,
-     "title": "一言以蔽之——藏",
-     "content": "一般都说\"藏拙\"，现在成了\"藏锋\"了。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 487,
-     "title": "大胆的猜测",
-     "content": "钟馗这次可能不仅仅是一款拥有线性关卡的游戏，其关卡设计或许会有突破性的新尝试。",
-     "href": "",
-     "img": "https://image.gcores.com/7564f4cc66ae736cb39c21ccd4345caa-1561-865.png"
-    },
-    {
-     "at": 691,
-     "title": "跟首曝预告相去甚远",
-     "content": "不能说完全不一样，只能说一点重复都没有。",
-     "href": "",
-     "img": "https://image.gcores.com/d066aec3fdcab2f06cf66b118215b1b7-1564-871.png"
-    },
-    {
-     "at": 780,
-     "title": "这次玩家扮演的是谁",
-     "content": "在之前黑猴里，玩家扮演的是天命人，并不是真正的悟空，而这次钟馗，玩家扮演的似乎就是钟馗本馗。",
-     "href": "",
-     "img": "https://image.gcores.com/6c8a60c9b8b20a49dc4b125e88efc330-1565-865.png"
-    },
-    {
-     "at": 868,
-     "title": "没有强烈的使命感",
-     "content": "似乎并没有一个特别强烈的驱动力，促使玩家踏上某段旅程。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 962,
-     "title": "跳钟馗",
-     "content": "跳钟馗是中国流传四百多年的古老傩舞，源于唐代钟馗捉鬼传说，表演者戴面具、持宝剑，通过跳跃挥剑等动作驱邪逐疫、祈福纳吉。它分南北两派——北派（陕西）刚健豪放，南派（徽州）细腻婉转——多在端午和春节演出，寓意除五毒、镇宅辟邪。作为中国傩文化的活化石，\"钟馗文化\"已随端午节列入世界级非物质文化遗产。",
-     "href": "",
-     "img": "https://image.gcores.com/953df76a99ecd7fa35b36fe4e97b128a-512-384.jpg"
-    },
-    {
-     "at": 976,
-     "title": "门神钟馗",
-     "content": "武判即钟馗，作为镇鬼驱邪之神，始于唐代。旧时民间习俗，在端午节时张贴“钟馗图”以驱鬼避邪。民间将钟馗称为“判官”。民间传说钟馗秉性刚直，因貌丑而不得举进士，触阶自尽。死后誓要斩除妖孽以安天下。唐玄宗梦其事，命画家吴道子绘其像悬于堂，以祛除邪祟，民间效仿，将“钟馗图”亦当作门神贴用。古时画钟馗皆衣着蓝袍，民间年画为了象征吉利，易蓝裳为红袍。此对钟馗皆穿红蓝相间吉服，单手持剑，目视空中飞来的蝙蝠，取“福在眼前”或“恨福来迟”之意，使钟馗既能驱鬼又送福到人间。",
-     "href": "https://www.gmfyg.org.cn/cloud/shenzhouyingchun/collection-130.html",
-     "img": "https://image.gcores.com/2937c61e62267701ef14225ecc445d16-551-497.png"
-    },
-    {
-     "at": 1027,
-     "title": "笏板（hù bǎn）",
-     "content": "学名是朝笏，又称手板、玉板、朝板，是中国古代臣下上殿面君时的工具，其用途首先是作为礼仪之用，众臣在朝中手执朝笏以示对皇帝的尊敬；亦可作为记载大事之用，众臣遇到朝政大事或对皇帝禀报国事时，便写在朝笏上，以作备忘之用，是古代中国官员使用时间最长的一种办公用品。",
-     "href": "",
-     "img": "https://image.gcores.com/4aa09ab319279f7b1ab22f6913e08efd-536-548.webp"
-    },
-    {
-     "at": 1082,
-     "title": "虬髯",
-     "content": "蜷曲的胡须，特指颊须。",
-     "href": "",
-     "img": "https://image.gcores.com/a4646e07efe705b5a112db55ccc7b570-215-200.png"
-    },
-    {
-     "at": 1120,
-     "title": "《钟馗全传》",
-     "content": "《唐钟馗全传》是明代无名氏撰长篇小说，四卷，三十五回。又名《钟馗斩妖传》《钟馗降妖传》。 [1]该书成书于明代万历年间。\n其内容叙述唐玄宗时海州钟惠之妻谭氏梦吞红日，生下一子，取名钟馗。钟馗从小面貌奇异，乐善好施，玉帝命天使赐之笔剑，以纪人间善恶，收天下妖魔。后钟馗赴京应试，中头名状元，唐皇嫌其貌丑，逐黜不用，钟馗愤而触阶身亡。死后的钟馗奉玉帝之命游诸地狱，稽查善恶，并屡降妖鬼。唐皇诏吴道子图钟馗像供奉于内廷，敕封护国佑民降妖大元帅。全书由一则则长短不一的故事组成，故事结构单一。",
-     "href": "",
-     "img": "https://image.gcores.com/b8611b04edac96921bb564f55baa69c4-474-705.webp"
-    },
-    {
-     "at": 1147,
-     "title": "杜平",
-     "content": "钟馗一个同乡好友，此人以“乐善好施”闻名乡里，到了科举之年，杜平馈赠银两资助钟馗与其一起赴京应试。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1157,
-     "title": "钟馗嫁妹",
-     "content": "钟馗嫁妹是中国民间传说故事，自五代起成为绘画题材，并成为戏剧等艺术创作的重要题材。\n故事讲述了钟馗因相貌丑陋被免去状元，撞阶而死后，为报答好友杜平安葬之恩，将妹妹许配给杜平。",
-     "href": "",
-     "img": "https://image.gcores.com/975638215da14aeb1345281447fe64fc-536-521.webp"
-    },
-    {
-     "at": 1213,
-     "title": "五鬼闹钟馗",
-     "content": "五鬼闹钟馗，又叫五鬼闹判，是明清流传很广的钟馗故事。五只恶鬼设计灌醉、戏弄钟馗，小说里恶鬼被诛杀；民间戏曲则是五鬼被收服，成为钟馗的随从。它借诙谐打闹表达邪不压正，常见于年画与民间傩舞表演。\n\n详细内容请跳转至老白之前的一期钟馗机浪节目进行收听。",
-     "href": "https://www.gcores.com/radios/203394",
-     "img": "https://image.gcores.com/8a210f4625546dfdb506d5bfb5bc6cc8-1102-912.png"
-    },
-    {
-     "at": 1249,
-     "title": "河北梆子",
-     "content": "河北梆子，北京市、天津市、河北省传统戏剧，国家级非物质文化遗产之一。河北梆子是河北省最具代表性的地方声腔剧种，又名京梆子、直隶梆子、卫梆子、秦腔等。\n清代中叶流入北京的秦腔、山西梆子与河北地区方言、民间音乐相结合，于清道光年间正式形成。鼎盛时期，曾流行于北至今蒙古人民共和国的乌兰巴托，南至广州，东至今俄罗斯的海参崴，西至新疆的广大区域，后影响范围缩小，目前主要流行于河北、北京、天津及山东、东北的部分地区。声腔音乐属板腔体，演唱时以梆子击节，以板胡、笛、梆子、笙等乐器伴奏，音调于高亢激越之中时时透出委婉凄楚的风格，擅长表现慷慨悲壮的情绪。传统剧目有《宝莲灯》《杜十娘》《蝴蝶杯》《窦娥冤》等，现代剧目代表作品有《李保国》《牺牲》等。",
-     "href": "",
-     "img": "https://image.gcores.com/3ae2f526c94c26741b79590fd8d56409-536-707.webp"
-    },
-    {
-     "at": 1258,
-     "title": "裴艳玲",
-     "content": "裴艳玲，女，汉族，1947年8月出生，原名裴信，河北肃宁人，中共党员，第六至九届全国政协委员 ，中国戏曲表演艺术家，一级演员，第二批国家级非物质文化遗产项目河北梆子代表性传承人，河北省戏剧家协会主席。",
-     "href": "",
-     "img": "https://image.gcores.com/9f90927613f61308769f4e3b45a234b6-536-713.webp"
-    },
-    {
-     "at": 1273,
-     "title": "书剑沦落在乡井",
-     "content": "钟馗的这个选段里边，最开始出场的时候就是一个落魄的书生。",
-     "href": "https://www.bilibili.com/video/BV1pC4y1S7MU/?vd_source=49efa2577876430ac86104128c71721d",
-     "img": "https://image.gcores.com/5a4e86d7314a28d15389fcf1c930290a-906-864.png"
-    },
-    {
-     "at": 1396,
-     "title": "人鬼神之间的交汇点",
-     "content": "在民间叙事中，钟馗是人、鬼、神三界的交汇角色，死后蒙天神垂怜，入酆都成为判官，再施展神力重返阳间缉拿鬼魅。可以预期在游戏中玩家将见证这个角色的成长。",
-     "href": "",
-     "img": "https://image.gcores.com/b0cea0dcd5e53b6c006c6a4d3a70cfb3-536-1007.webp"
-    },
-    {
-     "at": 1488,
-     "title": "《太上洞渊神咒经》",
-     "content": "《太上洞渊神咒经》是一部古代著作，作者不详，简称《神咒经》，二十卷。杜光庭序称，西晋末，太上道君以《神咒经》授金坛马迹山道士王纂。\n书中讲真君出世、天下太平的思想，认为在这末世劫运的大动乱之後，当有真君出世，圣贤及仙人道士为其辅佐，使天下大乐，道法兴盛，人更益寿。为研究魏晋道教政治思想的参考文献。",
-     "href": "",
-     "img": "https://image.gcores.com/43e38fbd4b5488270af7bd62f6bfa013-694-924.png"
-    },
-    {
-     "at": 1564,
-     "title": "钟馗和端午",
-     "content": "挂钟馗像是中国传统节日端午节的习俗之一，主要流行于江淮地区，以悬挂画像形式镇宅驱邪，常与天师符、雄黄酒并列为辟邪三宝。",
-     "href": "",
-     "img": "https://image.gcores.com/931657f2a4265e5cdeb2fddb0482ceba-682-1024.jpeg"
-    },
-    {
-     "at": 1646,
-     "title": "《燕京岁时记》",
-     "content": "《燕京岁时记》是清代满洲镶黄旗文人富察敦崇撰写的北京岁时风俗杂记，成书于光绪三十二年（1906年），1961年由北京出版社整理再版，收录于《北京古籍丛书》系列。该书基于作者对北京民俗的实地观察，系统整理清代北京地区节令习俗、市井活动与宫廷礼仪，并与潘荣陛《帝京岁时纪胜》合编互证。\n全书按四季节令编排一百四十六则条目，涵盖元旦祭神、冬至赐膳、端午采药等岁时活动，兼载蛐蛐豢养、春牛制作等贵族消遣与民间技艺。内容融合文献考据与市井见闻，既引述《荆楚岁时记》等典籍追溯民俗源流，也记录酸梅汤制法、破五禁忌等生活细节，同时包含作者对评书、大鼓等市井文化的批判态度。该书现存1961年初版本及多语种译本，为研究晚清北京社会风貌提供重要史料。",
-     "href": "",
-     "img": "https://image.gcores.com/b96055078f1a64c00a5486a9f2e073bf-456-517.webp"
-    },
-    {
-     "at": 1700,
-     "title": "红袍、花脸、持剑",
-     "content": "端午专用的朱拓钟馗——就是单色纸、朱砂拓印。",
-     "href": "",
-     "img": "https://image.gcores.com/e06785334bcde6d238f0378e7e9bf1eb-452-998.jpg"
-    },
-    {
-     "at": 1795,
-     "title": "《钟馗宝诰》",
-     "content": "《钟馗宝诰》是道教用于赞颂钟馗的诰文，常在民俗科仪、跳钟馗时诵读。\n志心皈命礼。终南进士，镇国将军。声若暴雷而射邪山谷，目如巨电而围驾宫围。偕敬德秦公作将魔之尉，同神荼郁垒为啖鬼之神。号令三千鬼卒，魑魅丧胆侵惊。驱驰百万神兵，魍魉寒心失色。标名虎榜，护驾龙宫。御赐状元，官封都判。赫赫厥声，濯濯威灵。后封校尉九州岛，岛岛按察。权司夏令，护化之神。祛邪斩鬼大将军，终南铁面神君 ，扫荡妖氛天尊。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 1976,
-     "title": "真实的钟馗",
-     "content": "\"现实主义神话\"的钟馗，有点神，但不是那么神。",
-     "href": "",
-     "img": "https://image.gcores.com/29a868daa614f8c217375b4dd9b32730-1554-865.png"
-    },
-    {
-     "at": 2044,
-     "title": "第一次展现武器",
-     "content": "首曝预告中钟馗只是亮相，贺岁短片也仅展现了吃饭的场景，而这次是首次呈现拿起武器战斗的画面。",
-     "href": "",
-     "img": "https://image.gcores.com/834c1ecd85d7c39373fb22afb2f19ab7-1557-866.png"
-    },
-    {
-     "at": 2090,
-     "title": "天师道的白山正",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/67bbbcf7f9820757d861a374bd938a46-1210-677.png"
-    },
-    {
-     "at": 2113,
-     "title": "剑和符",
-     "content": "\"剑为符之威，符为剑之令\"。",
-     "href": "",
-     "img": "https://image.gcores.com/010f5becf541067c88230ded5dbcecca-445-694.webp"
-    },
-    {
-     "at": 2229,
-     "title": "《道法会元》",
-     "content": "《道法会元》为明代《正统道藏》正一部收录的道法书文汇编，是《道藏》中篇幅第二长的文献，未署编纂者，但总体可判断为清微派道人所编。根据清微派道士赵宜真（？～1382年）相关记载推断，该典籍成书于其逝世后至明英宗正统十年（1445）《道藏》付梓之前的时段之内，与明代帝王崇道体系下《道藏》编纂密切相关。\n全书共268卷，汇集了上溯唐末五代下至明初的清微派、神霄派、正一派等符箓派文献，涵盖符法咒术、修炼秘诀、斋醮仪轨等百余种道法。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2375,
-     "title": "太极剑",
-     "content": "太极剑是太极拳运动的一个重要内容，兼有太极拳和剑术两种风格特点，一方面它要像太极拳一样，表现出轻灵柔和，绵绵不断，重意不重力，同时还要表现出优美潇洒，剑法清楚，形神兼备的剑术演练风格，也是太极中的短兵器之一，代表是京朝派杨门太极剑。",
-     "href": "",
-     "img": "https://image.gcores.com/80f02b0f686a2f215f7d0d9dc97b7e7b-536-804.webp"
-    },
-    {
-     "at": 2503,
-     "title": "《太上洞玄灵宝五符序》",
-     "content": "“古灵宝经”之一，约成书于魏晋之际，晋葛洪《抱朴子内篇》已数引其文。原本一卷，东晋末南朝初分作三卷，陆修静《灵宝经目》有著录。今《正统道藏》本三卷，源于南北朝古本，收入洞玄部神符类。卷首载〈五符序〉一篇，详述“灵宝五符天文”源出始末。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2620,
-     "title": "《天师钟馗》94版",
-     "content": "《天师钟馗》是由新加坡和中国台湾合拍，区玉盛、郭令送执导，赵志坚编剧，金超群、范鸿轩、杨丽菁、林心如、孙兴等主演的古装武侠剧。全剧共85集，分为《杨贵妃》、《倩女情仇》等14个单元。本剧的制作费高达6000万台币，约合2000万港币左右。\n该剧以钟馗为核心，讲述了其捉鬼伏妖、伸张正义的故事，剧情围绕多个独立的单元故事展开。",
-     "href": "",
-     "img": "https://image.gcores.com/4ccdb5d0f264c4571ff4ae7769295a7c-536-740.webp"
-    },
-    {
-     "at": 2631,
-     "title": "《天师钟馗》10版",
-     "content": "《天师钟馗》是由浙江华策影视股份有限公司出品，潘文杰、罗灿然、邓庆联合执导，陈世龙、半帆编剧，欧阳震华领衔主演。\n该剧由古代神话传说改编 。该剧分为《美丽之罪》《血色鸳鸯》《青蛇有泪》《人鱼痴恋》《慧剑问情》《钟馗嫁妹》6个单元，讲述了钟馗和结义兄弟柳含烟、王富曲三人在人间降妖除魔、惩恶扬善、伸张正义的传奇故事。",
-     "href": "",
-     "img": "https://image.gcores.com/c2d34ed0d3d07a33610b69cd6a03ffa2-536-753.webp"
-    },
-    {
-     "at": 2694,
-     "title": "《三侠五义》",
-     "content": "原名《忠烈侠义传》，清代长篇侠义公案小说，全本共一百二十回，首题“石玉昆”述。三侠五义堪称中国武侠小说的开山鼻祖。作为中国第一部具有真正意义的武侠小说，版本众多。",
-     "href": "",
-     "img": "https://image.gcores.com/c87121e76c80374ff71458ee0ff5a7fd-363-363.webp"
-    },
-    {
-     "at": 2759,
-     "title": "《人鱼痴恋》",
-     "content": "《人鱼痴恋》是《天师钟馗》单元故事。鲤鱼精晓莲和书生张真相恋触犯天条，被冰封三百年。龙太子龙剑爱慕晓莲，刑满后放她重回人间寻找张真转世赵正峰。河蚌精何敏从中作梗，龙剑又误绑姻缘红线，令赵正峰移情他人。钟馗出手剪断红线，赵正峰恢复本心。晓莲为救爱人耗损内丹变成半妖，钟馗被其真情打动，成全了这对恋人。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3041,
-     "title": "钟馗杀鬼传说",
-     "content": "讲述钟馗作为一位斩鬼除魔的“打工人”，在崂山杀鬼的故事。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3261,
-     "title": "崂山",
-     "content": "崂山，古代又曾称牢山、劳山、鳌山等，位于山东省青岛市崂山区，是中国旅游名山，有海上“第一名山”之称，总面积446平方千米。",
-     "href": "",
-     "img": "https://image.gcores.com/1b200c952c8e37ad3cf131b301695b85-2851-1906.jpg"
-    },
-    {
-     "at": 3309,
-     "title": "不同的钟馗习俗",
-     "content": "期待游科这次会跟玩家讲一个如何与众不同的钟馗故事。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3466,
-     "title": "没有主线，吗？",
-     "content": "游戏肯定得有一个核心故事，就看游戏科学会如何去编织它了。",
-     "href": "",
-     "img": "https://image.gcores.com/c2fae239e5830515ac73bb36fa24d377-1561-870.png"
-    },
-    {
-     "at": 3514,
-     "title": "《钟馗论》作者刘锡诚的一句话",
-     "content": "“钟馗是从人而鬼，又成为神，然后他没有停留在神位上，他从神又回到了人间。”",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3655,
-     "title": "重剑无锋，大巧不工",
-     "content": "相对于黑猴呈现出了指数级的进化，狠狠期待了~",
-     "href": "",
-     "img": "https://image.gcores.com/05fd125791ad6e55e49da4b5b4efa457-1550-861.png"
-    },
-    {
-     "at": 3880,
-     "title": "认真做事的典范代表",
-     "content": "之前是跟别人证明自己，现在就是完全跟自己较劲。",
-     "href": "",
-     "img": "https://image.gcores.com/f7ae834af361ba7727c6f754a51077e7-1555-846.png"
-    },
-    {
-     "at": 4009,
-     "title": "还要等几年",
-     "content": "急急急急急！",
-     "href": "",
-     "img": "https://image.gcores.com/bda97039019ce18dcbea15bd6fd8c818-1078-649.png"
-    },
-    {
-     "at": 4069,
-     "title": "感谢收听",
-     "content": "感谢收听本期节目！我们下期节目再见~",
-     "href": "",
-     "img": ""
-    }
-   ],
-   "length": 66305999,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218561.json"
   }
  }
 }
