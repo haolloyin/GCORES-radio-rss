@@ -1,5 +1,474 @@
 {
  "items": {
+  "223161": {
+   "id": "223161",
+   "guid": "gcores-radio-223161",
+   "title": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事",
+   "category_raw": "Gadio Story",
+   "category": "Gadio Story",
+   "published_at": "2026-12-13T23:00:00+08:00",
+   "duration": 4356,
+   "audio": "https://alioss.gcores.com/uploads/audio/38465695-58cb-4153-80f0-76771c0e16a0.mp3",
+   "page_url": "https://www.gcores.com/radios/223161",
+   "image": "https://image.gcores.com/f88e76e0cd516fd67ba98cf3e1465b7e-1600-900.jpg",
+   "summary": "《影之刃零》系列故事节目收官一期，从江湖中的人物与情感切入，聊这个世界的人情故事，并回应原版《血雨》中相关情节的疑问。",
+   "content_html": "<p>本期时间轴制作：天行</p>\n<p>本期节目将是《影之刃零》系列故事节目的收尾。</p>\n<p>之前几期节目我们聊的都是这个江湖的骨架，这次我们来聊聊这个世界的灵魂——那些身处局中的人与情。</p>",
+   "participants": [
+    "说书人Jerry",
+    "四十二",
+    "肉肉引擎！"
+   ],
+   "media_id": "23621",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场",
+     "content": "欢迎收听本期节目！您现在听到的是来自薄彩生老师的《铁玉合璧》。",
+     "href": "",
+     "img": "https://image.gcores.com/863b4da2f21924d4cc0437f7dda959cc-250-250.jpg"
+    },
+    {
+     "at": 36,
+     "title": "最后一期",
+     "content": "往期回顾：行走江湖前你需要知道的事儿",
+     "href": "https://www.gcores.com/albums/365",
+     "img": "https://image.gcores.com/ee792498ce3dda02307a45b913cae317-560-560.jpg"
+    },
+    {
+     "at": 51,
+     "title": "《星际战甲》",
+     "content": "《星际战甲》（Warframe）是一款由Digital Extremes开发并发行，免费游玩的 第三人称射击动作角色扮演 多人在线游戏。\n\n在《星际战甲》（Warframe）中，玩家扮演一名天诺战士。天诺是一群古老的战士，他们从长达数个世纪的沉睡中苏醒，来到了遥远的未来，发现自己身处起源星系，与不同的派系交战。天诺使用名为“战甲”（Warframe）的生物机械战斗单位，以及各种武器和技能来完成任务。虽然游戏中的许多任务都采用程序生成的关卡，但也包含类似其他大型多人在线游戏的大型开放世界区域，以及一些关卡设计固定的剧情任务。游戏融合了射击、近战、跑酷和角色扮演等元素，玩家可以通过升级装备来提升天诺战士的能力。游戏包含玩家对抗环境（PVE）和玩家对抗玩家（PVS）两种模式。",
+     "href": "https://www.gcores.com/radios/192701",
+     "img": ""
+    },
+    {
+     "at": 75,
+     "title": "《Soulframe》",
+     "content": "Soulframe是一款即将推出的免费动作 角色扮演 多人 在线游戏，由Digital Extremes开发和发行。\n\n《Soulframe》的故事发生在阿尔卡（Alca ）——一个充满自然气息和古老妖精魔法的世界。然而，阿尔卡正遭受来自遥远宇宙的科技高度发达的殖民势力奥德（Ode）的暴力占领。他们的雇佣兵“闲散者”（Sinecure）从天空之塔降临，企图剥夺阿尔卡的血肉，并按照他们腐化的家园理念重塑这个世界。\n\n玩家将扮演使者——一位身披蓝色契约之臂的战士，这臂臂蕴含着远古精灵的魔法，他致力于保护阿尔卡及其子民免受外敌侵扰。使者曾是颂歌的奴隶，如今他必须赎罪，并努力重建与世界的联系。",
+     "href": "",
+     "img": "https://image.gcores.com/ee2e83f2aa5ff9cb4fbc83601dd56832-2560-1436.png"
+    },
+    {
+     "at": 151,
+     "title": "又是类魂",
+     "content": "魂老将",
+     "href": "",
+     "img": "https://image.gcores.com/9887d539e2cf61057d02300170fd3202-1206-599.jpg"
+    },
+    {
+     "at": 246,
+     "title": "框架",
+     "content": "影之刃世界观里的细节——那些朝廷、天书，它们都是怎么来的；还是那些阴谋诡计、那些错综复杂的迷局——本质上，都是一个 frame，是一个有着精密构造的框架。\n\n而置身在这个框架里的，是那些无可奈何的人：侠客、匪徒、才子佳人。他们之间的这些爱恨情仇，才是一个武侠世界里的灵魂。",
+     "href": "",
+     "img": "https://image.gcores.com/bf1adc20e55a0585189eb8cc7fad5613-1088-612.webp"
+    },
+    {
+     "at": 321,
+     "title": "虚空大人",
+     "content": "组织能够在暗中威慑武林，靠的不仅仅是横行江湖的武力，还有遍布各地的情报网络。而在组织的七位冥使之中，分管情报网络的，就是这位虚空大人。\n\n而虚空之所以能够掌握整个武林的情报往来，是因为几乎所有的大型青楼和赌坊中，都有虚空埋下的暗桩。而且，她还是武林中最大的青楼——金玉阁的主人。\n\n图为旧版虚空大人的立绘。",
+     "href": "",
+     "img": "https://image.gcores.com/30a96d251c7a84a834960fc101f8bb22-333-552.png"
+    },
+    {
+     "at": 384,
+     "title": "茅山后人",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/e2611f0b02a1c76a9a34f1d0f9b8a83d-300-351.jpg"
+    },
+    {
+     "at": 439,
+     "title": "金玉阁",
+     "content": "天外神仙客，海上金玉阁。",
+     "href": "",
+     "img": "https://image.gcores.com/0d440d0a3aa6bd34fd6cdd136697c39b-558-358.jpg"
+    },
+    {
+     "at": 516,
+     "title": "形象转变",
+     "content": "《影之刃零》游戏中的虚空大人",
+     "href": "",
+     "img": "https://image.gcores.com/3d25c8c267eb9e59f5fec9d152916d98-1280-720.jpg"
+    },
+    {
+     "at": 625,
+     "title": "红白娘子",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/3b514e723013039c9d9652ce58bd8f37-475-793.png"
+    },
+    {
+     "at": 686,
+     "title": "跑了",
+     "content": "朝如青丝暮成雪",
+     "href": "",
+     "img": "https://image.gcores.com/8f3c04a031cc438e1ae3b51ec52e45e3-1280-720.jpg"
+    },
+    {
+     "at": 790,
+     "title": "侧写",
+     "content": "很难想象这件事情不是组织在背后下的黑手。",
+     "href": "",
+     "img": "https://image.gcores.com/26962d9f1e7869e5a695cbc40270538d-1334-750.jpg"
+    },
+    {
+     "at": 826,
+     "title": "红白娘子",
+     "content": "在《雨血：蜃楼》的故事里面，红白娘子一路逃到了南武林的墓山。在这里，她们阴差阳错地吸收了百来年的冤魂之气，最后学会了一套操纵鬼火的本事，成了游戏里面一个很难处理的双人BOSS。\n\n在《影之刃零》这游戏的中后期，同样出现了两个很难处理的 BOSS，她们不仅擅长歌舞音律，而且还会使用一手鬼火。只不过现在，她们的名字变成了——骨婉约和烟千岁。",
+     "href": "",
+     "img": "https://image.gcores.com/223df699eb8478a855f850b328721925-280-429.webp"
+    },
+    {
+     "at": 1000,
+     "title": "四凶斧",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/7067d8dea78a6c5b004288c9d16d2665-2560-1440.jpg"
+    },
+    {
+     "at": 1092,
+     "title": "反转",
+     "content": "十一年前，四凶斧行走江湖的时候，无意间撞破了一桩血案：一名武林人士，奸杀了一名女子。这人不是别人，正是正道联盟的魁首、凌云九座中的明大掌门。\n\n丑事被人撞破，明大掌门毫无悔过之意。回到宗门之后，立刻颠倒黑白、血口喷人，把他们兄弟四个打成了“嗜血成性的武林大患”。从此之后，他们就被正道联盟一路追杀。",
+     "href": "",
+     "img": "https://image.gcores.com/81760414f8047e5c8b592ccaf6a61aef-1920-1080.png"
+    },
+    {
+     "at": 1192,
+     "title": "恶心！",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/95e5446a18c50b000ee53d5dc60d9b3f-690-419.jpg"
+    },
+    {
+     "at": 1240,
+     "title": "梅谷湖",
+     "content": "在十几年前，梅谷湖上面曾经有一个新起的乐坊，修得是灯红酒绿、华彩异常，里面请了各路名伶乐师，往来的京畿贵胄、武林豪杰也是络绎不绝。",
+     "href": "",
+     "img": "https://image.gcores.com/d1bdf5d0e33e8156b12cb8f79f7be2d7-1920-1080.jpg"
+    },
+    {
+     "at": 1356,
+     "title": "杀人灭口",
+     "content": "在一个月黑杀人夜，几名刺客接连杀入梅谷湖上的乐坊，直奔烟儿姑娘的厢房而去。\n\n烟儿和她的一众婢女，都是手无缚鸡之力的弱女子，怎么是这些刺客的对手呢？万念俱灰之下，她带着还没出世的孩子，从乐坊的窗户一跃而下，一头扎进了冰冷的湖水。",
+     "href": "",
+     "img": "https://image.gcores.com/5f591a7079d7b53c673785fe7698c307-1920-1080.png"
+    },
+    {
+     "at": 1413,
+     "title": "烟千岁",
+     "content": "烟儿姑娘并没有死。她被幻术师一脉的至高者给搭救了，还被收入门下，得名“烟千岁”，传授了她一套用琴音操纵杀气的本事。\n\n在很多年之后，烟千岁才知道：原来当时搭救她的至高者，图的就是她怀里的、武林高手的孩子。\n\n一直以来，他用尽各种办法供养这个位于里世界的通道。阴差阳错之下，他发现：原来武功高强之人的血脉，是供养这个通道最好的养料。",
+     "href": "",
+     "img": "https://image.gcores.com/0fdf0080e61cd4f6ff7c99ba59813ebe-1920-1080.png"
+    },
+    {
+     "at": 1574,
+     "title": "骨婉约",
+     "content": "婉儿武功平平，却生得一副好嗓子。闲暇的时候，喜欢给大伙唱个戏，助助兴。渐渐地，婉儿对一个少侠心生爱慕。这少侠名叫魏三船，是正道三杰里墨玑子的高徒。\n\n魏三船也是个敢爱敢恨的性格，他早就喜欢上了婉儿。终于有个机会，两个人互诉衷肠，确认了心意，很快就在一起了。没有怪面作乱的时候，魏三船就会牵着婉儿的手，一同去看湖景。\n\n但是好景不长。庞镇来了一位幻术师一脉的大能——至高者。至高者的弟子在庞镇展示了神乎其技的绝活：用琴音制造万千幻境，美轮美奂。看到这样的绝技，婉儿也忍不住心生向往。于是她做了自己人生中最错的一个决定：改拜幻术师一脉的至高者为师。\n\n至高者表面上仙风道骨，教给婉儿的是一套“戏声与幻法结合”的奇术。但实际上，这还是一套类似于杀气改造的法门。等婉儿发现自己的脸变得日渐扭曲、杀气越来越难以抑制的时候，已经太晚了。",
+     "href": "",
+     "img": "https://image.gcores.com/38ba102b70ffbfdf40f12bb36be16d1d-646-309.jpg"
+    },
+    {
+     "at": 1742,
+     "title": "情况急转直下",
+     "content": "玉音子殒命之后，正道大营改由荒行子掌权。他做的第一件事，就是有意排挤师弟墨玑子的门徒。魏三船他们当然不服，可想要上报师门的时候，却发现师父墨玑子已经失踪。",
+     "href": "",
+     "img": "https://image.gcores.com/2378e8b50a8a39fee3268d3399cf1000-1920-1080.png"
+    },
+    {
+     "at": 1805,
+     "title": "共赴庞镇",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/15bf3d935b6dd13995b482c423b84264-1920-1080.png"
+    },
+    {
+     "at": 1853,
+     "title": "分道扬镳",
+     "content": "婉儿收到信的时候，正道大营已经是怪物横行。昔日的正道人士，现在一个个都变成了脸上只留一张空洞的凶徒。\n\n魏三船和几个师兄弟一同写了一封血书，准备出逃。血书里痛斥荒行子的叛徒行径，说他借龙体之术行杀气改造邪法，蛊惑同道，其心可诛。\n\n随后，他们用墨玑子留下的大门钥匙，将大营封锁，试图把这群不人不鬼的东西拦在里面。\n\n他这一路，同样是艰难险阻。最后，他对几位师兄弟说：前路漫漫，在此别过。我早先便与小婉相约，要在庞镇相见，若是不能兑现诺言，辜负于她，我魏三船又算个什么男人？",
+     "href": "",
+     "img": "https://image.gcores.com/e9895f587d35b26521461f41b475a628-1920-1080.png"
+    },
+    {
+     "at": 1954,
+     "title": "戏文残篇·武生词",
+     "content": "“昔日同侪共正道，庞镇诛邪骤生变。 戏台幻术红颜醉，欲焚道牒换戏缘。 惊闻红颜芳容改，急往故地心如焚。 不言重逢只相劝，莫让歧途误此身！”",
+     "href": "",
+     "img": "https://image.gcores.com/8c582c80503dddb23a36b432364ce0c0-1920-1080.png"
+    },
+    {
+     "at": 1999,
+     "title": "戏文残篇·青衣词",
+     "content": "“天地茫茫魂飘荡，寻不见魏郎在哪厢。 红泪弹破如镜水，照我孤影难成双。魏郎传音对我讲，他身困井底多凄凉。 搭救三船出水府，生难成对死也成双。”",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2097,
+     "title": "梁其伟的故事法",
+     "content": "上期节目里聊到的所有的迷局，在这个故事里面都涉及到了：正道高层的腐败、至高者的阴谋、荒行子的背叛。\n\n而且它们串联得很巧妙：我们在第一张地图里就会碰到四凶斧，但是我们直到梅谷湖的时候，才会接上明大掌门这条线；同样的，我们在血色森林会知道魏三船的消息，但是我们直到庞镇才会找到魏三船的尸身；直到正道大营，我们才知道过去究竟发生了什么。",
+     "href": "https://www.gcores.com/albums/365",
+     "img": "https://image.gcores.com/31c81b18d1fa1417893d43c73a210641-560-560.jpg"
+    },
+    {
+     "at": 2154,
+     "title": "《侠》",
+     "content": "",
+     "href": "https://www.bilibili.com/video/BV1PNWD6LE5p/?t=4500s&vd_source=c50c1753d4defc2ea97046d7c12899ef",
+     "img": "https://image.gcores.com/02ea403f164561108331965b5c8783bf-384-216.jpg"
+    },
+    {
+     "at": 2180,
+     "title": "《John Wick》",
+     "content": "《疾速追杀》 （John Wick）是由德里克·科尔斯塔德（Derek Kolstad）创作的虚构媒体系列。该系列以查德·斯塔赫斯基（Chad Stahelski）执导的新黑色动作惊悚电影为核心，由基努·里维斯（Keanu Reeves）饰演。威克是一位传奇杀手，退休后被迫重返犯罪世界。",
+     "href": "",
+     "img": "https://image.gcores.com/cadea74c5a99dd9969ba3d36b5820181-752-1000.jpg"
+    },
+    {
+     "at": 2251,
+     "title": "天然的不平等",
+     "content": "玩家的视角和魂大人的视角，其实在叙事上有很大的差别。",
+     "href": "",
+     "img": "https://image.gcores.com/c3c6bcce972eb876ea424b5fa83a3f18-1920-1080.jpg"
+    },
+    {
+     "at": 2273,
+     "title": "年度最佳动作游戏",
+     "content": "2026年12月11日，由S-Game开发的《影之刃零》在2026年“The Game Awards”颁奖典礼上荣获“最佳动作游戏”奖。",
+     "href": "",
+     "img": "https://image.gcores.com/291a66f2895a5dfc0b0d7a0392d036c2-1746-982.png"
+    },
+    {
+     "at": 2287,
+     "title": "节奏拖沓",
+     "content": "很多玩家在游玩的过程中，对播片的部分逐渐失去耐心了。",
+     "href": "",
+     "img": "https://image.gcores.com/128bcf8c6bf0a868696af573492d15a5-1536-864.webp"
+    },
+    {
+     "at": 2404,
+     "title": "有牛啊",
+     "content": "接下来的故事大家权当一个平行宇宙去听。",
+     "href": "",
+     "img": "https://image.gcores.com/65594f4c434d26615a2991fe57e13235-720-656.jpg"
+    },
+    {
+     "at": 2461,
+     "title": "《雨血》故事",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/b91bebc6c744161f89bc871341caa4a9-280-429.webp"
+    },
+    {
+     "at": 2544,
+     "title": "玄鱼",
+     "content": "勒个就是爱情",
+     "href": "",
+     "img": "https://image.gcores.com/58c5f27fdc84404ad034dcde5da55a7c-800-1280.webp"
+    },
+    {
+     "at": 2572,
+     "title": "左殇棋局",
+     "content": "同样的大漠，同样的结局。",
+     "href": "",
+     "img": "https://image.gcores.com/5a804a6c845b2963fc27854dede63088-1920-1080.jpg"
+    },
+    {
+     "at": 2689,
+     "title": "美人计",
+     "content": "许多年前，玄鱼被自己的亲生哥哥送给蜃楼组织作为人质，被牢牢地关在暗无天日的房间里，以致双目失明。是左殇救出了她，给了她一双新的眼睛、新的目标和新的人生。从此之后，在她心里，便跟定了左殇。",
+     "href": "",
+     "img": "https://image.gcores.com/b88e02f0f392c940bf6be3786c9d0ab7-800-1280.webp"
+    },
+    {
+     "at": 2761,
+     "title": "接上了",
+     "content": "故事来到了《影之刃零》的开头。",
+     "href": "",
+     "img": "https://image.gcores.com/81440deb613f688cd7d96166ffc870aa-617-324.jpg"
+    },
+    {
+     "at": 2799,
+     "title": "闭心之术",
+     "content": "《影之刃零》里的闭心之术，是把心窍整个封死，从此断掉七情六欲；而《雨血》里的闭心之术，是要求被施术者必须本身尽可能无情——这样才能依靠闭心法门，延续生命。",
+     "href": "",
+     "img": "https://image.gcores.com/d27ae9d386b018c9ec14f2d8173d0afb-1196-985.png"
+    },
+    {
+     "at": 2874,
+     "title": "假死",
+     "content": "玄鱼向鬼手要了一份假死药。服下之后，就能假死数日，骗过左殇，这样他便可以执行闭心之术。",
+     "href": "",
+     "img": "https://image.gcores.com/76c596037f3cd64091c3d60c198f3210-800-1280.webp"
+    },
+    {
+     "at": 2949,
+     "title": "挡下一剑",
+     "content": "“组织”四十年七月廿五，左殇于天云台生死桥与魂决斗时，玄鱼为其挡住致命一击而死。\n\n“你救出我那一刻，我的心便从了你。纵使你千夫所指，遭万人憎恨，我也会跟你一辈子。”",
+     "href": "",
+     "img": "https://image.gcores.com/df94e0fb9232ae11d2dedb60b6d90af8-1597-825.png"
+    },
+    {
+     "at": 3046,
+     "title": "更满意",
+     "content": "对梁其伟来说，《雨血》似乎更能体现他心中的武林。",
+     "href": "",
+     "img": "https://image.gcores.com/0f8fa8e8e5877ad1ea2db7a22822ba08-600-337.jpg"
+    },
+    {
+     "at": 3095,
+     "title": "删了",
+     "content": "在《影之刃零》中，玄鱼的剧情被完全删除，左殇的计谋改为用一口能使杀气暴走的钟，诱发魂体内的暗魔天堡血脉，使他杀气失控误杀了沐天邈。",
+     "href": "",
+     "img": "https://image.gcores.com/d6ddaefc25e551896e761ad0037eb777-800-1280.webp"
+    },
+    {
+     "at": 3121,
+     "title": "查克诺里斯",
+     "content": "诺里斯硬汉形象深入民心，自2000年代起网络上流传着大量与他相关的梗，这成为了粉丝间的一股流行文化。以下是一些较为知名的例子：\n\n诺里斯被毒蛇咬到，经过五天极度的痛楚之后，毒蛇终于死去。\n诺里斯与超人打架，输的一方承诺以后内裤穿在外边。\n诺里斯曾经由一数到无限，两次。\n\n我们在网上经常刷到的魂大人笑话正是这个梗的变体",
+     "href": "",
+     "img": "https://image.gcores.com/3c415a6b11cb9a8d565fb163a13cc41f-550-313.jpg"
+    },
+    {
+     "at": 3196,
+     "title": "为什么？",
+     "content": "我这么大个姑娘呢？",
+     "href": "",
+     "img": "https://image.gcores.com/722a1e5e0e3e86b4f191ecdecb93b23b-800-1280.webp"
+    },
+    {
+     "at": 3224,
+     "title": "武侠的内核",
+     "content": "武侠的内核从来不是一成不变的",
+     "href": "https://www.bilibili.com/video/BV1PNWD6LE5p/?t=4500s&vd_source=c50c1753d4defc2ea97046d7c12899ef",
+     "img": "https://image.gcores.com/6042e6f91caaba0e59c5b9812cdbe4dc-1917-1078.png"
+    },
+    {
+     "at": 3280,
+     "title": "香港武侠",
+     "content": "香港文化环境中的武侠带有强烈的反殖民反外来入侵色彩。",
+     "href": "",
+     "img": "https://image.gcores.com/90b1dcc0c5b4a73f5750d8279fbb702d-1280-834.webp"
+    },
+    {
+     "at": 3380,
+     "title": "有所变化",
+     "content": "梁其伟：武侠的内核一直在改变，哪怕是《雨血》和今天的《影之刃零》内核也是不同的",
+     "href": "",
+     "img": "https://image.gcores.com/7d9bbbb291bfcb7e517852d4d73d8e1d-1917-1078.png"
+    },
+    {
+     "at": 3474,
+     "title": "指向自我",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/c9df30ff6986b9d06356c2853a358543-1917-1078.png"
+    },
+    {
+     "at": 3575,
+     "title": "拧巴的人",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/ee7426176a9be21fd0b6b88d37d05778-1917-1078.png"
+    },
+    {
+     "at": 3597,
+     "title": "梁其伟",
+     "content": "从小镇做题家到游戏制作人",
+     "href": "",
+     "img": "https://image.gcores.com/bd2e285d5258de6fc10ae3f371d9ecd4-600-399.jpg"
+    },
+    {
+     "at": 3681,
+     "title": "准备出国",
+     "content": "梁其伟于2003年从海南中学理科实验班毕业，同年考入清华大学建筑系。本科期间，他以Soulframe为网名独立创作《雨血》系列首作《雨血：死镇》，毕业时获优秀毕业论文。由于保研失败，梁决定赴耶鲁大学攻读建筑学硕士。",
+     "href": "",
+     "img": "https://image.gcores.com/e920c8876ad291220cf4869f9aae887a-720-1080.jpg"
+    },
+    {
+     "at": 3748,
+     "title": "耶鲁时光",
+     "content": "梁其伟于耶鲁大学(YALE UNIVERSITY)建筑学院攻读建筑学硕士学位，就读期间曾先后担任耶鲁建筑学院“电影与建筑(Film Architecture)”及“建筑研究生设计专题(MARCHI Design Studio)”教学助理，数字媒体实验室(Digital Media Office)研究员及耶鲁建筑学院年度展览分展召集人。\n\n梁其伟曾工作于荷兰著名事务所UNstudio，参与其在中国的大型项目杭州来福士广场的参数化设计部分并担当项目组与中国方面的联系人，此前他工作过的事务所包括北京的MAD建筑事务所及清华大学建筑学院徐卫国工作室。\n\n图为梁其伟为雅马哈设计的概念钢琴",
+     "href": "",
+     "img": "https://image.gcores.com/dca6757c0e93e7a09d4fd206d01d7a67-599-328.webp"
+    },
+    {
+     "at": 3828,
+     "title": "回国做游戏",
+     "content": "2011年，梁其伟回国创办灵游坊。他创作了《雨血》系列，后来发展为《影之刃》系列。",
+     "href": "",
+     "img": "https://image.gcores.com/5a3a76a02400111b225834327adb909a-600-337.jpg"
+    },
+    {
+     "at": 3920,
+     "title": "《黑神话》公布",
+     "content": "2020年8月20日，Game Science公布了《黑神话：悟空》，并发布了一段预告片，展示了早期版本的游戏画面。",
+     "href": "",
+     "img": "https://image.gcores.com/19975670f0b8a8b984607e8679d17d15-1920-1080.avif"
+    },
+    {
+     "at": 4019,
+     "title": "又是类魂",
+     "content": "又是类魂、、、",
+     "href": "",
+     "img": "https://image.gcores.com/a30044a87dbeff4d6b23529359814898-456-438.jpg"
+    },
+    {
+     "at": 4100,
+     "title": "首次游玩",
+     "content": "",
+     "href": "https://www.gcores.com/videos/183295",
+     "img": "https://image.gcores.com/0bd3a050e2043f5551092ca1015c9eb0-1600-900.jpeg"
+    },
+    {
+     "at": 4197,
+     "title": "痛快",
+     "content": "每个人都觉得自己的出装才是最轮椅的，就像真正的武林（",
+     "href": "",
+     "img": "https://image.gcores.com/1a88767c55907d201ce3aa6fa51a1efa-1920-1080.webp"
+    },
+    {
+     "at": 4275,
+     "title": "保持期待！",
+     "content": "相信未来的路会越走越宽",
+     "href": "",
+     "img": "https://image.gcores.com/1838fa154e76bd582d088a318ddfd1ff-590-338.jpg"
+    },
+    {
+     "at": 4312,
+     "title": "结尾",
+     "content": "感谢收听本期节目！您现在听到的是来自暗杠&寅子的《说书人》。",
+     "href": "",
+     "img": "https://image.gcores.com/32c23a24dbf4b8cbdee624f1513311d5-600-600.webp"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 69699410,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223161.json"
+  },
+  "223479": {
+   "id": "223479",
+   "guid": "gcores-radio-223479",
+   "title": "今年TGA有哪些值得关注的全新游戏？【视频播客音频版】",
+   "category_raw": "核电波",
+   "category": "核电波",
+   "published_at": "2026-12-13T19:00:00+08:00",
+   "duration": 2096,
+   "audio": "https://alioss.gcores.com/uploads/audio/c27c08a7-067b-4ced-ae52-7857f9b0afb4.mp3",
+   "page_url": "https://www.gcores.com/radios/223479",
+   "image": "https://image.gcores.com/c53d14047e7137e7b4d275a82ba1fbe3-1600-900.jpg",
+   "summary": "机核视频播客“核电波”本期由Nadya、西蒙、Ryoma围绕今年TGA展开，聊了聊那些将在明年和后年发售、值得关注的全新游戏大作。",
+   "content_html": "<p>欢迎回到“核电波”！看完今年的TGA，来聊聊那些将在明年和后年发售的大作。本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【<a href=\"https://www.gcores.com/link?target=https%3A%2F%2Fspace.bilibili.com%2F39861398%3Fspm_id_from%3D333.1369.opus.module_author_name.click\">核电波</a>】  </p>\n<p>本期主播：Nadya / 西蒙 / Ryoma</p>",
+   "participants": [
+    "Ryoma",
+    "Nadya",
+    "西蒙"
+   ],
+   "media_id": "23630",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 33536746,
+   "chapters_url": ""
+  },
   "223158": {
    "id": "223158",
    "guid": "gcores-radio-223158",
@@ -1050,8 +1519,8 @@
      "img": "https://image.gcores.com/26e4fbe26730ea630f1d645741102a46-1425-1425.jpg"
     }
    ],
-   "tl_checked": 1,
    "length": 123713947,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223158.json"
   },
   "223157": {
@@ -41118,925 +41587,6 @@
    "length": 103916057,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218375.json"
-  },
-  "218376": {
-   "id": "218376",
-   "guid": "gcores-radio-218376",
-   "title": "机洞Vol.33·该远征了",
-   "category_raw": "Gadio Life",
-   "category": "Gadio Life",
-   "published_at": "2026-08-21T23:00:00+08:00",
-   "duration": 4540,
-   "audio": "https://alioss.gcores.com/uploads/audio/e0c98fb6-61ce-4f55-82c6-871e128aea42.mp3",
-   "page_url": "https://www.gcores.com/radios/218376",
-   "image": "https://image.gcores.com/bd4587389ab1d5073dffd91149068d7e-1600-900.jpg",
-   "summary": "机核播客“机洞”第33期，主播们聊骨折后接骨不正需掰断重接的经历、在电子游戏中体验现实中难以经历的事，以及给母亲玩《动森》后她真的投入其中，还有母亲与广场舞伙伴互相攀比的故事。",
-   "content_html": "<p>本期时间轴制作：佟和</p>\n<p>本期聊到的话题：</p>\n<ol>\n<li>骨折之后接骨头没接准还得掰断了重新接……</li>\n<li>在电子游戏里体验人生里体验不到的事。</li>\n<li>给我的母亲玩动森，她真的玩进去了。</li>\n<li>关于我妈这个嫉妒魔女和她的广场舞老年集美们互相攀比的故事。</li>\n</ol>\n<p>本节目“机洞”取自“机核树洞”之意，你的一切生活中的烦恼，从情感工作到打电动打不过去全都可以投稿给“萝萝又卜卜”，我们会找办公室里有阅历的同事来一起阅读你的烦恼，讨论一下相关的话题，但想靠我们解决烦恼可能解决不了一点儿。 投稿方式可以是给萝卜发站内私信，也可以把你的投稿发送到萝卜的邮箱Carrotofrivia@gcores.com      </p>",
-   "participants": [
-    "萝萝又卜卜",
-    "困鼠",
-    "搞搞就是hustle的意思",
-    "肉肉引擎！",
-    "Akihabar"
-   ],
-   "media_id": "22554",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场音乐",
-     "content": "现在播放的音乐是来自《光与影：33号远征队》原声集的《Lumière》。",
-     "href": "https://music.163.com/#/song?id=2692441576",
-     "img": "https://image.gcores.com/3c911624eb06ec1bd3a0ec8cefc2d4c3-3000-3000.jpg"
-    },
-    {
-     "at": 35,
-     "title": "机洞 Vol.33",
-     "content": "欢迎各位听众朋友收听 Gadio Life，本期节目由萝卜、鼠、max、搞搞 以及 引擎主持。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 121,
-     "title": "秋风送爽",
-     "content": "秋天的脚步近了。",
-     "href": "",
-     "img": "https://image.gcores.com/aaca04ae2e3abd47229d14a74e51b88b-554-554.jpg"
-    },
-    {
-     "at": 217,
-     "title": "申德勒加油站",
-     "content": "位于北京市朝阳区光华路甲17号日坛公园南门西侧，毗邻使馆区，因其正宗德式风味被称作“德国驻京办”。",
-     "href": "",
-     "img": "https://image.gcores.com/d8de9ed9a1c308ff9e464c49dd6dd6e6-1200-1080.jpg"
-    },
-    {
-     "at": 301,
-     "title": "香肠拼盘",
-     "content": "看着不错。",
-     "href": "",
-     "img": "https://image.gcores.com/7eaa486660616310e43de89f7b62a577-194-259.jpg"
-    },
-    {
-     "at": 349,
-     "title": "还吃不吃了",
-     "content": "本言论系主播个人观点，不代表机核网观点。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 378,
-     "title": "本土化",
-     "content": "做正宗了还真不一定吃得惯。",
-     "href": "",
-     "img": "https://image.gcores.com/3768fe04d4cfdf1ad7640c1413fbc51f-640-481.jpg"
-    },
-    {
-     "at": 412,
-     "title": "啤酒菜单",
-     "content": "白啤酒、黑啤酒、皮尔森啤酒、维森小麦啤酒……",
-     "href": "",
-     "img": "https://image.gcores.com/6e263ea4f28fcecb489cfa9528363986-1200-1200.jpg"
-    },
-    {
-     "at": 472,
-     "title": "二郎拉面",
-     "content": "连锁日本拉面店，以其分量极大为特色。",
-     "href": "",
-     "img": "https://image.gcores.com/9acf5e1c7c60ee549737504b3a7d5016-1136-852.webp"
-    },
-    {
-     "at": 492,
-     "title": "搞搞的烦恼",
-     "content": "不和别人一起吃饭的理由。",
-     "href": "",
-     "img": "https://image.gcores.com/71a481db59f9c21c0232179dd7a08238-400-283.jpg"
-    },
-    {
-     "at": 716,
-     "title": "尝鲜",
-     "content": "探索世界美食之林。",
-     "href": "",
-     "img": "https://image.gcores.com/6a538f2fd7979e12f6824ac64111fb8d-738-415.jpg"
-    },
-    {
-     "at": 786,
-     "title": "鱼腥草",
-     "content": "一道经典的西南特色凉菜，口感爽脆、风味独特。",
-     "href": "",
-     "img": "https://image.gcores.com/0bd9ecd9f86b7e6a5725086ea1c6d2a0-493-405.jpg"
-    },
-    {
-     "at": 844,
-     "title": "硬着头皮干",
-     "content": "导入有点太生硬了。",
-     "href": "",
-     "img": "https://image.gcores.com/0b151b34c4b3bb34316882a41760d56f-547-365.jpg"
-    },
-    {
-     "at": 854,
-     "title": "约束自己",
-     "content": "别把自己的习惯强加给别人就行。",
-     "href": "",
-     "img": "https://image.gcores.com/abb6965a02d0da213346d6b308b49c25-678-452.jpg"
-    },
-    {
-     "at": 878,
-     "title": "蚕蛹",
-     "content": "市场摊位卖的蚕蛹是东北小孩最初的密集恐惧。",
-     "href": "",
-     "img": "https://image.gcores.com/3c2f6146eaf609beca24c1f1a63630e0-168-299.jpg"
-    },
-    {
-     "at": 913,
-     "title": "毛蛋与活珠子",
-     "content": "毛蛋是孵化失败死亡的死胎，活珠子是健康发育到12-13天的活胚胎。",
-     "href": "",
-     "img": "https://image.gcores.com/01d2471e02b630b138c2d035da03d120-800-800.jpg"
-    },
-    {
-     "at": 940,
-     "title": "实蛋",
-     "content": "东北地区的特色小吃。将鸡蛋液打散，加入适量的食用碱水和盐搅拌均匀，使蛋液颜色变深、产生化学反应，再灌回蛋壳或倒入容器中蒸熟凝固，口感劲道Q弹。",
-     "href": "",
-     "img": "https://image.gcores.com/a24c186dc57d447b402f80fac4f69d1d-447-447.jpg"
-    },
-    {
-     "at": 1027,
-     "title": "中学时期骨折的故事",
-     "content": "滑旱冰时要注意安全！",
-     "href": "",
-     "img": "https://image.gcores.com/8459dc771335d19a3cb58059b8c1f99c-640-409.jpg"
-    },
-    {
-     "at": 1081,
-     "title": "滑旱冰",
-     "content": "双排旱冰鞋的前端有一个橡胶制的刹车塞，用来进行紧急停止、减速或做腾空动作。",
-     "href": "",
-     "img": "https://image.gcores.com/e2d20618eda365d978e0b8613777cf56-298-305.png"
-    },
-    {
-     "at": 1155,
-     "title": "踮脚就是刹车",
-     "content": "芜湖起飞。",
-     "href": "",
-     "img": "https://image.gcores.com/cd5a5228ee0f7070f924eb719c5b13b2-451-680.jpg"
-    },
-    {
-     "at": 1207,
-     "title": "还有高手",
-     "content": "前面可是地狱啊。",
-     "href": "",
-     "img": "https://image.gcores.com/350965c8fb86f4ef6be69611273fc5bc-678-452.jpg"
-    },
-    {
-     "at": 1238,
-     "title": "分筋错骨手",
-     "content": "打——死我也不说。",
-     "href": "",
-     "img": "https://image.gcores.com/4d883383e13ed60ead4065bea97ffc53-754-407.jpg"
-    },
-    {
-     "at": 1260,
-     "title": "接歪了",
-     "content": "二二三四，再来一次。",
-     "href": "",
-     "img": "https://image.gcores.com/68c616c80976754e09d3e39f655e3eb0-640-479.jpg"
-    },
-    {
-     "at": 1307,
-     "title": "没招了",
-     "content": "也欢迎各位听众朋友在评论区分享自己的没招时刻。",
-     "href": "",
-     "img": "https://image.gcores.com/e4f2c24a1d592f17d0cbf729beb3d3db-480-260.webp"
-    },
-    {
-     "at": 1371,
-     "title": "没事儿",
-     "content": "大夫：死不了。",
-     "href": "",
-     "img": "https://image.gcores.com/71baf46213098cf16db36dcd3d2d93fd-380-276.jpg"
-    },
-    {
-     "at": 1428,
-     "title": "打石膏",
-     "content": "一米六一米七。",
-     "href": "",
-     "img": "https://image.gcores.com/ea3ef547116c7b06d63ace71014b1b69-678-452.jpg"
-    },
-    {
-     "at": 1502,
-     "title": "拄拐",
-     "content": "简易外骨骼。",
-     "href": "",
-     "img": "https://image.gcores.com/a3359b7be7f3d9b66dcf9b0bf357a4ff-400-522.jpg"
-    },
-    {
-     "at": 1525,
-     "title": "野马分鬃",
-     "content": "强身又健体。",
-     "href": "",
-     "img": "https://image.gcores.com/93c8e44052b4406146e849f6e7570139-589-690.jpg"
-    },
-    {
-     "at": 1606,
-     "title": "地狱笑话",
-     "content": "矮人也是有腿的！",
-     "href": "",
-     "img": "https://image.gcores.com/f49026e72ebb8ca1af54bc0e1552def8-706-385.webp"
-    },
-    {
-     "at": 1648,
-     "title": "脚疼是正常的",
-     "content": "有点疼嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷——",
-     "href": "",
-     "img": "https://image.gcores.com/29eab182f258b5db798b1f49333657ab-480-270.jpg"
-    },
-    {
-     "at": 1740,
-     "title": "交际舞",
-     "content": "各位听众朋友的课间操是什么项目？",
-     "href": "",
-     "img": "https://image.gcores.com/000b98322d4c5884e44c40c3cebba6a0-500-312.jpg"
-    },
-    {
-     "at": 1772,
-     "title": "交换舞步",
-     "content": "我看未必。",
-     "href": "",
-     "img": "https://image.gcores.com/277c1c2e11780c1d36c1bb9d28fed774-200-246.jpg"
-    },
-    {
-     "at": 1784,
-     "title": "太极扇",
-     "content": "扇子的挥舞和太极的运动技巧灵活结合武术动作与中国功夫和歌曲旋律巧妙结合揉合了不同流派的太极拳太极剑动作以及快速有力的长拳南拳京剧舞蹈动作等等内容丰富新颖载歌载“武”且易学易练——实乃中老年朋友陶冶情操强身健体之首选！",
-     "href": "",
-     "img": "https://image.gcores.com/d7514ac1cbab0ac70a1bf7145c566fe4-548-364.jpg"
-    },
-    {
-     "at": 1846,
-     "title": "课间操",
-     "content": "第X套全国中小学生广播体操——XX的XX！\n\n噔！噔！噔！噔噔噔噔噔！",
-     "href": "",
-     "img": "https://image.gcores.com/9101299b52108d297df9bb89355bcbfd-400-267.jpg"
-    },
-    {
-     "at": 1942,
-     "title": "羞耻心",
-     "content": "公开展现自己认真的一面会令一些人感到羞耻。",
-     "href": "",
-     "img": "https://image.gcores.com/50a548561331bda7a445c526f0f6954d-516-387.jpg"
-    },
-    {
-     "at": 1971,
-     "title": "领舞",
-     "content": "每个班级班出一个领舞，站在队伍的最前头。",
-     "href": "",
-     "img": "https://image.gcores.com/00664550088304cc0e0857ab7f1a7149-400-266.jpg"
-    },
-    {
-     "at": 2059,
-     "title": "升旗手",
-     "content": "最紧张的一集。",
-     "href": "",
-     "img": "https://image.gcores.com/35e2cacd4c02bf9d5c81c3a0f2796112-539-371.jpg"
-    },
-    {
-     "at": 2128,
-     "title": "不得不上",
-     "content": "许多工作都要硬着头皮去做。",
-     "href": "",
-     "img": "https://image.gcores.com/8111283f14b9365b6f66951c0d8242a4-400-600.jpg"
-    },
-    {
-     "at": 2180,
-     "title": "游乐项目",
-     "content": "脑海里疯狂播放死神来了。",
-     "href": "",
-     "img": "https://image.gcores.com/f3f7ebfcc2aa8c9ffdcfb74a75b8ba8a-200-280.jpg"
-    },
-    {
-     "at": 2259,
-     "title": "过山车",
-     "content": "抖如羊羔。",
-     "href": "",
-     "img": "https://image.gcores.com/76012d95ec635787854fe08fbf959ca3-396-505.jpg"
-    },
-    {
-     "at": 2305,
-     "title": "长大的负担",
-     "content": "我走后，妥善处理我的日记手办玩偶明星卡游戏存档浏览记录……",
-     "href": "",
-     "img": "https://image.gcores.com/0ad5ff900e94ef58efe6fbc5ced9f801-1080-667.jpg"
-    },
-    {
-     "at": 2336,
-     "title": "画下句号",
-     "content": "早知如此，何必当初……",
-     "href": "",
-     "img": "https://image.gcores.com/a832469487e494f3b7a0684b2eb7f08a-1280-720.jpg"
-    },
-    {
-     "at": 2395,
-     "title": "投稿点播",
-     "content": "现在播放的背景音乐是来自皇后乐队的《Under Pressure》。",
-     "href": "https://music.163.com/#/song?id=445702291",
-     "img": "https://image.gcores.com/71a7c9d3c5d5df35fe08d54dee6bfcf6-447-447.jpg"
-    },
-    {
-     "at": 2422,
-     "title": "人生体验",
-     "content": "也欢迎各位听众朋友在评论分享自己在游戏中体验到的新奇经历。",
-     "href": "",
-     "img": "https://image.gcores.com/ee5e6e6cf62452ce21346c66fc956f8b-640-480.jpg"
-    },
-    {
-     "at": 2529,
-     "title": "第三人称",
-     "content": "网上有一些使用VR等技术用第三人称视角行动的体验分享视频。",
-     "href": "https://www.bilibili.com/video/BV1nV411e7HR",
-     "img": "https://image.gcores.com/1aba6bbc48a67a9e979382be459dd254-1584-892.png"
-    },
-    {
-     "at": 2587,
-     "title": "代入感",
-     "content": "全神贯注的体验游戏。",
-     "href": "",
-     "img": "https://image.gcores.com/5780551e5198fbc66bb8e89730ca9a7d-1920-1080.jpg"
-    },
-    {
-     "at": 2691,
-     "title": "认真做事",
-     "content": "不在意旁人的目光与评价，展现自己认真的一面是一件很难的事。\n\n用嘲笑回应他人的努力、回避自己的怯懦、掩饰自己的羞耻却很简单。",
-     "href": "",
-     "img": "https://image.gcores.com/03f51a2c865083e85a315d2838982a95-768-432.jpg"
-    },
-    {
-     "at": 2783,
-     "title": "钢铁丛林",
-     "content": "荒芜是一种感觉。",
-     "href": "",
-     "img": "https://image.gcores.com/3b7c1d52f22f7f3997904ec8e05fc013-516-387.jpg"
-    },
-    {
-     "at": 2881,
-     "title": "《克苏鲁的呼唤》",
-     "content": "由 Cyanide 开发的角色扮演恐怖游戏。由 Focus Home Interactive 于 2018 年在 Windows、PlayStation 4 和 Xbox One 平台上发行。",
-     "href": "",
-     "img": "https://image.gcores.com/7eee12e1d285cbc95deb888d4919fdc0-289-345.png"
-    },
-    {
-     "at": 2909,
-     "title": "火与酒",
-     "content": "没有理想不伤心，我会记得你说过的话。",
-     "href": "",
-     "img": "https://image.gcores.com/2dda53d1a5ee2432f32f5175de519369-597-335.jpg"
-    },
-    {
-     "at": 2981,
-     "title": "飞翔鸟",
-     "content": "主驾驶是蝎子，副驾驶是火焰。",
-     "href": "",
-     "img": "https://image.gcores.com/3482991ab650d44dcc20a08d2fdd2ef6-640-360.webp"
-    },
-    {
-     "at": 3054,
-     "title": "新入手NS2的听众投稿",
-     "content": "也欢迎各位听众朋友在评论区分享自己教父母玩游戏的经历。",
-     "href": "",
-     "img": "https://image.gcores.com/2fcef64fc21486c9cedbf618f77f77f3-596-335.jpg"
-    },
-    {
-     "at": 3268,
-     "title": "不玩三连",
-     "content": "不会玩、不想玩、玩不动。",
-     "href": "",
-     "img": "https://image.gcores.com/42ec6355e90f5956ef36e61e88cf0e97-398-140.png"
-    },
-    {
-     "at": 3306,
-     "title": "《搞怪碰碰球》",
-     "content": "一款由 MyGameLoop 等厂商开发、于 2011 年发行的益智休闲类游戏，其玩法类似于《疯狂五子连珠》。",
-     "href": "",
-     "img": "https://image.gcores.com/351fc3e098919d675b4dfd967f918295-402-379.png"
-    },
-    {
-     "at": 3451,
-     "title": "退休生活",
-     "content": "为父母的退休生活增光添彩。",
-     "href": "",
-     "img": "https://image.gcores.com/c3f344727300d44d31fdbbeea65e4c64-1200-600.png"
-    },
-    {
-     "at": 3605,
-     "title": "盐枪",
-     "content": "盐枪，一种以普通食盐为弹药的空气动力步枪，主要用于击杀苍蝇、蚊子等害虫。它通过压缩空气将食盐高速射出实现灭虫，与苍蝇拍相比不会使虫体破损，便于清洁。",
-     "href": "",
-     "img": "https://image.gcores.com/2360ddf731032ce443101560a35fb07a-324-212.webp"
-    },
-    {
-     "at": 3734,
-     "title": "中老年朋友圈",
-     "content": "有人的地方就有江湖，即便是退了休，也各个都不是省油的灯。",
-     "href": "",
-     "img": "https://image.gcores.com/a3cdc5464820f39bc2b37a42380898ff-640-484.jpg"
-    },
-    {
-     "at": 3772,
-     "title": "学习剪辑",
-     "content": "看似是大龄集美间的斗争，实际是后援队儿女之间的博弈。",
-     "href": "",
-     "img": "https://image.gcores.com/38f5bdb757a0e6959a9637599880824a-680-453.png"
-    },
-    {
-     "at": 3841,
-     "title": "智能管家",
-     "content": "欢迎回家，大小姐。",
-     "href": "",
-     "img": "https://image.gcores.com/3cdf74806113eb91ceccaa777a0581cc-1000-1000.webp"
-    },
-    {
-     "at": 3900,
-     "title": "精力用在刀刃上",
-     "content": "电脑没有你好用啊孩子，你是声控的。",
-     "href": "",
-     "img": "https://image.gcores.com/33b98bf170a812d0735bd1c8b181337e-347-159.png"
-    },
-    {
-     "at": 3965,
-     "title": "真相大白",
-     "content": "太坏了二十多岁舞蹈专业研究生毕业的老师。",
-     "href": "",
-     "img": "https://image.gcores.com/334f274b78b5ff50e036a8635aa3752b-30-30.jpg"
-    },
-    {
-     "at": 4077,
-     "title": "赚钱嘛",
-     "content": "赚钱主打一个信息差与资源差。",
-     "href": "",
-     "img": "https://image.gcores.com/18f91180e95ce4382abdb1da94a09d41-811-378.jpg"
-    },
-    {
-     "at": 4139,
-     "title": "剪辑",
-     "content": "买个小相机记录美好生活。",
-     "href": "",
-     "img": "https://image.gcores.com/38dcecbbfdcf6f252e7874d7f5327f46-447-447.jpg"
-    },
-    {
-     "at": 4174,
-     "title": "代截图",
-     "content": "神秘需求。",
-     "href": "",
-     "img": "https://image.gcores.com/c34664bc6e892e4d9ea8e49bf2cd5623-1080-1623.webp"
-    },
-    {
-     "at": 4244,
-     "title": "情绪价值",
-     "content": "这下真能产生价值了。",
-     "href": "",
-     "img": "https://image.gcores.com/f59ba61fbebcc22c6716758f5fd0a0a1-294-398.png"
-    },
-    {
-     "at": 4256,
-     "title": "大师改运",
-     "content": "收你六百都算少了！",
-     "href": "",
-     "img": "https://image.gcores.com/a14db3701c892a825993269b09d28b07-466-679.png"
-    },
-    {
-     "at": 4320,
-     "title": "印堂发黑",
-     "content": "大师，人贵在知足。",
-     "href": "",
-     "img": "https://image.gcores.com/808679584b8b8a1131a2b1665a0d74a2-447-447.jpg"
-    },
-    {
-     "at": 4419,
-     "title": "人有喜事精神爽",
-     "content": "这都被你看出来了，其实我是开心超人啊。",
-     "href": "",
-     "img": "https://image.gcores.com/76e04509a9e76b39da5352f3031a881d-450-600.webp"
-    },
-    {
-     "at": 4461,
-     "title": "大凶之相",
-     "content": "遇上你就是我最大的不幸。",
-     "href": "",
-     "img": "https://image.gcores.com/39cf9b3240b82a0722a36d4ce605b950-862-596.png"
-    },
-    {
-     "at": 4494,
-     "title": "下期再见",
-     "content": "感谢各位听众朋友收听本期机洞，欢迎各位踊跃投稿，我们下期节目再见！\n\n结尾播放的音乐是来自 The Oulu Hotshots 的《萨基雅尔维的波尔卡》。",
-     "href": "",
-     "img": "https://image.gcores.com/5fe14080521bd06603f2d4c18fc37fcd-1500-1500.jpg"
-    }
-   ],
-   "length": 72644350,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218376.json"
-  },
-  "218377": {
-   "id": "218377",
-   "guid": "gcores-radio-218377",
-   "title": "安利老板玩游戏之“封闭空间工作模拟”·游戏茶话会 V.130",
-   "category_raw": "游戏茶话会",
-   "category": "游戏茶话会",
-   "published_at": "2026-08-20T23:00:00+08:00",
-   "duration": 3770,
-   "audio": "https://alioss.gcores.com/uploads/audio/7ef82d53-4325-430e-aedf-a7ae094677eb.mp3",
-   "page_url": "https://www.gcores.com/radios/218377",
-   "image": "https://image.gcores.com/a7a78d78ad2f41d372c4ce99b1a07ee6-1600-900.jpg",
-   "summary": "本期游戏茶话会由西蒙与萝卜聊“封闭空间工作模拟”题材：西蒙试玩《纵横秘湾》《铁巢重炮》后分享体验，并延伸讨论《目标深度》《严阵以待》《猎杀潜航》及老《幽灵行动》，后半段还谈到《大走》和《巫火》。",
-   "content_html": "<p>本期时间轴制作：猪猪米</p>\n<p>本期茶话会由西蒙与萝卜二人录制，起因是西蒙最近在百忙之中终于有空打打游戏了，萝卜给他安利了《纵横秘湾》和《铁巢重炮》，西蒙玩完之后前来分享自己的游玩体验，也以“工作模拟”这一题材衍生出许多想法，聊到了《目标深度》，《严阵以待》，《猎杀潜航》，还有老《幽灵行动》。</p>\n<p>在后半段，也聊了聊《大走》和《巫火》。</p>",
-   "participants": [
-    "萝萝又卜卜",
-    "西蒙"
-   ],
-   "media_id": "22543",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场音乐",
-     "content": "欢迎收听本期节目！您现在听到的是《铁巢重炮》OST的留声机组曲。",
-     "href": "",
-     "img": "https://image.gcores.com/8c05d784a494c5f57a2c4f62595ffd96-401-379.png"
-    },
-    {
-     "at": 23,
-     "title": "欢迎收听",
-     "content": "大家好！欢迎收听新一期的茶话会节目，本期成员是萝卜和西蒙。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 37,
-     "title": "新嘉宾紧张了",
-     "content": "建议多来录节目就不紧张了。",
-     "href": "",
-     "img": "https://image.gcores.com/8aaf9c3eeaabab4ef8b232c696814aaf-690-593.gif"
-    },
-    {
-     "at": 78,
-     "title": "纵横秘湾",
-     "content": "建立一座庞大的海盗避风港，组建舰队探索广阔海域，挑战王权让海盗时代得以延续！从麦酒到燧发手枪，从无名喽啰到侠盗剑客，你需要驾驭复杂的生产链，号令一群桀骜不驯的船员，方能称霸七海！",
-     "href": "",
-     "img": "https://image.gcores.com/193f097aa8e8ffca21db9f572c4d8a56-1000-563.webp"
-    },
-    {
-     "at": 90,
-     "title": "Hooded Horse发行",
-     "content": "Hooded Horse是深度策略和战术游戏的发行商，旗下作品包括《庄园领主》、《风暴之城》、《无尽帝国2》、《旧世界》、《诺兰德》、《魔法门之英雄无敌：上古纪元》和《九王》。团队的目标是赋能并支持开发者做他们最擅长的事：为玩家创造世界级的体验。",
-     "href": "",
-     "img": "https://image.gcores.com/7718b697d80850fbef1bba62a09709ec-1200-1132.png"
-    },
-    {
-     "at": 131,
-     "title": "首发XGP",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/531799f41d61417bda0cb12396b0aea4-805-447.png"
-    },
-    {
-     "at": 164,
-     "title": "简易版大航海时代",
-     "content": "岛屿之外的海洋广阔无垠，机遇与危险并存。利用手头资源打造舰船，招募武装船员与船长，扬帆远征，纵横地图各处。协助那些试图反抗王权的势力，发掘足以推进大业的丰厚宝藏。在寻访传奇海盗、壮大风格各异船队班底的过程中，还将对抗巨鲸、凶残海妖以及种种异界威胁，见证海盗传说化为现实。",
-     "href": "",
-     "img": "https://image.gcores.com/a4b1e505756272ba82359af5a18fc2b4-802-452.png"
-    },
-    {
-     "at": 249,
-     "title": "入门级游戏",
-     "content": "《纵横秘湾》核心玩法包括：\n筑就海盗堡垒：将荒岛开发为坚固的海盗要塞，充分利用悬崖与山丘空间进行扩建，榨取每一寸土地的价值。\n立体物流体系：利用桥梁、滑索、电梯等设施高效运输物资。游戏包含超过 50 种货物，构成错综复杂的庞大生产链！\n管理海盗社会：吸引更多海盗定居，并满足他们的衣食住行——从麦芽酒、服饰到眼罩与弯刀，一应俱全。\n制霸远洋深海：建造并装备强力战舰，在探索周边海域的同时，抵御那些企图破坏派对的海盗猎人。\n四大社会轴心：围绕“恶名”、“帝国”、“航海”与“财富”四个罗盘维度开展任务。每个维度都将解锁独特的任务、建筑和舰船！",
-     "href": "",
-     "img": "https://image.gcores.com/73755873217954e9f01c5fa7a5530d93-804-449.png"
-    },
-    {
-     "at": 293,
-     "title": "游戏亮点",
-     "content": "从简陋避风港崛起为雄踞要塞，你的岛屿不仅是船员的栖身之所，更是海盗生存方式的最后堡垒。为此，你需要打造一切设施——居所、酒馆、港口、铸炮厂与防御工事，成就真正的安全港湾。无论平地或陡坡，充分利用每一寸地势，持续扩张势力版图。",
-     "href": "",
-     "img": "https://image.gcores.com/a6285838ca0ccfb64336baf52ed04114-801-448.png"
-    },
-    {
-     "at": 428,
-     "title": "游戏痛点",
-     "content": "随着城市的发展，早期建设的城市规模便显得捉襟见肘。",
-     "href": "",
-     "img": "https://image.gcores.com/e77e72330d455966a4d51557cdca59f4-799-454.png"
-    },
-    {
-     "at": 550,
-     "title": "船员招募",
-     "content": "面包与酒水只够让海盗撑上一阵子，若想留住真正有本事的船员，还得打造更好的生活品质。此外，一支装备齐全的舰队同样需要持续投入：战舰越强，所需装备越精良。而专业船员也各有所需。海盗虽不易动摇，但若需求长期遭受忽视，也会毫不犹豫转身离去，让你彻底孤立无援。",
-     "href": "",
-     "img": "https://image.gcores.com/6d77718dcf270029b53075e629734f28-803-454.png"
-    },
-    {
-     "at": 643,
-     "title": "探索玩法",
-     "content": "驶向未知海域的遥远国度，揭开并介入群岛各处上演的独特事件。协助走私者运送货物，寻找古老神庙中隐藏的宝藏，通过豪赌、袭掠、猛攻敌方要塞及舰队，重新夺回海上控制权。而这些事件的走向，既取决于船员的胆魄，也与你愿意为此付出的资源息息相关——你是动用黑火药储备去武装远方的叛军，哪怕这会削弱自身防御？还是宁愿留下部分水手训练当地人，承受营地生产效率下降的代价？",
-     "href": "",
-     "img": "https://image.gcores.com/fce31f5ba56221dbada476e7821eeb05-775-359.png"
-    },
-    {
-     "at": 786,
-     "title": "《铁巢重炮》",
-     "content": "《铁巢重炮》是一款残酷的柴油朋克重型火炮游戏，你将驾驶一台巨型战争机器，统治整个战场。 依照接收到的坐标进行地图测距，将液压系统推到极限，校准火炮并发起毁灭性的打击 ⟹ 操作员，你会服从最高统帅部的命令吗？",
-     "href": "",
-     "img": "https://image.gcores.com/0a6904ce5401b815202648ca8191d5e3-460-215.webp"
-    },
-    {
-     "at": 814,
-     "title": "封闭空间工作模拟类游戏",
-     "content": "冉冉升起的新玩法类型。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 830,
-     "title": "《铸剑吟》",
-     "content": "终极铸剑游戏。锻造独一无二的神兵利器——自由塑形刀刃，搭配模块化剑柄，打造完美契合顾客需求的武器。掌握锻造技艺，揭开埃伦要塞的秘密，它是这个濒临破败世界中最后的避难所……还是说，这只是传言？",
-     "href": "",
-     "img": "https://image.gcores.com/f979061351d5ede8242b4185d5a36757-1000-573.webp"
-    },
-    {
-     "at": 868,
-     "title": "《四叶草深渊》",
-     "content": "一款融合轻度Rogue元素的噩梦老虎机游戏。在永无止境的债务模拟器中，押上性命来场豪赌吧！",
-     "href": "",
-     "img": "https://image.gcores.com/6e8fd24a3f48aa3580ef6979801bf05c-796-447.png"
-    },
-    {
-     "at": 897,
-     "title": "模拟大炮驾驶员",
-     "content": "這是一款殘酷的柴油朋克重型火炮模拟游戏，你将通过一座庞大的战争机器主宰整个战场。每一个拉杆、每一个刻度、每一次射击，全部由你亲自掌控。最高统帅部或许会下达命令，但指挥链的终点就在你的指尖。\n他们无需承担后果——承担一切的是你，操作员。\n让每一发炮弹都物尽其用。",
-     "href": "",
-     "img": "https://image.gcores.com/f943050ca0d055bff25fe192c575802e-796-450.png"
-    },
-    {
-     "at": 977,
-     "title": "《PVKK》",
-     "content": "藏身在舒适掩体的你，将会通过操作行星防御炮，抵御一场星际入侵。你将会常驻此地，请服从上级命令，在按下正确按钮的同时，也记得喝一口每天配给的茶，以保身心健康。",
-     "href": "",
-     "img": "https://image.gcores.com/db8cb4c8566982da4bea2517097fda5e-803-450.png"
-    },
-    {
-     "at": 1024,
-     "title": "作战地图",
-     "content": "将情报报告转化为作战方案，通过航拍照片观察你行动带来的结果，看着你的炮火如何重塑地形。地图不仅仅用于测量——它也是你通往战场的窗口。不要误会，你可以移动标记，但留下的痕迹不会消失。",
-     "href": "",
-     "img": "https://image.gcores.com/39b254b85ab097573ff016beab270b6e-799-448.png"
-    },
-    {
-     "at": 1162,
-     "title": "敌人会反击",
-     "content": "开始中门对狙。",
-     "href": "",
-     "img": "https://image.gcores.com/a68e8acb9b6b47aa2e3aff453dbf0c40-796-452.png"
-    },
-    {
-     "at": 1230,
-     "title": "游戏时长",
-     "content": "通关需要11个小时左右，全收集需要16小时左右，仅供参考。",
-     "href": "",
-     "img": "https://image.gcores.com/e70d63e486e7c75a2a5da34f3a87f8c8-633-198.png"
-    },
-    {
-     "at": 1267,
-     "title": "背景设定",
-     "content": "战役发生在架空历史的1920年代末西班牙，内战一触即发。\n在这条时间线中，君主制依然掌权，而反君主派的起义正在席卷全国。",
-     "href": "",
-     "img": "https://image.gcores.com/9a0505250c9b86fdeca11a8c2d4755fa-205-230.png"
-    },
-    {
-     "at": 1459,
-     "title": "特别带劲",
-     "content": "和西蒙品味类似的听友有福了，可以自己上手试试。",
-     "href": "",
-     "img": "https://image.gcores.com/0a0fd024a324f59dc18fcc3ac6e2c5f6-685-621.gif"
-    },
-    {
-     "at": 1499,
-     "title": "《目标深度：RE》",
-     "content": "在美苏冷战期间，苏联与美国发生了各个领域的竞争。以地心钻探为目的的科拉钻孔计划便是其中之一。除了表面知道的钻孔计划以外，还有一个载人地心下潜计划——【俄耳甫斯计划】\n计划内容以地心钻探机——【Т85】为核心，玩家扮演的驾驶员需要驾驶这台原型机开始下探地心，下潜目标深度为RE（地球半径）。\n在苏联解体这个大历史节点下，我们的钻探驾驶员是会因为通信的故障留在地下，还是功成名就收获荣誉与嘉奖，这一切都依靠玩家的抉择与努力。\n而也许在真实的历史中，真的有个钻探者前往了地下，无人知晓他存在，而他也最终留在了地心，直到永恒。",
-     "href": "",
-     "img": "https://image.gcores.com/3b98ba92aa92157851699694138e8137-875-1386.webp"
-    },
-    {
-     "at": 1628,
-     "title": "沉浸式模拟",
-     "content": "不能真真，得假真。",
-     "href": "",
-     "img": "https://image.gcores.com/3066544de1da00c1f65507cb0217206c-802-446.png"
-    },
-    {
-     "at": 1715,
-     "title": "架空更好玩",
-     "content": "不会那么直接地把人带回到打工的那段班逼岁月里。",
-     "href": "",
-     "img": "https://image.gcores.com/81a1c577db6c8570307b59941d70745e-310-279.gif"
-    },
-    {
-     "at": 1837,
-     "title": "《猎杀潜航》",
-     "content": "《猎杀潜航》是由SSI公司于1996年推出的潜艇模拟游戏系列，后续作品由育碧公司开发，至2010年共推出五代作品。游戏以第二次世界大战为背景，玩家需扮演潜艇指挥官在大西洋、太平洋执行伏击船队、偷袭港口等作战任务，涵盖U型潜艇、护航船队等二战历史元素。",
-     "href": "",
-     "img": "https://image.gcores.com/3543e1b979162e351a05c54c284ccd21-536-330.webp"
-    },
-    {
-     "at": 1921,
-     "title": "尼基塔对谈",
-     "content": "上海China Joy期间，《逃离塔科夫》的制作人尼基塔·布亚诺夫来到了上海，在经历一整天与热情粉丝的互肘之后，我请他在当地吃了一顿饭，问了他许多问题。其中最重要的是，我给他带了许多中国的罐头食品，饮料，还有零食（其中有一些是俄方主动要求的！），尼基塔在品尝后会选出其中自己最喜欢的一款，并在未来将其做到《逃离塔科夫》里。",
-     "href": "https://www.bilibili.com/video/BV1wPud6nEWT/?spm_id_from=333.1365.list.card_archive.click&vd_source=bc539f90316a679c9f8de3029479618d",
-     "img": "https://image.gcores.com/9eeda7ca915ca6095628570e441b8076-1240-670.png"
-    },
-    {
-     "at": 1939,
-     "title": "《严阵以待》",
-     "content": "《严阵以待》是一款由 VOID Interactive 开发的战术型第一人称射击游戏。背景设置在美国政治和经济不稳定的 Los Sueños 城市当中，玩家扮演一位名为 David 'Judge' Beaumont 的警官，接任 LSPD 特警队D排的指挥官。",
-     "href": "",
-     "img": "https://image.gcores.com/4471311ceb49cc890376afe6700370af-536-259.webp"
-    },
-    {
-     "at": 1989,
-     "title": "《霹雳小组4》",
-     "content": "《霹雳小组4》（Swat 4）是由Irrational Games开发，Sierra发行的一款战术第一人称射击游戏，于2005年4月5日在PC平台上发布。游戏在2005年GDC大会上被宣布开发完成。\n其扩展内容《斯代奇柯夫集团》于2006年发布，新增了7个风格迥异的关卡，玩家将面对凶狠的恐怖集团。玩家在游戏中可以控制5名特种队员，作为队长，需运用正确的战术来指挥队员，同时区分歹徒和旁观者以避免误伤。单人游戏的生涯模式分为职业生涯、训练、紧急行动和快速任务四种模式。",
-     "href": "",
-     "img": "https://image.gcores.com/d703230d3a5e64898261968a1af30d82-536-756.webp"
-    },
-    {
-     "at": 2069,
-     "title": "《幽灵行动》",
-     "content": "《幽灵行动》（Tom Clancy's Ghost Recon）是由Red Storm Entertainment开发、育碧发行的战术射击游戏系列，隶属于汤姆·克兰西作品体系。初代作品于2001年发行，玩家扮演隶属于美军的精英特种部队“幽灵”，执行各类高度机密作战任务。但Red Storm Entertainment停止游戏开发业务，转型为支持团队。系列作品以小队战术配合与军事拟真性为特色，背景多基于现实地缘政治。其玩法从早期的线性关卡，逐渐转向《幽灵行动：荒野》（2017年）及《幽灵行动：断点》（2019年）所采用的开放世界模式。",
-     "href": "",
-     "img": "https://image.gcores.com/253f8c2b20d2e1513c1d823397b07aae-482-679.webp"
-    },
-    {
-     "at": 2244,
-     "title": "《铁巢重炮》团队",
-     "content": "《铁巢重炮》 是由两人组成的热情项目：Nick Talmers（开发）与 Dominik Latos（宣传）。凭借超过 20 年的累计经验，以及对火炮、战间期机械与柴油朋克的热爱，我们打造出了这款多年梦想中的游戏。\n\nNick 构思《铁巢重炮》 已超过十年。在一次开发者与发行商合作中相识后，我们决定将这款充满钢铁与力量的“蜘蛛型重型炮塔模拟器”真正变为现实。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2308,
-     "title": "《Big Walk》",
-     "content": "与好友相伴，在这个广阔世界中闲逛、迷路。《Untitled Goose Game》主创团队带来的在线合作“边走边聊”游戏。",
-     "href": "",
-     "img": "https://image.gcores.com/1c26c5bb5ffab5f862e987de63228afd-1386-664.webp"
-    },
-    {
-     "at": 2332,
-     "title": "看着以为主播游戏",
-     "content": "除了冒险，确实还有大把时间可以用来闲逛。坐下来看看日落，或者抢走朋友的望远镜，一脚踢进海里。与朋友共度时光，是这场漫步最棒的部分。",
-     "href": "",
-     "img": "https://image.gcores.com/6920a17ab86b41fef915cd10d7a50b45-807-448.png"
-    },
-    {
-     "at": 2349,
-     "title": "《Untitled Goose Game》",
-     "content": "一般玩家比较熟悉的名字可能叫《大鹅模拟器》。",
-     "href": "",
-     "img": "https://image.gcores.com/e2a164d1ecdb8d290d7921e8cc8a08b9-801-454.png"
-    },
-    {
-     "at": 2394,
-     "title": "大部分是走路模拟",
-     "content": "与好友一同出发，穿越一个充满挑战、难题与发现的广阔世界。你们需要齐心协力辨别方向，利用各种工具和玩具保持联络；当你突然变得“有口难言”时，还得想出新的沟通花招。",
-     "href": "",
-     "img": "https://image.gcores.com/5188d8728fec9efd8b26557365f1645b-809-450.png"
-    },
-    {
-     "at": 2440,
-     "title": "包含解谜要素",
-     "content": "和好友配合尝试解开这些谜题。",
-     "href": "",
-     "img": "https://image.gcores.com/e98d535eee26064d5caed466ae625d7f-798-445.png"
-    },
-    {
-     "at": 2490,
-     "title": "昼夜切换",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3a7fa35b879984882dad3944be0a7a00-802-448.png"
-    },
-    {
-     "at": 2539,
-     "title": "类似团建游戏",
-     "content": "相信你的团队！相信你的队友！",
-     "href": "",
-     "img": "https://image.gcores.com/6d48da53d906f0fe1c93979d76241009-805-447.png"
-    },
-    {
-     "at": 2552,
-     "title": "使用内置语音",
-     "content": "游戏的空间语音系统让声音随距离渐渐消散，在走廊里回响，穿墙后变得沉闷，还会透过对讲机嘶嘶传来。",
-     "href": "",
-     "img": "https://image.gcores.com/7c702bf547343a5f6645de4c7d2f075f-800-450.png"
-    },
-    {
-     "at": 2698,
-     "title": "就不剧透了",
-     "content": "感兴趣的听友可以和朋友一起去体验一下。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2731,
-     "title": "《Witchfire》",
-     "content": "《Witchfire》是一款第一人称黑暗奇幻角色扮演射击游戏，你将扮演一名被改造成猎巫人的罪大恶极之徒，为了获得救赎而执行最后的任务。",
-     "href": "",
-     "img": "https://image.gcores.com/131f1106850aedc40541144aa6f6a49f-750-350.webp"
-    },
-    {
-     "at": 2821,
-     "title": "类搜打撤",
-     "content": "开发者想一块儿去了。",
-     "href": "",
-     "img": "https://image.gcores.com/495c951903f3b5ac8ac40640fff89a34-804-446.png"
-    },
-    {
-     "at": 2894,
-     "title": "轻度rogue",
-     "content": "沉浸式探索庞大的生物群系，并选择要在哪座战场上对抗女巫的部队。每打完一场遭遇战，名为“奥秘”的轻度rogue系统就会强化你和你的武器。有无数种方式来构筑你的猎巫人并击溃女巫。",
-     "href": "",
-     "img": "https://image.gcores.com/d570dcb9aa370ecce8508abe4d56d205-800-451.png"
-    },
-    {
-     "at": 2955,
-     "title": "抢先体验阶段",
-     "content": "在抢先体验期间，会对《Witchfire》进行诸多改动，包括新的区域、敌人、武器和各种强力道具。",
-     "href": "",
-     "img": "https://image.gcores.com/11821b2c4ffe437e896c8f78224a6bf3-806-448.png"
-    },
-    {
-     "at": 3034,
-     "title": "游戏氛围营造得很好",
-     "content": "猎巫人是亡灵刺客，靠着血液中流淌的巫火来维持自身。只有罪孽最深重的人才会被转变为猎巫人。在名为隐修所的行动基地里，你可以选择多种多样独特的武器、法术和神器来构筑你的猎巫人。",
-     "href": "",
-     "img": "https://image.gcores.com/251567aac721af1eef96dccb051b835c-802-449.png"
-    },
-    {
-     "at": 3155,
-     "title": "独立游戏带劲",
-     "content": "好听，爱听，多聊。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3172,
-     "title": "《轮回之兽》",
-     "content": "所以到底算几A游戏......",
-     "href": "",
-     "img": "https://image.gcores.com/deb7885a39a0e62cac604585baf853c7-920-430.webp"
-    },
-    {
-     "at": 3318,
-     "title": "传递信息也能成为玩法",
-     "content": "找到了今天聊的这几个游戏的共通点。",
-     "href": "",
-     "img": "https://image.gcores.com/5e6988b4ab6345531e5bb4e81a01110c-803-451.png"
-    },
-    {
-     "at": 3365,
-     "title": "随手一聊",
-     "content": "但完全不够听！",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3415,
-     "title": "还在大表哥呢",
-     "content": "但这也不需要安利了，直接去玩吧。",
-     "href": "",
-     "img": "https://image.gcores.com/445fd21966727412da1cb6e3c896aa2b-685-621.gif"
-    },
-    {
-     "at": 3471,
-     "title": "《蝙蝠侠 阿卡姆骑士》",
-     "content": "无敌的漫改游戏，没玩过赶紧去玩！",
-     "href": "",
-     "img": "https://image.gcores.com/0713a83026e9a730358d341e2e771347-616-353.webp"
-    },
-    {
-     "at": 3677,
-     "title": "GTA6也就那样",
-     "content": "爆了！",
-     "href": "",
-     "img": "https://image.gcores.com/b97d5de53cc9f9abb32df0365a3460bf-100-100.png"
-    },
-    {
-     "at": 3733,
-     "title": "感谢收听",
-     "content": "感谢收听本期节目！咱们下期节目再见~",
-     "href": "",
-     "img": ""
-    }
-   ],
-   "length": 60323332,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218377.json"
   }
  }
 }
