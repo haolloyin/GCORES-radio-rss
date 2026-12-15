@@ -1,5 +1,27 @@
 {
  "items": {
+  "223529": {
+   "id": "223529",
+   "guid": "gcores-radio-223529",
+   "title": "S.P.172.2026大事件：笑看活久见",
+   "category_raw": "AR_LIVE",
+   "category": "AR_LIVE",
+   "published_at": "2026-12-14T21:14:57+08:00",
+   "duration": 6228,
+   "audio": "https://cdn.lizhi.fm/audio/2026/12/14/3251343410798588934_hd.mp3",
+   "page_url": "https://www.gcores.com/radios/223529",
+   "image": "https://image.gcores.com/f6f6851a-3e06-4c9b-9bd2-f45da11baa41-1600-1600.png",
+   "summary": "年末的定番节目终于到来 所幸把BLG夺冠和索尼单独作为前哨战聊完了，今年的大小事情依旧不少",
+   "content_html": "<p>年末的定番节目终于到来</p>\n<p>所幸把BLG夺冠和索尼单独作为前哨战聊完了，今年的大小事情依旧不少</p>",
+   "participants": [
+    "火神渡鸦"
+   ],
+   "media_id": "23649",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 99703307,
+   "chapters_url": ""
+  },
   "223496": {
    "id": "223496",
    "guid": "gcores-radio-223496",
@@ -18,8 +40,8 @@
    ],
    "media_id": "23633",
    "timelines": [],
-   "tl_checked": 1,
    "length": 81117323,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "223497": {
@@ -40,8 +62,8 @@
    ],
    "media_id": "23634",
    "timelines": [],
-   "tl_checked": 1,
    "length": 57402183,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "223450": {
@@ -2193,28 +2215,6 @@
    "media_id": "23104",
    "timelines": [],
    "length": 97076902,
-   "tl_checked": 1,
-   "chapters_url": ""
-  },
-  "221038": {
-   "id": "221038",
-   "guid": "gcores-radio-221038",
-   "title": "Vol.085 《控制：共振》A-side·我绿美迪也是该控制控制你了",
-   "category_raw": "游戏开始丨GAME START",
-   "category": "游戏开始",
-   "published_at": "2026-10-16T14:47:15+08:00",
-   "duration": 8890,
-   "audio": "https://dts-api.xiaoyuzhoufm.com/track/62de92508c5971a066098311/6ad1c7040e4e410a05bdc79d/media.xyzcdn.net/62de92508c5971a066098311/lr2WI77rg7gYSlLJgQZa0Wlu5gUV.m4a",
-   "page_url": "https://www.gcores.com/radios/221038",
-   "image": "https://image.gcores.com/4bcefd25ab0a0d83d63aef84d48b4b7f-1440-1440.png",
-   "summary": "《游戏开始》播客第85期，主播与嘉宾围绕绿美迪新作《控制：共振》展开讨论，从系列魅力、新怪谈宇宙设定到诡谲美学下的缺点与代价，分享通关体验与入坑感受。",
-   "content_html": "<p>【进听友群+v Recallmikey】</p>\n<p>主播｜Even 夜猫子</p>\n<p>嘉宾丨舞雩子</p>\n<p>始于游戏，归于生活。</p>\n<p>欢迎收听《游戏开始｜GameStart》第八十五期节目。</p>\n<p>经过多年的等待，绿美迪终于端出了“控制”系列的最新作品，并为我们带来了一个视效更好、设定更广、舞台也更大的绿美迪宇宙作品。</p>\n<p>作为绿美迪系列的老粉，夜猫子在第一时间通关了游戏并拿到白金奖杯，而even也因为控制1没有通关的遗憾和本次《控制：共振》令人惊艳的视觉效果的双重影响下，入坑了这款作品。</p>\n<p>最后，节目老粉舞雩子老师也出于对控制系列的喜爱以及本作带给他的震撼，主动提出想要参与节目录制，于是就有了本期的阵容组合~</p>\n<p>控制系列的魅力是什么？绿美迪塑造的新怪谈宇宙为何让人如此痴迷？诡谲美学下的缺点与代价又是什么？</p>\n<p>所有精彩内容，尽在本期节目，欢迎收听！</p>",
-   "participants": [
-    "游戏开始GAMESTART"
-   ],
-   "media_id": "23105",
-   "timelines": [],
-   "length": 143775107,
    "tl_checked": 1,
    "chapters_url": ""
   }
