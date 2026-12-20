@@ -1,5 +1,414 @@
 {
  "items": {
+  "223432": {
+   "id": "223432",
+   "guid": "gcores-radio-223432",
+   "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
+   "category_raw": "Gadio Pro",
+   "category": "Gadio Pro",
+   "published_at": "2026-12-20T23:00:00+08:00",
+   "duration": 4404,
+   "audio": "https://alioss.gcores.com/uploads/audio/7039692a-a669-4e3a-9bb5-bac7afe07f29.mp3",
+   "page_url": "https://www.gcores.com/radios/223432",
+   "image": "https://image.gcores.com/72845cc7846bff3477859033370fdf73-1600-900.jpg",
+   "summary": "作者借《复联5》上映与《不能说6》获奖，追问以“取悦所有人”为目标的商业IP维护是否仍可行，并请G君讨论文化符号如何影响观点与表达，以及其未来空间。",
+   "content_html": "<p>本期时间轴制作：西楼</p>\n<p>随着《复联5》的上映和《不能说6》在《能不说2026》上满载而归，我有了一个疑问：看似顺理成章的商业IP维护与发展，以及一个文化符号的铸造与形成，如何影响我们的观点和表达？它在未来的空间会有多大呢？带着这样的问题， 我找到了G君，请他为我解答这些困惑。当然，G君又不可免俗地提到了贝塞斯达和黑曜石，这就是另一回事了。</p>",
+   "participants": [
+    "白广大",
+    "位面旅行者G"
+   ],
+   "media_id": "23686",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场BGM",
+     "content": "您现在收听到的是《上古卷轴4：湮灭》游戏原声《Reign of the Septims》。",
+     "href": "https://music.163.com/song?id=1593414&uct2=U2FsdGVkX19CuCEdbERcnzVwIUXmCWKP6VykVHvSnrA=",
+     "img": "https://image.gcores.com/782beb95aa7ee2f002db867f713d24fe-1500-1500.jpg"
+    },
+    {
+     "at": 40,
+     "title": "相关节目",
+     "content": "",
+     "href": "https://www.gcores.com/radios/221013",
+     "img": "https://image.gcores.com/ab845876052f213534e39211e53f9c26-251-251.webp"
+    },
+    {
+     "at": 137,
+     "title": "TGA2026",
+     "content": "今年的颁奖是否让你满意呢？哪些奖觉得最不合理？",
+     "href": "",
+     "img": "https://image.gcores.com/160cea714ea7393fd22d4d57e08b536e-947-533.png"
+    },
+    {
+     "at": 221,
+     "title": "核心问题",
+     "content": "GTA6的问题到底是什么，且听G君娓娓道来。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 333,
+     "title": "IP的概念",
+     "content": "如今我们最常谈起的IP概念早已变化，它是一套被市场验证过的内容资产，包括角色、世界观、故事、符号等等。",
+     "href": "",
+     "img": "https://image.gcores.com/790c932ff1eff7b7cbf2e1e663c1734d-561-447.png"
+    },
+    {
+     "at": 422,
+     "title": "不切实际的期待",
+     "content": "机核不小众了，我不玩了。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 507,
+     "title": "高手如云",
+     "content": "我上真不行...",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 617,
+     "title": "视觉要素",
+     "content": "提到星球大战，你最先想到的是什么？",
+     "href": "",
+     "img": "https://image.gcores.com/2cf84713cc90ba7ffde73ffea913dd25-399-525.png"
+    },
+    {
+     "at": 674,
+     "title": "蜘蛛侠系列",
+     "content": "大概是漫威最火的系列。",
+     "href": "",
+     "img": "https://image.gcores.com/47a483ef54c346194eb3eabe7d9930f3-690-1499.jpg"
+    },
+    {
+     "at": 943,
+     "title": "小罗伯特·唐尼",
+     "content": "无疑是漫威系列电影核心中的核心。",
+     "href": "",
+     "img": "https://image.gcores.com/f65cb68e3881a1e406f6a0b0d4e9b817-587-562.png"
+    },
+    {
+     "at": 989,
+     "title": "无奈之举",
+     "content": "复联5的观感也确实如此。一次性塞入过多的人物，时长不够分配，大部分角色只有亮相、玩梗，缺少完整的弧光（即便很多角色有独立剧集和电影，其人物性格在其中有更充分的展现，但对于广大路人而言，可能复联电影是他们唯一接触新角色的契机）。",
+     "href": "",
+     "img": "https://image.gcores.com/bb0f669ab65f5b14164475db146d5038-453-457.png"
+    },
+    {
+     "at": 1060,
+     "title": "查宁·塔图姆",
+     "content": "2014年签约福斯开发单人《牌皇》，项目多次更换导演、反复延期，最终在迪士尼收购福斯后直接取消，他为此十分遗憾。多年后，在瑞安・雷诺兹促成下，他终于于2024年在《死侍与金刚狼》如愿登场，之后又确认回归《复仇者联盟 5》。",
+     "href": "",
+     "img": "https://image.gcores.com/0fafe26ef163dc6797adb4405cceeb46-1040-553.png"
+    },
+    {
+     "at": 1103,
+     "title": "情怀打分",
+     "content": "看过的听众朋友给这部电影打几分？不管是漫威的老粉还是新人，都可以在评论区聊聊你对这部作品的看法。",
+     "href": "",
+     "img": "https://image.gcores.com/9a4f993c7a38ac6923fdefaa65fdc3fa-151-162.png"
+    },
+    {
+     "at": 1210,
+     "title": "动力甲",
+     "content": "最标志性的视觉化要素。",
+     "href": "",
+     "img": "https://image.gcores.com/ee64722b139d0ca6d468cf404be57ed3-651-441.png"
+    },
+    {
+     "at": 1321,
+     "title": "《曼达洛人》和《波巴·费特之书》",
+     "content": "讲述了两位曼达洛武士各自的传奇经历。",
+     "href": "",
+     "img": "https://image.gcores.com/76faa90cc7ce2b2cfaded7a401c87da7-889-662.png"
+    },
+    {
+     "at": 1433,
+     "title": "《哈利波特》剧集",
+     "content": "虽然争议不断，但还蛮期待的，很想看。",
+     "href": "",
+     "img": "https://image.gcores.com/17e61157c0593227fb12ccadd4edd4c1-1080-1350.jpg"
+    },
+    {
+     "at": 1513,
+     "title": "剧版斯内普",
+     "content": "能演好就行...",
+     "href": "",
+     "img": "https://image.gcores.com/e8a962e2ea4c25762eb94bc4b478a09f-541-303.png"
+    },
+    {
+     "at": 1580,
+     "title": "先入为主",
+     "content": "不少观众都是从电影入坑《哈利波特》系列的，已经先入为主了，不知道剧版的改动能否被观众接受。",
+     "href": "",
+     "img": "https://image.gcores.com/0f193eaad9bf67b8a160337763a5e1be-550-814.jpg"
+    },
+    {
+     "at": 1655,
+     "title": "相似的角色",
+     "content": "有着相似的画风、特征，玩家一眼就能认出。",
+     "href": "",
+     "img": "https://image.gcores.com/b41bcd8f9c5083b655680def91167820-496-608.png"
+    },
+    {
+     "at": 1769,
+     "title": "拓宽眼界",
+     "content": "不要钻牛角尖。多接触各种作品，以一种包容的心态去看。",
+     "href": "",
+     "img": "https://image.gcores.com/8b83bb7c6755437577de3a1061e7f390-1080-1350.jpg"
+    },
+    {
+     "at": 1820,
+     "title": "批评与自我批评",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/e00cb5e17598e54508dbb54cd82ae816-688-336.png"
+    },
+    {
+     "at": 1860,
+     "title": "广度和深度的取舍",
+     "content": "在收获的更广泛的用户中，其中也有一部分用户是愿意咀嚼和挖掘深度内容的。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 1903,
+     "title": "《巫师4》",
+     "content": "巫师不小众了，我不玩了。",
+     "href": "",
+     "img": "https://image.gcores.com/4945a13f3be0d6e30e53aeacea28ac70-690-386.png"
+    },
+    {
+     "at": 1965,
+     "title": "《边缘行者》系列",
+     "content": "第二季也出现了和复联5同样的问题，多线叙事混乱，人物立不住。",
+     "href": "",
+     "img": "https://image.gcores.com/9a6e5c69ea3592fd3da4ccbb99ea2b1d-882-662.png"
+    },
+    {
+     "at": 2067,
+     "title": "平庸之作",
+     "content": "好比春晚，求稳才是第一位。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2205,
+     "title": "《Metal Gear Survive》",
+     "content": "故事承接《原爆点》，士兵被虫洞传送到异世界 Dite。游戏沿用 MGSV 引擎，融合潜行、生存建造与四人合作塔防，玩家需要管控饥渴、抵御结晶怪物。口碑一般。",
+     "href": "",
+     "img": "https://image.gcores.com/4c968ab2d83ccf93c859fd05f6a441e3-4608-2880.jpg"
+    },
+    {
+     "at": 2251,
+     "title": "《Starfield》",
+     "content": "小陶听完这期节目感动哭了！",
+     "href": "",
+     "img": "https://image.gcores.com/61e27b43fdb6f3c20631064ed3219919-2276-1280.jpg"
+    },
+    {
+     "at": 2350,
+     "title": "许愿式编程",
+     "content": "更羡慕xqc了...",
+     "href": "",
+     "img": "https://image.gcores.com/e31f95ae782daf3246532c86c6bd7aed-438-123.png"
+    },
+    {
+     "at": 2408,
+     "title": "好男人",
+     "content": "还真是！",
+     "href": "",
+     "img": "https://image.gcores.com/4a53a617778969812554f65f217aa059-520-651.png"
+    },
+    {
+     "at": 2473,
+     "title": "尼克·贝利克‌",
+     "content": "4代主角，东欧出身，曾卷入巴尔干内战，所在部队遭伏击几乎全军覆没。战后他辗转犯罪地下世界，投奔自由城的堂兄Roman，却发现对方夸耀的“美国梦”全是谎言。",
+     "href": "",
+     "img": "https://image.gcores.com/86e8d06ca822a7de3c617aa794951b85-1090-683.png"
+    },
+    {
+     "at": 2532,
+     "title": "角色回归",
+     "content": "应该说的是6代回归。",
+     "href": "",
+     "img": "https://image.gcores.com/df234c20b3b7f4d82d0c7f1450780ce8-573-388.png"
+    },
+    {
+     "at": 2601,
+     "title": "剧情之外",
+     "content": "R星给高保真的开放世界树立了新的标杆。",
+     "href": "",
+     "img": "https://image.gcores.com/5ad06a2016d88aacf01a9a92e91d7464-1080-607.jpg"
+    },
+    {
+     "at": 2659,
+     "title": "四平八稳",
+     "content": "内容创作者的想象力要超过AI，才能写出好作品。",
+     "href": "",
+     "img": "https://image.gcores.com/d2f5cf6106a4261842756ac0ee875966-690-431.jpg"
+    },
+    {
+     "at": 2739,
+     "title": "我的童年",
+     "content": "你最早接触的GTA是哪一代？又是哪一代GTA给你留下了最深的印象？",
+     "href": "",
+     "img": "https://image.gcores.com/bb64565a28c258076e53399ca8b719cd-1280-720.jpg"
+    },
+    {
+     "at": 2822,
+     "title": "广大玩家",
+     "content": "并不是所有人都看重故事，游戏所涵盖的各个方面都有可能打动一个玩家。",
+     "href": "",
+     "img": "https://image.gcores.com/23876fb8358d540fec61c21f7554bffc-1063-528.png"
+    },
+    {
+     "at": 2904,
+     "title": "黄仁勋故事",
+     "content": "写个自传吧。",
+     "href": "",
+     "img": "https://image.gcores.com/f01928c6cc7b6c184ab8012433c19c10-541-385.png"
+    },
+    {
+     "at": 2972,
+     "title": "《影之刃零》",
+     "content": "玩家普遍对动作游戏的剧情期待较低。",
+     "href": "",
+     "img": "https://image.gcores.com/4dc6501c468fd9da589d8d40e62fcda5-441-545.png"
+    },
+    {
+     "at": 3062,
+     "title": "保持初心",
+     "content": "保持了老作品中的世界观和设定，原汁原味。",
+     "href": "",
+     "img": "https://image.gcores.com/07909a186e0cd83ccf5044df89b6a6f2-955-579.png"
+    },
+    {
+     "at": 3140,
+     "title": "注重剧情",
+     "content": "不做能力之外的事不一定是坏事...",
+     "href": "",
+     "img": "https://image.gcores.com/2990594e6bc347389df713af2f38ef65-675-501.png"
+    },
+    {
+     "at": 3232,
+     "title": "黑曜石",
+     "content": "厨艺不精。",
+     "href": "",
+     "img": "https://image.gcores.com/7b65776b279a4fda44b76a231d0046af-411-142.png"
+    },
+    {
+     "at": 3309,
+     "title": "《龙腾世纪4》",
+     "content": "不光玩家不喜欢，制作团队也不太喜欢。",
+     "href": "",
+     "img": "https://image.gcores.com/e9451e4d51749f54b82aaeb0b9b08310-865-475.png"
+    },
+    {
+     "at": 3419,
+     "title": "老IP复活",
+     "content": "不是原班人马，变味儿了。",
+     "href": "",
+     "img": "https://image.gcores.com/464c027d67aca8cef930d37ad5971793-370-448.jpg"
+    },
+    {
+     "at": 3478,
+     "title": "steam年度报告",
+     "content": "今年哪款游戏玩的时间最长？",
+     "href": "",
+     "img": "https://image.gcores.com/627b018c519f5b6a24355a20c2c0054b-586-515.png"
+    },
+    {
+     "at": 3523,
+     "title": "《苍穹浩瀚：奥西里斯重生》",
+     "content": "明年第二季度才上线~",
+     "href": "",
+     "img": "https://image.gcores.com/438ff556bb62af254f12ce523d310f35-1920-1080.jpg"
+    },
+    {
+     "at": 3585,
+     "title": "最佳独立游戏",
+     "content": "true dude.",
+     "href": "",
+     "img": "https://image.gcores.com/617cc0962919cef2e0aff896d70a0715-1012-593.png"
+    },
+    {
+     "at": 3626,
+     "title": "最佳音乐",
+     "content": "萝卜青菜，各有所爱。",
+     "href": "https://music.163.com/song?id=3463216379&uct2=U2FsdGVkX186JN+gsrl4OSDJ6QBxw26hYSI7+Zps4ko=",
+     "img": "https://image.gcores.com/c119b6032785859bbb2cec0978b2a190-1120-630.jpg"
+    },
+    {
+     "at": 3676,
+     "title": "娱乐活动",
+     "content": "乐呵乐呵得了。",
+     "href": "",
+     "img": "https://image.gcores.com/b4ae12beedb1b2559c1ac45863aedce5-947-533.png"
+    },
+    {
+     "at": 3749,
+     "title": "饥饿营销",
+     "content": "太坏了迪士尼，现在给我拍！",
+     "href": "",
+     "img": "https://image.gcores.com/7a78c586a8540b396677d20538db2950-607-612.png"
+    },
+    {
+     "at": 3827,
+     "title": "白问",
+     "content": "欢迎听众朋友们在评论区积极回答这个问题，答对即可获得无畏机甲试驾体验（3天）。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 3895,
+     "title": "老鼠屎理论",
+     "content": "哎呦老鼠...",
+     "href": "",
+     "img": "https://image.gcores.com/fa2ee59fa52d3aa3e9198d126b7a5a26-442-348.png"
+    },
+    {
+     "at": 3991,
+     "title": "交叉审判",
+     "content": "错杀会大大降低。",
+     "href": "",
+     "img": "https://image.gcores.com/7cff7385e6ef5e67ffe1f9312f90e57d-729-374.png"
+    },
+    {
+     "at": 4127,
+     "title": "多练",
+     "content": "魔兽争霸，启动！",
+     "href": "",
+     "img": "https://image.gcores.com/ba23fd138681a317e696ab39fd153eef-746-496.png"
+    },
+    {
+     "at": 4190,
+     "title": "给牛加餐",
+     "content": "怪不得白老师没头发！太爱惜牛了！",
+     "href": "",
+     "img": "https://image.gcores.com/22e04c296c0520981994650d89807fac-229-218.png"
+    },
+    {
+     "at": 4261,
+     "title": "传奇agent驾驶员",
+     "content": "世界需要更多xqc。",
+     "href": "",
+     "img": "https://image.gcores.com/aa5f54089f898e7a834e99aa694ef81c-747-323.png"
+    },
+    {
+     "at": 4377,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，您现在收听到的是《上古卷轴4：湮灭》游戏原声《Reign of the Septims》，我们下期再见！",
+     "href": "https://music.163.com/song?id=1593414&uct2=U2FsdGVkX1/AqSxtsS3S+ejle4fn1NjFIsXRnKukqYo=",
+     "img": "https://image.gcores.com/f351a203d55c709afe649ff6ab4303df-1500-1500.jpg"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 70475560,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223432.json"
+  },
   "223431": {
    "id": "223431",
    "guid": "gcores-radio-223431",
@@ -526,8 +935,8 @@
      "img": "https://image.gcores.com/74e7d83fccfb647165db46d2cea0584a-1600-1600.jpg"
     }
    ],
-   "tl_checked": 1,
    "length": 88313222,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223431.json"
   },
   "223703": {
@@ -39929,1003 +40338,6 @@
    "length": 52720654,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218979.json"
-  },
-  "218678": {
-   "id": "218678",
-   "guid": "gcores-radio-218678",
-   "title": "《Signalis》故事·黄历说26年七夕忌结婚，宜安葬",
-   "category_raw": "Gadio Story",
-   "category": "Gadio Story",
-   "published_at": "2026-08-30T23:00:00+08:00",
-   "duration": 9560,
-   "audio": "https://alioss.gcores.com/uploads/audio/17560f64-21d8-4d1e-9dfa-8a2ca4df9001.mp3",
-   "page_url": "https://www.gcores.com/radios/218678",
-   "image": "https://image.gcores.com/7fc14a2e51aa6722a457f18f048507ea-1600-900.jpg",
-   "summary": "机核节目围绕《Signalis》的故事展开，以“我还是我，你却不再是你”为引，探讨作品中的身份与地狱意象，并引用“地球的毛孔本应足够，却被秘密地挖开了许多大洞”等文本。",
-   "content_html": "<p>本期时间轴制作： 天行</p>\n<p>“地球的毛孔本应足够，却被秘密地挖开了许多大洞；而本应爬行的生物学会了行走。”</p>",
-   "participants": [
-    "萝萝又卜卜",
-    "肉肉引擎！"
-   ],
-   "media_id": "22650",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场BGM",
-     "content": "欢迎收听本期节目，您现在听到的是来自Tom Schley的《Die Toteninsel(Emptiness)》。",
-     "href": "",
-     "img": "https://image.gcores.com/d3d848d585b1344db75ef62db9de144f-447-447.jpg"
-    },
-    {
-     "at": 34,
-     "title": "中元节特别篇",
-     "content": "祝大家新年快乐。",
-     "href": "",
-     "img": "https://image.gcores.com/b3cdb6e720bf11437637184427c9beba-240-245.png"
-    },
-    {
-     "at": 79,
-     "title": "中元夜话",
-     "content": "今年的故事相当精彩，请诸位静听。",
-     "href": "https://www.bilibili.com/video/BV1sK8d6rEXG/?spm_id_from=333.337.search-card.all.click&vd_source=c50c1753d4defc2ea97046d7c12899ef",
-     "img": "https://image.gcores.com/d64494981fa3b0daa6c97dcbefc8b399-956-536.webp"
-    },
-    {
-     "at": 162,
-     "title": "翻黄历",
-     "content": "七月初七，宜安葬。",
-     "href": "",
-     "img": "https://image.gcores.com/ff6c0f3cabc2c3dffdd28608a442a1bb-1280-800.png"
-    },
-    {
-     "at": 250,
-     "title": "《失落讯号SIGNALIS》",
-     "content": "《Signalis》是一款2022年发售的生存恐怖 游戏，由德国工作室rose-engine开发， Humble Games和Playism联合发行。玩家将操控名为Elster/LSTR的机器人，在醒来后发现自己身处一个充满敌意的采矿设施中，并试图解开一系列超自然谜团。\n\n这款游戏旨在复刻第五世代游戏的画面和玩法，其灵感源自《寂静岭》和《生化危机》系列。此外，游戏的美学灵感还来自包含记忆主题的传统艺术作品和电影。《Signalis》于2022年10月27日登陆Steam、Nintendo Switch、PlayStation 4和Xbox One平台。游戏发售后获得了普遍好评，并斩获多项奖项，包括2023年Fear Fest：恐怖游戏大奖的年度最佳叙事奖和年度最佳独立游戏奖。",
-     "href": "",
-     "img": "https://image.gcores.com/c74a0492dee252dec6eb3eed9547b569-1440-2160.jpg"
-    },
-    {
-     "at": 376,
-     "title": "吃得巨杂",
-     "content": "知识都学杂了",
-     "href": "",
-     "img": "https://image.gcores.com/792a51a33baf6f764ca44405f68ac508-857-1200.avif"
-    },
-    {
-     "at": 522,
-     "title": "表达大于服务",
-     "content": "所有人，感受。",
-     "href": "",
-     "img": "https://image.gcores.com/342f57da2d5b1b616e88349cb40c64c8-460-215.jpg"
-    },
-    {
-     "at": 604,
-     "title": "引起波澜",
-     "content": "根据评论聚合网站Metacritic的数据，《Signalis》获得了“普遍好评”，而根据OpenCritic 的数据，85% 的评论家推荐了这款游戏。MetalSucks将这款游戏描述为“一部融入复古未来生存恐怖杰作的黑暗爱情故事”。Signalis入选Polygon评选的 2022 年 50 款最佳游戏榜单，位列第 12 位。Willa Rowe 在Inverse发表的评论中称这款游戏为“2022 年最佳恐怖游戏”。",
-     "href": "",
-     "img": "https://image.gcores.com/b3639b56d134ca84c4ee33a9739562d8-1440-2160.jpg"
-    },
-    {
-     "at": 725,
-     "title": "再玩一次",
-     "content": "原版一周目几乎不可能把故事玩明白。",
-     "href": "",
-     "img": "https://image.gcores.com/d5859b024b38bc24f21ea0561ceeb114-1920-1080.webp"
-    },
-    {
-     "at": 851,
-     "title": "难以呈现",
-     "content": "最好的方法还是自己去玩。",
-     "href": "",
-     "img": "https://image.gcores.com/0eeb003ab4f9d34e350120772e90c9e4-444-250.avif"
-    },
-    {
-     "at": 930,
-     "title": "《SIGNALIS》",
-     "content": "您现在听到的是来自 群星 的《（G4）Three Note Oddity》。",
-     "href": "",
-     "img": "https://image.gcores.com/c36a1a7c163131bf886476e5b09bdec2-320-180.jpg"
-    },
-    {
-     "at": 1048,
-     "title": "复制体（Replikas）",
-     "content": "玩家扮演的角色艾尔斯特（Elster）是一名飞船技师复制体。",
-     "href": "",
-     "img": "https://image.gcores.com/842aeb5cda9a7f42038c2da925fb5c7a-1400-788.png"
-    },
-    {
-     "at": 1195,
-     "title": "下期再见",
-     "content": "感谢您的收听，我们明年再见。",
-     "href": "",
-     "img": "https://image.gcores.com/2cb60f70bc81656cd3025c3b8e528ed3-334-246.jpg"
-    },
-    {
-     "at": 1340,
-     "title": "《黄衣之王》",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/1645607662df7f84b7890c6fa5123070-1424-955.png"
-    },
-    {
-     "at": 1421,
-     "title": "The King in Yellow",
-     "content": "《黄衣之王》（The King in Yellow），也译作黄衣王、黄衣国王，是美国作家罗伯特·钱伯斯1895年出版的一部短篇恐怖小说集，共包含10个故事。其中头四部提到了一部名为《黄衣之王》的剧本，读到它的人都会发疯。这个剧本又与一个叫做“黄衣之王”的超自然存在有关。",
-     "href": "",
-     "img": "https://image.gcores.com/562f6a02602797f5dc672423acd6be93-535-400.jpg"
-    },
-    {
-     "at": 1503,
-     "title": "“黄衣之王”哈斯塔",
-     "content": "H·P·洛夫克拉夫特在1927年读到了《黄衣之王》，并将其中的一些元素，如哈利湖（Lake of Hali）和黄之印（Yellow Sign），加入到他的作品《暗夜呢喃》中。“黄衣之王”本身则以哈斯塔的形象出现。",
-     "href": "",
-     "img": "https://image.gcores.com/cf46e83febe2204280642e4a1caa047b-960-1345.jpg"
-    },
-    {
-     "at": 1549,
-     "title": "电台亮了",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/4a4d9517b04b14993ead231c8634eec8-2560-1440.webp"
-    },
-    {
-     "at": 1584,
-     "title": "三连怪音",
-     "content": "G04，又称“三音符怪异电台（Three Note Oddity）”，是一个据信由匈牙利情报部门运营的数字电台。其频率表明，其活动很可能仅限于欧​​洲。这是一个非常常规且稳定的电台，自冷战高峰时期以来基本保持不变。\n\n该电台使用德语，且在欧洲范围内进行常规广播，因此其目标很可能是德国。发射台据信位于匈牙利布达佩斯附近。广播通常伴有很大的嗡嗡声，导致音质极差。该电台于2005年停止运营。\n\n它使用的声音被描述为G03的声音，这意味着它是另一个由斯塔西 Sprach Morse 机器生成的德国数字电台。",
-     "href": "",
-     "img": "https://image.gcores.com/84e7c52a63530a712314d9c27f8088a7-480-360.jpg"
-    },
-    {
-     "at": 1752,
-     "title": "《肖邦24首前奏曲》之15",
-     "content": "《肖邦24首前奏曲》（作品28）是波兰作曲家弗雷德里克·肖邦创作的钢琴曲集，涵盖了所有的24个大调和小调。第15首（降D大调）：《雨滴前奏曲》，因单调重复的音符如同雨滴声而得名。",
-     "href": "",
-     "img": "https://image.gcores.com/51926b8e5a52f03b380bfa51e725c307-300-300.jpg"
-    },
-    {
-     "at": 1811,
-     "title": "序章完",
-     "content": "“Wake up, remember our promise.”",
-     "href": "",
-     "img": "https://image.gcores.com/f1e71a21bce5e4b8497e512b557ee24f-460-215.jpg"
-    },
-    {
-     "at": 1836,
-     "title": "第一章“SYNCHRONIZITÄT”",
-     "content": "共时性（德语：Synchronizität，英语：synchronicity，又译同时性、同步性），是瑞士心理学家荣格1920年代提出的一个概念，内涵包括了“有意义的巧合”，用于表示在没有因果关系的情况下出现的事件之间看似有有意义的关联。",
-     "href": "",
-     "img": "https://image.gcores.com/706e3de5cef35d54d073498dff83c91e-1200-360.webp"
-    },
-    {
-     "at": 1957,
-     "title": "“灵鹊”Elster",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/74142a10b4d0ba8f8502a68a77e6bb78-1400-788.png"
-    },
-    {
-     "at": 2034,
-     "title": "Alina Seo",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/5b3bf1f0bb6caaaa7abe44496f9a44c5-413-484.jpg"
-    },
-    {
-     "at": 2059,
-     "title": "战斗",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/abf37db91cdfa6773cce0bb568e72b5b-1920-1080.jpg"
-    },
-    {
-     "at": 2081,
-     "title": "Type75",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/b7300ce9118f10e970cbc9f7a6729d35-600-338.jpg"
-    },
-    {
-     "at": 2125,
-     "title": "“不超六原则”",
-     "content": "原版压力过于大了，所以后面改了。",
-     "href": "",
-     "img": "https://image.gcores.com/1608252ffde9b9a97593ee92f1c18075-434-707.jpg"
-    },
-    {
-     "at": 2276,
-     "title": "一路向下",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/86f82b994e7bab4a0b89ee8dddea08bf-265-360.png"
-    },
-    {
-     "at": 2322,
-     "title": "EULR",
-     "content": "EULR(Einfache Universelle Leichte Replika，即“简单通用复制体”)，他们是欧亚国的普通多功能单位,可以承担厨师、护士、清洁工、简单医务工作者和办公室工作人员等工作。\n\nEULR的设计并非用于战斗场景,因为其轻量化框架不适合直接作战。相反,他们被视为偏远和偏远设施的主要候选群体,因为这些设施的物资可能受到限制。由于国家制造成本低廉,他们经常被部署。",
-     "href": "",
-     "img": "https://image.gcores.com/a8dcfced0813830c728cd0a05ef1c4f4-356-552.webp"
-    },
-    {
-     "at": 2362,
-     "title": "欧亚国",
-     "content": "The Eusan Nation欧亚国是“信号”宇宙中的一个主要派别。它由一个以军国主义历史著称的专制极权政权统治。游戏中大多数角色都是欧亚国的公民,所有游戏的活动都发生在太阳系中多个星球的国家范围内。",
-     "href": "",
-     "img": "https://image.gcores.com/75dc968ad59047f8bde2dbdbb7fbfb5a-387-234.webp"
-    },
-    {
-     "at": 2392,
-     "title": "“完型体”",
-     "content": "“Gestalt完型体”是指欧亚国境内的平民、工人和军官。术语“完型体”（Gestalt）在德语中意为“形状”，这一名称似乎源于他们为“复制体”单位提供了神经模式。与此相反，欧亚国境内的所有人类似乎都是“完型体”。",
-     "href": "",
-     "img": "https://image.gcores.com/ec9c6c3defd3cba3a8be763e7a811153-732-419.jpg"
-    },
-    {
-     "at": 2544,
-     "title": "ARAR",
-     "content": "ARAR（Allzweck-Reparatur-Arbeiter Replika），即“多功能维修工复制品‘Macaw’”（或简称Ara），是第二代低成本通用型复制品。由于这些单位在多种工种领域均具备专业技能，因此被广泛部署于欧亚国的各个工业领域。",
-     "href": "",
-     "img": "https://image.gcores.com/e610b372100c0fb77d46e3f8897328f7-356-552.webp"
-    },
-    {
-     "at": 2589,
-     "title": "STAR",
-     "content": "STAR（Sicherheitstechniker-Aufseher-Replika），即“安全技术员守卫复制品‘Starling’”（或简称“Star”），是第四代低成本战斗复制品。这些单位属于“普罗泰克托”安全技术员守卫。",
-     "href": "",
-     "img": "https://image.gcores.com/b00d2e406169185e4495841104b0f468-356-552.webp"
-    },
-    {
-     "at": 2655,
-     "title": "KLBR",
-     "content": "KLBR（生物共振技术指挥控制单元-复制品，代号“蜂鸟”），或称Kolibri，是第六代高科技生物共振专家型复制品。在S-23谢尔皮斯基等各类设施中均有其踪影，这些单位的功能与政治干部相当，利用其谐振器操纵复制品和格斯塔尔特两方的思维。",
-     "href": "",
-     "img": "https://image.gcores.com/69fedbeef06bd2691650e0b7f5e3d1e8-356-552.webp"
-    },
-    {
-     "at": 2674,
-     "title": "生物共振技术",
-     "content": "生物共振Bioresonance是《SIGNALIS》世界观和故事中至关重要的一种现象。虽然并未明确说明其具体本质，但已知其效应具有同步性、范围广阔且威力强大，能够改变现实并引发物理现象。\n\n那些能够通过意念感知并操控这种现象的人被称为“生物共振者”。“生物共振”一词很可能是“生物”和“共振”两个词的组合词。",
-     "href": "",
-     "img": "https://image.gcores.com/34b516c18b9eb0343db898e1c451666b-300-169.png"
-    },
-    {
-     "at": 2776,
-     "title": "信号干扰",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/11b0430d13fce3638ea03c2bda7bce2a-1042-589.jpg"
-    },
-    {
-     "at": 2836,
-     "title": "诗歌一",
-     "content": "超越太阳，\n在群星背后的黑暗中，\n我看见了一位神的面容，\n那形状与色彩，\n语言无法描述。\n我看见世界的六面\n徐徐展开，光芒将我吞没。\n我已与虚无合而为一，\n在那里，生死皆无意义",
-     "href": "",
-     "img": "https://image.gcores.com/a177f42ea68f511930221454b1c8f067-567-311.webp"
-    },
-    {
-     "at": 2869,
-     "title": "诗歌二",
-     "content": "我又看见\n第六印被揭开\n大地便震动了\n太阳变黑了\n月亮像血一样\n众星从天上坠落",
-     "href": "",
-     "img": "https://image.gcores.com/094c50dea8c5efad55458ff4ae84ccf3-637-507.png"
-    },
-    {
-     "at": 2908,
-     "title": "不稳定",
-     "content": "复制过程中会逐渐产生一种“完型崩坏”。\n\n语义饱和（英语：semantic satiation），又称字形饱和、完形崩坏（德语：Gestaltzerfall），是一种心理学现象，指的是人在重复盯着一个字或者一个单词长时间后，会发生突然不认识该字或者单词的情况。完形崩坏的原理在于“注意力转移”，当人眼对一个字盯了一段时间后，大脑会不由自主地只注意字的某一部分，从而使这个字丧失了整体感，继而对这个字的读音和意义的记忆也会变得模糊。",
-     "href": "",
-     "img": "https://image.gcores.com/a058ece0c484e3ef745bbd695a91c08f-554-554.jpg"
-    },
-    {
-     "at": 3006,
-     "title": "存档",
-     "content": "吃闪了宝贝",
-     "href": "",
-     "img": "https://image.gcores.com/ccd961cababec89c5b22a12a0dd27702-738-414.jpg"
-    },
-    {
-     "at": 3064,
-     "title": "你会后悔的。",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/4bc4b2e078bf21b3193f7e24a9d44a46-640-416.webp"
-    },
-    {
-     "at": 3103,
-     "title": "“伊萨”·伊藤",
-     "content": "伊索尔德·“伊萨”·伊藤（Isolde \"Isa\" Itou，或简称伊萨）是来自维内塔星球的完型体，也是《SIGNALIS》中的第二主角。",
-     "href": "",
-     "img": "https://image.gcores.com/06f9c4208fb4337acb658ba7bf18e54c-368-512.webp"
-    },
-    {
-     "at": 3164,
-     "title": "Alina Seo 艾琳娜·徐",
-     "content": "阿丽娜·徐是维内坦战争的老兵，曾服役于欧亚国人民军。在S-23谢尔宾斯基的各个角落，还可以找到与她相关的物品以及据称由她撰写的日记。",
-     "href": "",
-     "img": "https://image.gcores.com/3dfc24a7792c3f074aced8b673ea8d58-356-584.webp"
-    },
-    {
-     "at": 3195,
-     "title": "Vineta",
-     "content": "维内塔是太阳系中距离太阳第二近的行星，也是第二颗有生命存在的行星。",
-     "href": "",
-     "img": "https://image.gcores.com/48b21d73ea3918aac2d08cca3bd2eeea-219-360.webp"
-    },
-    {
-     "at": 3280,
-     "title": "“猎鹰”Adler",
-     "content": "阿德勒是一台在S-23谢尔宾斯基设施中工作的ADLR型“Replika”。",
-     "href": "",
-     "img": "https://image.gcores.com/9e51a9c3f8848d8137f6631bb509c6b3-600-523.webp"
-    },
-    {
-     "at": 3298,
-     "title": "MNHR “Mynah”米娜",
-     "content": "MNHR（采矿、核技术、高安全级复制品），即“Mynah”型复制品，是第三代工业专用复制品。这些复制品被部署在欧亚国各地的危险工作环境中，包括谢尔宾斯基矿区。",
-     "href": "",
-     "img": "https://image.gcores.com/3bb53159e88c89992bf3e1ec679469f2-356-552.webp"
-    },
-    {
-     "at": 3359,
-     "title": "推下电梯",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/945fd5fcba2f6d5aeba585a0dd0682c7-690-322.jpg"
-    },
-    {
-     "at": 3404,
-     "title": "神游",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/e890e1da73584fe21182e8e5576fdd02-1280-720.jpg"
-    },
-    {
-     "at": 3475,
-     "title": "小箱子",
-     "content": "“蝴蝶盒”谜题是S-23谢尔宾斯基中的一道静态谜题。其中包含关键道具“永恒之盘”。",
-     "href": "",
-     "img": "https://image.gcores.com/df4394a92cc047925307ee19ca01dc0b-1920-1080.png"
-    },
-    {
-     "at": 3518,
-     "title": "石板",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/d6233201808401a2247108a0bd2756ba-1334-588.png"
-    },
-    {
-     "at": 3599,
-     "title": "Adler的日记",
-     "content": "除了在S-23谢尔宾斯基监狱担任管理员职务外, 人们对阿德勒的过去知之甚少。然而,他会在日记中写下游戏事件发生前发生的事件,因为事件逐渐被扭曲所掩盖。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3697,
-     "title": "游隼的卧室",
-     "content": "两米五的大姐姐",
-     "href": "",
-     "img": "https://image.gcores.com/4a17db4ef3af299ad1176122d2a6051c-640-360.webp"
-    },
-    {
-     "at": 3714,
-     "title": "第二章“LIMINALITÄT”",
-     "content": "Liminality（德语：LIMINALITÄT）阈限，指的是在过渡仪式的中间阶段出现的模糊或迷失状态，此时参与者不再保持仪式前的状态，但尚未开始向仪式完成后将要拥有的状态过渡。\n\n范·根纳普创造了“过渡性”（liminality）一词，并于1909年出版了《过渡仪式》 （Rites de Passage）一书。该书探讨并发展了小型社会仪式语境下的过渡性概念。范·根纳普在书中首先识别了各种仪式的类别。他区分了那些导致个人或社会群体地位改变的仪式，以及那些标志着时间流逝过渡的仪式。",
-     "href": "",
-     "img": "https://image.gcores.com/e86ebcd488f7b013fa18db195c480894-1920-713.png"
-    },
-    {
-     "at": 3748,
-     "title": "爆眼",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/758d8c58a231211955095b13c4253336-640-360.png"
-    },
-    {
-     "at": 3841,
-     "title": "冷原星",
-     "content": "冷原星究竟是什么样子的？",
-     "href": "",
-     "img": "https://image.gcores.com/e6e7fcffc701f54b4debb753fd772182-925-331.jpg"
-    },
-    {
-     "at": 3910,
-     "title": "“Nowhere”",
-     "content": "“Nowhere”是《SIGNALIS》中的重要地点，也是游戏第二章“Liminalität”的主要舞台。它被描绘成一个巨大的、迷宫般的地下建筑群，位于伦格星的S-23谢尔宾斯基发掘遗址之下。该设施的上层由混凝土和生锈的金属房间构成，而下层则几乎完全被肉质组织所包裹。",
-     "href": "",
-     "img": "https://image.gcores.com/d965a79a51dcc93bc94dfc309576ad8a-1920-1080.webp"
-    },
-    {
-     "at": 4008,
-     "title": "“鵺”Nue",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/1417e7ad247c47ccd1faa4c64daa5d9d-640-360.png"
-    },
-    {
-     "at": 4044,
-     "title": "一枪干碎",
-     "content": "“猎鹰”的大口径步枪",
-     "href": "",
-     "img": "https://image.gcores.com/3366fc0a1d51ec6ab770f8265d056b7c-600-449.webp"
-    },
-    {
-     "at": 4099,
-     "title": "红门",
-     "content": "阿德勒站在红门旁看着灵鹊。",
-     "href": "",
-     "img": "https://image.gcores.com/b8c8c30cf8745bead05701d3937b687a-640-360.png"
-    },
-    {
-     "at": 4185,
-     "title": "红门之后",
-     "content": "章节结尾CG开始于2：17：00处",
-     "href": "https://www.youtube.com/watch?v=Rv8gtm5XoHg",
-     "img": "https://image.gcores.com/d1d0bc38f147a5b237e3ce45ad65dc75-1919-1079.png"
-    },
-    {
-     "at": 4200,
-     "title": "飞船",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/bd6a2cfd203d561bbc9827de56808b49-1919-1079.png"
-    },
-    {
-     "at": 4209,
-     "title": "《死之岛》",
-     "content": "死之岛（德语：Die Toteninsel）是瑞士德籍画家阿诺德·勃克林最著名的一幅画作。",
-     "href": "",
-     "img": "https://image.gcores.com/3eda32d0993c726ce397dd708ed80259-3811-2313.jpg"
-    },
-    {
-     "at": 4236,
-     "title": "回头",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/7b7d932e9c5dbf2a84f042826ed6101d-1919-1079.png"
-    },
-    {
-     "at": 4256,
-     "title": "EVA运镜",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/8094fcd7443bbbf6f776d74523e059de-220-220.gif"
-    },
-    {
-     "at": 4268,
-     "title": "Ariane Yeong",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/5334006c3c3f9fae53648d73cf773a2d-1919-1079.png"
-    },
-    {
-     "at": 4277,
-     "title": "回头",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/d21bfa98f4d6000fc13f39cd91a64ab3-1919-1079.png"
-    },
-    {
-     "at": 4334,
-     "title": "柱子",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/eca20f11636695c1796f63d7f23363d1-1919-1079.png"
-    },
-    {
-     "at": 4341,
-     "title": "合影",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/12175056ab7f6da5f91269cf0de4ae97-1919-1079.png"
-    },
-    {
-     "at": 4350,
-     "title": "《被遗忘的海岸》",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3d1e5ea5e0a11a7f62492eb99c329625-860-466.jpg"
-    },
-    {
-     "at": 4362,
-     "title": "爬上飞船",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/69c9f01c7a48b354b1a647ff86cd5474-1919-1079.png"
-    },
-    {
-     "at": 4374,
-     "title": "拉断手臂",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/aae14aca050a20c1e7b590adea37d884-1919-1079.png"
-    },
-    {
-     "at": 4399,
-     "title": "死者眼眸",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/f3a05f81b9c2e02af9f1c6f056a17a2e-1919-1079.png"
-    },
-    {
-     "at": 4516,
-     "title": "再次醒来",
-     "content": "记住我们的誓言。",
-     "href": "",
-     "img": "https://image.gcores.com/123ded8e9ef99c35aaa35d664409d00e-1919-1079.png"
-    },
-    {
-     "at": 4531,
-     "title": "女孩",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/4dfc7dde47cde5709dbca6e11e3b1172-1919-1079.png"
-    },
-    {
-     "at": 4545,
-     "title": "相拥",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/66ca79f2915a986c2a7f1f5728d44610-1919-1079.png"
-    },
-    {
-     "at": 4560,
-     "title": "信号",
-     "content": "您现在听到的是来自 群星 的《（G4）Three Note Oddity》。",
-     "href": "",
-     "img": "https://image.gcores.com/b6f2675af34de5a7c88e3a1a86eb1b12-1919-1079.png"
-    },
-    {
-     "at": 4663,
-     "title": "第三章“GESTALTZERFALL”",
-     "content": "完形崩坏（德语：Gestaltzerfall），是一种心理学现象，指的是人在重复盯着一个字或者一个单词长时间后，会发生突然不认识该字或者单词的情况。完形崩坏的原理在于“注意力转移”，当人眼对一个字盯了一段时间后，大脑会不由自主地只注意字的某一部分，从而使这个字丧失了整体感，继而对这个字的读音和意义的记忆也会变得模糊。",
-     "href": "",
-     "img": "https://image.gcores.com/fde25657dc05bbc3ff0310fe3fa11e4a-1200-405.webp"
-    },
-    {
-     "at": 4695,
-     "title": "白发女孩",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/4b7439153ded90df3d73f66a3e4eb6f5-1919-1079.png"
-    },
-    {
-     "at": 4713,
-     "title": "照片",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/5a5bfe9b6fbeac52b6ce6d2951974156-1919-1079.png"
-    },
-    {
-     "at": 4780,
-     "title": "复制体的复制体",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/68e7f133d15ea0b16231692bc3fcd6f0-424-676.webp"
-    },
-    {
-     "at": 4826,
-     "title": "战斗形态",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/aaed5c06b5ec5246f1ab755aa23753b4-640-360.png"
-    },
-    {
-     "at": 4873,
-     "title": "全做了一遍",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/279f0fd5c3c5ede5ef82b5c286506729-1919-1079.png"
-    },
-    {
-     "at": 4905,
-     "title": "罗杰·彭罗斯",
-     "content": "罗杰·彭罗斯爵士（生于1931年8月8日）是一位英国数学家、数学物理学家和科学哲学家。他与斯蒂芬·霍金 共同获得1988年沃尔夫物理学奖，以表彰彭罗斯-霍金奇点定理，并因“发现黑洞的形成是广义相对论的可靠预言”而获得2020年诺贝尔物理学奖。他提出了彭罗斯三角形，并与M.C.埃舍尔通信，影响了他的《瀑布》和《上升与下降》。",
-     "href": "",
-     "img": "https://image.gcores.com/b8aa3d9602db65367e56b42f1e637a59-960-1213.jpg"
-    },
-    {
-     "at": 4919,
-     "title": "彭罗斯三角",
-     "content": "彭罗斯三角（英语：Penrose triangle），又称彭罗斯三角，是不可能物体中的一种。最早是由瑞典艺术家奥斯卡·路透斯沃德在1934年制作。英国数学家罗杰·彭罗斯及其父亲莱昂内尔·彭罗斯设计及推广，并在1958年2月份的《英国心理学月刊》（British Journal of Psychology）中发表，称之为“最纯粹形式的不可能”。\n\n彭罗斯三角看起来像是一个固体，由三个截面为正方形的长方体所构成，三个长方体组合成为一个三角形，但两长方体之间的夹角似乎又是直角。上述的性质无法在任何一个正常三维空间的物体上实现。这种物件只能存在于一些特定的欧氏三维流形中。\n\n彭罗斯三角虽然是不可能的物体，但是确实存在有三维物体，若在特定的角度下观看时，其看到的图案和彭罗斯三角的二维图案相同。彭罗斯三角可以指不可能的物体本身，也可以指其二维下的图案。\n\n荷兰艺术家莫里茨·科内利斯·埃舍尔的版画瀑布描绘了一个沿着二个拉长的彭罗斯三角边上曲折行进的水道，水道结束时的高度比原来的高度高二层楼，水最后形成瀑布，也是二个彭罗斯三角的短边，再由瀑布驱动水车旋转。",
-     "href": "",
-     "img": "https://image.gcores.com/3c488e7023c739671cc542b84c16cb28-960-871.webp"
-    },
-    {
-     "at": 4953,
-     "title": "白发女孩",
-     "content": "“你还记得我们的诺言吗？”",
-     "href": "",
-     "img": "https://image.gcores.com/c1146b5a0277507642916cb4924313e6-1919-1079.png"
-    },
-    {
-     "at": 4983,
-     "title": "巨大肿瘤",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/eafcfd2d76c36e0b8d56560a9adeb5a3-1919-1079.png"
-    },
-    {
-     "at": 4988,
-     "title": "白甲灵鹊",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/9bdafc4f8386511a856178d790da4de4-1919-1079.png"
-    },
-    {
-     "at": 5065,
-     "title": "STCR",
-     "content": "STCR（Sicherheitstechniker-Controller-Replika），即“安全技术员-控制器-复制品”（代号“Stork”），或称“Storches”，是第五代作战指挥型复制品。这些单位被部署用于监督和协调STARs。",
-     "href": "",
-     "img": "https://image.gcores.com/547aa42a78d6bd232d744525611b7427-356-552.webp"
-    },
-    {
-     "at": 5139,
-     "title": "“红色阵线”Rotfront",
-     "content": "Rotfront是绕太阳系第四颗行星运行的一颗卫星。它是太阳系中第四个存在生命的天体。\n\n这是阿丽亚娜、伊莎和埃里卡度过青少年时期的星球，也是尤桑民族扩张的重点目标。",
-     "href": "",
-     "img": "https://image.gcores.com/8573ab05f202e39b5b86176c072ffbca-220-359.webp"
-    },
-    {
-     "at": 5181,
-     "title": "阿德勒",
-     "content": "\"I HAVE BECOME WHOLE AGAIN. I wear no mask. AND I HATE EVERYTHING.\"",
-     "href": "",
-     "img": "https://image.gcores.com/7b74affcd0197ebf0bb49600db3a9aa3-640-360.webp"
-    },
-    {
-     "at": 5324,
-     "title": "消失了",
-     "content": "不带来任何答案。",
-     "href": "",
-     "img": "https://image.gcores.com/bf163d844e6320e70dacae401b30838f-1920-1080.jpg"
-    },
-    {
-     "at": 5350,
-     "title": "姐妹",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/d05ae882ff571ca017020111d533ffe8-1920-1080.jpg"
-    },
-    {
-     "at": 5389,
-     "title": "详细的资料",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/99a9be55697732650cde19c03c6e319b-1280-735.png"
-    },
-    {
-     "at": 5440,
-     "title": "Erika",
-     "content": "此图像来自官方百科signalis.wiki.gg/wiki/Erika_Itou",
-     "href": "",
-     "img": "https://image.gcores.com/fb79fb84710ec878f8dc6c58b44ea0e4-368-512.webp"
-    },
-    {
-     "at": 5550,
-     "title": "塔罗牌测试",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/9ce08acb89a79e08832643ba90651ecc-1919-1079.png"
-    },
-    {
-     "at": 5581,
-     "title": "旧照片",
-     "content": "Literary me.",
-     "href": "",
-     "img": "https://image.gcores.com/78cd255dc8c695ee4a1b04902491ae7e-1919-1079.png"
-    },
-    {
-     "at": 5647,
-     "title": "Yeong的公寓",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/502f2bed6960529881d20895525e2e5d-1920-1080.png"
-    },
-    {
-     "at": 5798,
-     "title": "FKLR“游隼”",
-     "content": "FKLR（Führungskommando-Leiteinheit-Replika），或称“法尔克”，是第六代高科技生物共振指挥型“复刻体”。它们被部署在欧亚国境内的每一处AEON设施中，担任“保护者”安全部队的指挥官。\n\n在每个AEON设施“保护者部队”的指挥体系中，法尔克单位扮演着至关重要的角色，既是安全主管，也是无可置疑的权威人物。它们配备了强大的原型生物共振模块，能够“左右意志较弱者的思想”和“洞悉其意图与情感”，还能远程操控物体。法尔克会获得机密文件，例如《Replika已知问题》系列和《操作规程：控制》，以便对其指挥下的低级Replika保持控制。",
-     "href": "",
-     "img": "https://image.gcores.com/e63ce70f16170993dca72b2901dfc005-640-360.png"
-    },
-    {
-     "at": 5881,
-     "title": "喜鹊",
-     "content": "无法抗拒闪闪亮亮的小东西",
-     "href": "",
-     "img": "https://image.gcores.com/d9de23bb54c2f49cd9df948f3e5cab09-613-500.jpg"
-    },
-    {
-     "at": 5903,
-     "title": "腐化游隼",
-     "content": "\"Both of us are incomplete, let us become whole again.\"",
-     "href": "",
-     "img": "https://image.gcores.com/a3e4492b8836c7dae8fc6fa408fb48b7-800-857.png"
-    },
-    {
-     "at": 5962,
-     "title": "刺向眼睛",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3890f2044606318ddde91c6760f4bcf2-640-360.png"
-    },
-    {
-     "at": 5981,
-     "title": "身受重伤",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/1d45f5fe87a8ee91fbb88d5242107185-1919-1079.png"
-    },
-    {
-     "at": 6000,
-     "title": "骗局",
-     "content": "THE CAKE IS A LIE.",
-     "href": "",
-     "img": "https://image.gcores.com/7eaee8c86ce1510bd5565277b5d2e5a6-1358-208.png"
-    },
-    {
-     "at": 6103,
-     "title": "一周目结局",
-     "content": "离去",
-     "href": "",
-     "img": "https://image.gcores.com/bab6af3316e89b0b6f95fad62abafd4a-1919-1079.png"
-    },
-    {
-     "at": 6240,
-     "title": "Ariane Yeong",
-     "content": "阿丽亚娜·杨于伦格历59-21-D日出生在Leng星，母亲是艾里斯·杨。在她的一生中，身为无线电员的艾里斯曾被派驻到“国家”的Rotfront殖民地，具体来说是Rotfront第06号行星际站。在这里，年幼体弱的阿丽亚娜几乎与外界隔绝，除了母亲之外对社会交往一无所知，这促使她对艺术产生了兴趣。然而，由于缺乏接触和长期与世隔绝，阿丽亚娜从未接受过任何形式的教育。这让阿丽亚娜的姑妈卡米拉·杨深感担忧，她希望带阿丽亚娜去Rotfront的C区——一个城市区——生活。伊里斯最终同意了，并将阿丽亚娜送到了Rotfront。",
-     "href": "",
-     "img": "https://image.gcores.com/59680d9796b5cb2e05964a5004a3fae2-368-512.webp"
-    },
-    {
-     "at": 6306,
-     "title": "曼德博职业技术学院",
-     "content": "曼德博职业技术学院/曼德博理工高中（Mandelbrot Polytechnische Oberschule）是一所位于罗特弗朗特C区的学校，阿丽亚娜·杨、艾丽卡·伊藤和伊索尔德·伊藤曾在此就读。在《Signalis》中，该校仅通过一段闪回镜头出现过一次。",
-     "href": "",
-     "img": "https://image.gcores.com/1011f4cfbf02207de5f452957b63a1f8-648-278.png"
-    },
-    {
-     "at": 6332,
-     "title": "屡遭霸凌",
-     "content": "如今与卡米拉及其未透露姓名的丈夫同住的阿丽亚娜，将在较晚的年龄开始就读曼德尔布罗特理工中学。阿丽亚娜不仅因非传统的发色难以适应Rotfront严苛的社会规范，还开始饱受早发性白发症的困扰。她还遭遇了欺凌，放学后在图书馆发生了一场肢体冲突：三名蒙面学生一边嘲笑一边对阿丽亚娜拳打脚踢、出言辱骂。这一事件被同班同学伊索尔德·伊托目睹，但她并未出面干预；不过，伊索尔德的双胞胎妹妹埃里卡随后介入了这场欺凌事件。结果，阿丽亚娜与埃里卡以及伊索尔德都建立了友谊，尽管存在年龄和文化差异，三人仍成为了朋友。",
-     "href": "",
-     "img": "https://image.gcores.com/89027d20205c73e18eb2581fb33f5505-1044-605.webp"
-    },
-    {
-     "at": 6422,
-     "title": "书店",
-     "content": "“书店”是位于Rotfront“公寓”层（一楼）的一个房间。\n\n该房间内有《共振现象》、《普罗米修斯》和《红眼》这三份文件，以及塔罗牌“死神”。",
-     "href": "",
-     "img": "https://image.gcores.com/769e5e1e202f180d7d9639720bd58c3e-739-415.jpg"
-    },
-    {
-     "at": 6480,
-     "title": "两条路",
-     "content": "发配劳改，或是参与有去无回的“探索”计划。",
-     "href": "",
-     "img": "https://image.gcores.com/bf59b127b384c0bdc09deaa08ac6742e-368-512.webp"
-    },
-    {
-     "at": 6595,
-     "title": "“记忆”结局",
-     "content": "爱一天，抵过永远。",
-     "href": "",
-     "img": "https://image.gcores.com/bede4a086aad949a0c9b04cce3f0db65-1904-1074.webp"
-    },
-    {
-     "at": 6675,
-     "title": "一个诺言",
-     "content": "\"I made a promise. I'll do anything.\"",
-     "href": "",
-     "img": "https://image.gcores.com/42b3237502839baf5a0357bf15d95f96-424-676.webp"
-    },
-    {
-     "at": 6747,
-     "title": "发出信号",
-     "content": "我收到了召唤。我必须回应。",
-     "href": "",
-     "img": "https://image.gcores.com/cd48fb38644e88182897361f32b5bb3f-1919-1079.webp"
-    },
-    {
-     "at": 6859,
-     "title": "模因感染",
-     "content": "所以说“腐化现实”其实是源自游隼的一种模因污染。",
-     "href": "",
-     "img": "https://image.gcores.com/24e053c0f3d50374d5e1d0f60edd9134-640-360.png"
-    },
-    {
-     "at": 6918,
-     "title": "Fatal error",
-     "content": "游戏中每次死亡时，游戏就会呈现这样画面。",
-     "href": "",
-     "img": "https://image.gcores.com/6223da757a73cfde3ca6804bbebcc278-1360-768.png"
-    },
-    {
-     "at": 7026,
-     "title": "临界状态",
-     "content": "这台刚刚被激活灵鹊即将成为“那一台”灵鹊。",
-     "href": "",
-     "img": "https://image.gcores.com/bb498f673bedd67a5826bf58b2b55ac6-1919-1079.png"
-    },
-    {
-     "at": 7177,
-     "title": "“Leave”结局",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/b969d87f167c6ce92bc38e9ecef1cdc6-1919-1079.png"
-    },
-    {
-     "at": 7255,
-     "title": "“Memory”结局",
-     "content": "“I AM ME AGAIN. BUT YOU ARE NOT YOU ANYMORE. PERHAPS, THIS IS HELL.”",
-     "href": "",
-     "img": "https://image.gcores.com/b9eb6d0f21b195d37894c043365bad77-1919-1079.png"
-    },
-    {
-     "at": 7314,
-     "title": "“Promise”结局",
-     "content": "“DU HAST ES VERSPROCHEN”\n(YOU PROMISED IT)\n\n“I'M SORRY...”\n\n“THANK YOU.”",
-     "href": "",
-     "img": "https://image.gcores.com/bb7f7bcd4d4ce05ec768e78734178550-1919-1076.png"
-    },
-    {
-     "at": 7424,
-     "title": "血海中的Yeong",
-     "content": "看起来眼熟吗？",
-     "href": "",
-     "img": "https://image.gcores.com/30ebd768f98d37a00782fa318d533c45-1842-755.png"
-    },
-    {
-     "at": 7552,
-     "title": "谁之梦？",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/701d9412b261b6e8a7d39111c5ae5d78-1366-768.png"
-    },
-    {
-     "at": 7766,
-     "title": "红眼",
-     "content": "木星大红斑是木星大气层中一个持续存在的高压区，它产生了太阳系中最大的反气旋风暴。由于其橙红色的形态（其成因至今不明），它是木星上最容易辨认的特征。大红斑位于木星赤道以南22度，产生的风速可达496公里/小时（308英里/小时）。它最早于1831年9月被观测到，从那时起到1878年开始连续观测之前，共记录了60次观测结果",
-     "href": "",
-     "img": "https://image.gcores.com/448068bb8e8fc4600570004fb907b95d-960-540.avif"
-    },
-    {
-     "at": 7814,
-     "title": "幻想性错觉",
-     "content": "空想性错视（英语：Pareidolia），也被称为空想性错觉、幻想性错觉，是一种心理现象，指的是大脑对外界的刺激（一副画面或一段声音）赋予一个实际的意义，但只是巧合，实际上“意义”并不存在。\n\n人们常常会将诸如云朵看成动物、人脸、物品等。此外，“月面人脸”、“月兔”、音乐倒放、快放、慢放时听到的“隐藏讯息”等都属于空想性错视带来的幻觉。\n\n图为火星塞东尼亚区的一张平顶山的卫星照片，常常被称为“火星人脸”，并被当作外星生命存在的证据之一，但后来多角度的高清照片显示出这张“人脸”只是岩石天然形成的。",
-     "href": "",
-     "img": "https://image.gcores.com/4256d3dc6e27056a06a94a559b4bb0cc-200-175.jpg"
-    },
-    {
-     "at": 7968,
-     "title": "都会成真",
-     "content": "先有鸡还是先有蛋？",
-     "href": "",
-     "img": "https://image.gcores.com/a60ad9ceb5216469e7660d52f2138206-1919-1079.webp"
-    },
-    {
-     "at": 8134,
-     "title": "作者的设计",
-     "content": "整个游戏是作者设计的一个巨大的完型崩溃。",
-     "href": "",
-     "img": "https://image.gcores.com/e9f3564ff0964b41af5bbccf3f128912-1200-405.webp"
-    },
-    {
-     "at": 8210,
-     "title": "“Artifact”结局",
-     "content": "牺牲、永恒、爱。",
-     "href": "",
-     "img": "https://image.gcores.com/a764c37415d08f3f321b12381fa0b06f-1919-1079.png"
-    },
-    {
-     "at": 8378,
-     "title": "解锁",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/f0f11390784012f9a4ae119e424f9822-1920-1080.webp"
-    },
-    {
-     "at": 8431,
-     "title": "百合花",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/0caa461d681a64c7923ecd683cc88144-1919-1069.png"
-    },
-    {
-     "at": 8445,
-     "title": "六个灵鹊",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3487a5fb20dfe664c4494730a33ce1ef-1920-1080.jpg"
-    },
-    {
-     "at": 8453,
-     "title": "One Last Dance",
-     "content": "“REMEMBER OUR PROMISE.”",
-     "href": "",
-     "img": "https://image.gcores.com/0d37b0f8019ed6fb2edc8b246bde211d-800-321.gif"
-    },
-    {
-     "at": 8527,
-     "title": "生物共振的基本原理",
-     "content": "梦是现实的延续，现实是梦的终结......",
-     "href": "",
-     "img": "https://image.gcores.com/8a59b2218ab22b6679b6b6215172bb97-1919-1079.png"
-    },
-    {
-     "at": 8658,
-     "title": "一切的根源",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/5bd7c584cc628c51e103b759a590cb9d-1919-1079.png"
-    },
-    {
-     "at": 8740,
-     "title": "“6”",
-     "content": "6的出现比你想象的多得多...得多。",
-     "href": "",
-     "img": "https://image.gcores.com/1b6b455a4b90d59350b16e60e2c56881-1919-1079.png"
-    },
-    {
-     "at": 8810,
-     "title": "02:26:56",
-     "content": "...你从来都不记得梦从何而起，是不是？",
-     "href": "",
-     "img": "https://image.gcores.com/0cc3c1b1996aaf17ca7b18f9e9629323-540-280.webp"
-    },
-    {
-     "at": 8880,
-     "title": "共振",
-     "content": "相信的心，就是你的魔法。",
-     "href": "",
-     "img": "https://image.gcores.com/12f38d417b28a8e37becba92d8960e90-800-321.gif"
-    },
-    {
-     "at": 8979,
-     "title": "《SIGNALIS》",
-     "content": "这是真的，这不是梦",
-     "href": "",
-     "img": "https://image.gcores.com/cb1f162412019ffb52f338f4ba3c2707-498-374.gif"
-    },
-    {
-     "at": 9096,
-     "title": "属于全人类",
-     "content": "唤起的情感是属于全人类的。",
-     "href": "",
-     "img": "https://image.gcores.com/686e83a6c0521a7a1eb77d0c017c4dd6-1919-1079.png"
-    },
-    {
-     "at": 9182,
-     "title": "热切的期望",
-     "content": "他妈的生物共振一百万匹力量——我要创造一个灵鹊和杨永远幸福的世界！！！",
-     "href": "",
-     "img": "https://image.gcores.com/f300591e24822ef50e75db83d5e9ad97-650-471.jpg"
-    },
-    {
-     "at": 9279,
-     "title": "都不重要",
-     "content": "这都不重要，我就要她俩好！",
-     "href": "",
-     "img": "https://image.gcores.com/12e51e1fb3a8a88106f80ca71ae2a976-220-294.gif"
-    },
-    {
-     "at": 9448,
-     "title": "游隼的原型",
-     "content": "据说是旧帝国的女王，这也解释了阿德勒的复制体为什么也会爱上Falke的复制体。",
-     "href": "",
-     "img": "https://image.gcores.com/4c9a7298fc9faeaadf90d1f9865626db-808-682.webp"
-    },
-    {
-     "at": 9538,
-     "title": "结尾BGM",
-     "content": "感谢收听本期节目，您现在听到的是来自 群星 的《（G4）Three Note Oddity》。\n\nREMEMBER OUR PROMISE.",
-     "href": "",
-     "img": "https://image.gcores.com/c62b266848a31e8d97b7dfb45cb91c37-800-321.gif"
-    }
-   ],
-   "length": 152966910,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218678.json"
   }
  }
 }

@@ -1,0 +1,278 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场BGM",
+   "img": "https://image.gcores.com/782beb95aa7ee2f002db867f713d24fe-1500-1500.jpg",
+   "url": "https://music.163.com/song?id=1593414&uct2=U2FsdGVkX19CuCEdbERcnzVwIUXmCWKP6VykVHvSnrA="
+  },
+  {
+   "startTime": 40,
+   "title": "相关节目",
+   "img": "https://image.gcores.com/ab845876052f213534e39211e53f9c26-251-251.webp",
+   "url": "https://www.gcores.com/radios/221013"
+  },
+  {
+   "startTime": 137,
+   "title": "TGA2026",
+   "img": "https://image.gcores.com/160cea714ea7393fd22d4d57e08b536e-947-533.png"
+  },
+  {
+   "startTime": 221,
+   "title": "核心问题"
+  },
+  {
+   "startTime": 333,
+   "title": "IP的概念",
+   "img": "https://image.gcores.com/790c932ff1eff7b7cbf2e1e663c1734d-561-447.png"
+  },
+  {
+   "startTime": 422,
+   "title": "不切实际的期待"
+  },
+  {
+   "startTime": 507,
+   "title": "高手如云"
+  },
+  {
+   "startTime": 617,
+   "title": "视觉要素",
+   "img": "https://image.gcores.com/2cf84713cc90ba7ffde73ffea913dd25-399-525.png"
+  },
+  {
+   "startTime": 674,
+   "title": "蜘蛛侠系列",
+   "img": "https://image.gcores.com/47a483ef54c346194eb3eabe7d9930f3-690-1499.jpg"
+  },
+  {
+   "startTime": 943,
+   "title": "小罗伯特·唐尼",
+   "img": "https://image.gcores.com/f65cb68e3881a1e406f6a0b0d4e9b817-587-562.png"
+  },
+  {
+   "startTime": 989,
+   "title": "无奈之举",
+   "img": "https://image.gcores.com/bb0f669ab65f5b14164475db146d5038-453-457.png"
+  },
+  {
+   "startTime": 1060,
+   "title": "查宁·塔图姆",
+   "img": "https://image.gcores.com/0fafe26ef163dc6797adb4405cceeb46-1040-553.png"
+  },
+  {
+   "startTime": 1103,
+   "title": "情怀打分",
+   "img": "https://image.gcores.com/9a4f993c7a38ac6923fdefaa65fdc3fa-151-162.png"
+  },
+  {
+   "startTime": 1210,
+   "title": "动力甲",
+   "img": "https://image.gcores.com/ee64722b139d0ca6d468cf404be57ed3-651-441.png"
+  },
+  {
+   "startTime": 1321,
+   "title": "《曼达洛人》和《波巴·费特之书》",
+   "img": "https://image.gcores.com/76faa90cc7ce2b2cfaded7a401c87da7-889-662.png"
+  },
+  {
+   "startTime": 1433,
+   "title": "《哈利波特》剧集",
+   "img": "https://image.gcores.com/17e61157c0593227fb12ccadd4edd4c1-1080-1350.jpg"
+  },
+  {
+   "startTime": 1513,
+   "title": "剧版斯内普",
+   "img": "https://image.gcores.com/e8a962e2ea4c25762eb94bc4b478a09f-541-303.png"
+  },
+  {
+   "startTime": 1580,
+   "title": "先入为主",
+   "img": "https://image.gcores.com/0f193eaad9bf67b8a160337763a5e1be-550-814.jpg"
+  },
+  {
+   "startTime": 1655,
+   "title": "相似的角色",
+   "img": "https://image.gcores.com/b41bcd8f9c5083b655680def91167820-496-608.png"
+  },
+  {
+   "startTime": 1769,
+   "title": "拓宽眼界",
+   "img": "https://image.gcores.com/8b83bb7c6755437577de3a1061e7f390-1080-1350.jpg"
+  },
+  {
+   "startTime": 1820,
+   "title": "批评与自我批评",
+   "img": "https://image.gcores.com/e00cb5e17598e54508dbb54cd82ae816-688-336.png"
+  },
+  {
+   "startTime": 1860,
+   "title": "广度和深度的取舍"
+  },
+  {
+   "startTime": 1903,
+   "title": "《巫师4》",
+   "img": "https://image.gcores.com/4945a13f3be0d6e30e53aeacea28ac70-690-386.png"
+  },
+  {
+   "startTime": 1965,
+   "title": "《边缘行者》系列",
+   "img": "https://image.gcores.com/9a6e5c69ea3592fd3da4ccbb99ea2b1d-882-662.png"
+  },
+  {
+   "startTime": 2067,
+   "title": "平庸之作"
+  },
+  {
+   "startTime": 2205,
+   "title": "《Metal Gear Survive》",
+   "img": "https://image.gcores.com/4c968ab2d83ccf93c859fd05f6a441e3-4608-2880.jpg"
+  },
+  {
+   "startTime": 2251,
+   "title": "《Starfield》",
+   "img": "https://image.gcores.com/61e27b43fdb6f3c20631064ed3219919-2276-1280.jpg"
+  },
+  {
+   "startTime": 2350,
+   "title": "许愿式编程",
+   "img": "https://image.gcores.com/e31f95ae782daf3246532c86c6bd7aed-438-123.png"
+  },
+  {
+   "startTime": 2408,
+   "title": "好男人",
+   "img": "https://image.gcores.com/4a53a617778969812554f65f217aa059-520-651.png"
+  },
+  {
+   "startTime": 2473,
+   "title": "尼克·贝利克‌",
+   "img": "https://image.gcores.com/86e8d06ca822a7de3c617aa794951b85-1090-683.png"
+  },
+  {
+   "startTime": 2532,
+   "title": "角色回归",
+   "img": "https://image.gcores.com/df234c20b3b7f4d82d0c7f1450780ce8-573-388.png"
+  },
+  {
+   "startTime": 2601,
+   "title": "剧情之外",
+   "img": "https://image.gcores.com/5ad06a2016d88aacf01a9a92e91d7464-1080-607.jpg"
+  },
+  {
+   "startTime": 2659,
+   "title": "四平八稳",
+   "img": "https://image.gcores.com/d2f5cf6106a4261842756ac0ee875966-690-431.jpg"
+  },
+  {
+   "startTime": 2739,
+   "title": "我的童年",
+   "img": "https://image.gcores.com/bb64565a28c258076e53399ca8b719cd-1280-720.jpg"
+  },
+  {
+   "startTime": 2822,
+   "title": "广大玩家",
+   "img": "https://image.gcores.com/23876fb8358d540fec61c21f7554bffc-1063-528.png"
+  },
+  {
+   "startTime": 2904,
+   "title": "黄仁勋故事",
+   "img": "https://image.gcores.com/f01928c6cc7b6c184ab8012433c19c10-541-385.png"
+  },
+  {
+   "startTime": 2972,
+   "title": "《影之刃零》",
+   "img": "https://image.gcores.com/4dc6501c468fd9da589d8d40e62fcda5-441-545.png"
+  },
+  {
+   "startTime": 3062,
+   "title": "保持初心",
+   "img": "https://image.gcores.com/07909a186e0cd83ccf5044df89b6a6f2-955-579.png"
+  },
+  {
+   "startTime": 3140,
+   "title": "注重剧情",
+   "img": "https://image.gcores.com/2990594e6bc347389df713af2f38ef65-675-501.png"
+  },
+  {
+   "startTime": 3232,
+   "title": "黑曜石",
+   "img": "https://image.gcores.com/7b65776b279a4fda44b76a231d0046af-411-142.png"
+  },
+  {
+   "startTime": 3309,
+   "title": "《龙腾世纪4》",
+   "img": "https://image.gcores.com/e9451e4d51749f54b82aaeb0b9b08310-865-475.png"
+  },
+  {
+   "startTime": 3419,
+   "title": "老IP复活",
+   "img": "https://image.gcores.com/464c027d67aca8cef930d37ad5971793-370-448.jpg"
+  },
+  {
+   "startTime": 3478,
+   "title": "steam年度报告",
+   "img": "https://image.gcores.com/627b018c519f5b6a24355a20c2c0054b-586-515.png"
+  },
+  {
+   "startTime": 3523,
+   "title": "《苍穹浩瀚：奥西里斯重生》",
+   "img": "https://image.gcores.com/438ff556bb62af254f12ce523d310f35-1920-1080.jpg"
+  },
+  {
+   "startTime": 3585,
+   "title": "最佳独立游戏",
+   "img": "https://image.gcores.com/617cc0962919cef2e0aff896d70a0715-1012-593.png"
+  },
+  {
+   "startTime": 3626,
+   "title": "最佳音乐",
+   "img": "https://image.gcores.com/c119b6032785859bbb2cec0978b2a190-1120-630.jpg",
+   "url": "https://music.163.com/song?id=3463216379&uct2=U2FsdGVkX186JN+gsrl4OSDJ6QBxw26hYSI7+Zps4ko="
+  },
+  {
+   "startTime": 3676,
+   "title": "娱乐活动",
+   "img": "https://image.gcores.com/b4ae12beedb1b2559c1ac45863aedce5-947-533.png"
+  },
+  {
+   "startTime": 3749,
+   "title": "饥饿营销",
+   "img": "https://image.gcores.com/7a78c586a8540b396677d20538db2950-607-612.png"
+  },
+  {
+   "startTime": 3827,
+   "title": "白问"
+  },
+  {
+   "startTime": 3895,
+   "title": "老鼠屎理论",
+   "img": "https://image.gcores.com/fa2ee59fa52d3aa3e9198d126b7a5a26-442-348.png"
+  },
+  {
+   "startTime": 3991,
+   "title": "交叉审判",
+   "img": "https://image.gcores.com/7cff7385e6ef5e67ffe1f9312f90e57d-729-374.png"
+  },
+  {
+   "startTime": 4127,
+   "title": "多练",
+   "img": "https://image.gcores.com/ba23fd138681a317e696ab39fd153eef-746-496.png"
+  },
+  {
+   "startTime": 4190,
+   "title": "给牛加餐",
+   "img": "https://image.gcores.com/22e04c296c0520981994650d89807fac-229-218.png"
+  },
+  {
+   "startTime": 4261,
+   "title": "传奇agent驾驶员",
+   "img": "https://image.gcores.com/aa5f54089f898e7a834e99aa694ef81c-747-323.png"
+  },
+  {
+   "startTime": 4377,
+   "title": "感谢收听",
+   "img": "https://image.gcores.com/f351a203d55c709afe649ff6ab4303df-1500-1500.jpg",
+   "url": "https://music.163.com/song?id=1593414&uct2=U2FsdGVkX1/AqSxtsS3S+ejle4fn1NjFIsXRnKukqYo="
+  }
+ ]
+}
