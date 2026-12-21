@@ -1,0 +1,189 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 10,
+   "title": "腾讯清华行聚焦游戏AI"
+  },
+  {
+   "startTime": 184,
+   "title": "多模态与原生游戏探索"
+  },
+  {
+   "startTime": 287,
+   "title": "多模态生成覆盖游戏资产"
+  },
+  {
+   "startTime": 376,
+   "title": "语言模型生成动画需长程迭代"
+  },
+  {
+   "startTime": 410,
+   "title": "AI建模擅长硬表面与刚性动画"
+  },
+  {
+   "startTime": 515,
+   "title": "AI原生游戏成本与商业化"
+  },
+  {
+   "startTime": 580,
+   "title": "小庙AI许愿机烧穿Token"
+  },
+  {
+   "startTime": 707,
+   "title": "AI原生游戏玩法仍待更新"
+  },
+  {
+   "startTime": 857,
+   "title": "造化工坊支持在线创作互动影游"
+  },
+  {
+   "startTime": 980,
+   "title": "AI视频魔法咒语与画符玩法"
+  },
+  {
+   "startTime": 1115,
+   "title": "AI代理可玩虚拟世界基准"
+  },
+  {
+   "startTime": 1231,
+   "title": "生成式AI游戏卡在成本与商业化"
+  },
+  {
+   "startTime": 1317,
+   "title": "多模态落地难在精度与编辑"
+  },
+  {
+   "startTime": 1449,
+   "title": "动作视频生成难精确编辑"
+  },
+  {
+   "startTime": 1493,
+   "title": "精确可编辑成多模态落地核心"
+  },
+  {
+   "startTime": 1757,
+   "title": "AI原生游戏定义与商业化"
+  },
+  {
+   "startTime": 1771,
+   "title": "基模成本仍是探索门槛"
+  },
+  {
+   "startTime": 1818,
+   "title": "AI原生按全生命周期定义"
+  },
+  {
+   "startTime": 1962,
+   "title": "设计期AI接管仍困难"
+  },
+  {
+   "startTime": 2021,
+   "title": "游戏设计数据仍是AI盲区"
+  },
+  {
+   "startTime": 2111,
+   "title": "AI原生不同于AI生成游戏"
+  },
+  {
+   "startTime": 2181,
+   "title": "一句话生成游戏与3A鸿沟"
+  },
+  {
+   "startTime": 2282,
+   "title": "精细提示词决定AI生成质量"
+  },
+  {
+   "startTime": 2359,
+   "title": "策划改动引发资产连锁反应"
+  },
+  {
+   "startTime": 2405,
+   "title": "游戏好坏评价与奖励模型缺失"
+  },
+  {
+   "startTime": 2534,
+   "title": "语言模型意图理解决定Agent"
+  },
+  {
+   "startTime": 2646,
+   "title": "专家行活内化仍待基模量变"
+  },
+  {
+   "startTime": 2753,
+   "title": "多模态可编辑性受标注细度限制"
+  },
+  {
+   "startTime": 2787,
+   "title": "Coding Agent可编辑优势明显"
+  },
+  {
+   "startTime": 2829,
+   "title": "多模态游戏应用仍在探索"
+  },
+  {
+   "startTime": 2872,
+   "title": "AI队友多模态场景理解"
+  },
+  {
+   "startTime": 3070,
+   "title": "AI与人类同样误认草丛"
+  },
+  {
+   "startTime": 3269,
+   "title": "造化工坊一句话生成世界"
+  },
+  {
+   "startTime": 3330,
+   "title": "一句话生成可玩迷你RPG"
+  },
+  {
+   "startTime": 3404,
+   "title": "支线意外由行活设计"
+  },
+  {
+   "startTime": 3474,
+   "title": "短剧速产与Token成本"
+  },
+  {
+   "startTime": 3494,
+   "title": "游戏好坏如何工程量化"
+  },
+  {
+   "startTime": 3582,
+   "title": "游戏评价反馈链长且体验有鸿沟"
+  },
+  {
+   "startTime": 3612,
+   "title": "AI玩游戏基准与RSI探索"
+  },
+  {
+   "startTime": 3808,
+   "title": "青年入行先拥抱AI试错"
+  },
+  {
+   "startTime": 3911,
+   "title": "AI执行力与Agent漂移"
+  },
+  {
+   "startTime": 4020,
+   "title": "用AI与做AI工具分层"
+  },
+  {
+   "startTime": 4127,
+   "title": "强模型抬高专业门槛"
+  },
+  {
+   "startTime": 4152,
+   "title": "玩家或走向参与式创作"
+  },
+  {
+   "startTime": 4215,
+   "title": "AI降低游戏落地门槛"
+  },
+  {
+   "startTime": 4286,
+   "title": "持续学习应对AI迭代"
+  }
+ ]
+}
