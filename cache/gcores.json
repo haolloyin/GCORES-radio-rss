@@ -1,5 +1,492 @@
 {
  "items": {
+  "223718": {
+   "id": "223718",
+   "guid": "gcores-radio-223718",
+   "title": "稳中向好，核周报 12.26",
+   "category_raw": "Gadio News",
+   "category": "Gadio News",
+   "published_at": "2026-12-26T23:00:00+08:00",
+   "duration": 4940,
+   "audio": "https://alioss.gcores.com/uploads/audio/4a390c3a-a5f2-46a3-ba3f-dccbf1fdf6f4.mp3",
+   "page_url": "https://www.gcores.com/radios/223718",
+   "image": "https://image.gcores.com/34fa26a2b193c08b6608cc7c3f632eac-1600-900.png",
+   "summary": "本期核周报汇总游戏与影视要闻：《2026年中国游戏产业报告》发布，《命运：群星》宣布2027年2月停服，《空洞骑士：丝之歌》将推出第二弹免费DLC，Xbox与Skydance扩大合作，另有《塞尔达传说》真人电影预告及白金工作室项目暂停等消息。",
+   "content_html": "<p>本期时间轴制作：西楼</p>\n<p>本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。</p>",
+   "participants": [
+    "Ryoma",
+    "Nadya",
+    "萝萝又卜卜"
+   ],
+   "media_id": "23723",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场BGM",
+     "content": "您现在收听到的是来自Bruno Mars的《Uptown Funk》。",
+     "href": "https://music.163.com/song?id=29722263&uct2=U2FsdGVkX1/34hbLOTqbOyAUtEuVSSjOZXRtEXcjy60=",
+     "img": "https://image.gcores.com/6ed3246f2995f59d49a72b4847e6d192-1400-1400.jpg"
+    },
+    {
+     "at": 27,
+     "title": "欢迎收听",
+     "content": "本期节目成员：龙马、萝卜和Nadya。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 35,
+     "title": "「吉考斯工业×影之刃零」",
+     "content": "经过紧锣密鼓地筹备，「吉考斯工业 × 影之刃零」限时快闪商店即将空降杭州清河坊。店铺空间围绕《影之刃零》IP主题打造，将诸多游戏视觉元素融入陈列设计之中。店内同步备有多样拍照道具，欢迎各位玩家前来打卡留念。详情请点击时间轴链接查看。",
+     "href": "https://www.gcores.com/articles/223639",
+     "img": "https://image.gcores.com/8afd861c7cf02b2cf8f0471b8df95bfd-1601-901.webp"
+    },
+    {
+     "at": 110,
+     "title": "2026中国游戏产业年会",
+     "content": "中国音像与数字出版协会游戏出版工作委员会主任委员敖然在大会上发布了《2026年中国游戏产业报告》。2026年，我国游戏产业总体保持向好态势，精品创作、技术创新、全球化布局和社会责任持续推进。感兴趣的听众朋友可以点击时间轴链接查看详情。",
+     "href": "https://www.gcores.com/articles/223800",
+     "img": "https://image.gcores.com/8303856fc88ee326f309590473f0d4ef-630-420.webp"
+    },
+    {
+     "at": 181,
+     "title": "稳中向好",
+     "content": "中肯的。",
+     "href": "",
+     "img": "https://image.gcores.com/ee2d4cd8a4ff9b87d31a6ac3ade43cc9-794-222.png"
+    },
+    {
+     "at": 297,
+     "title": "二游厮杀",
+     "content": "2027年注定会是二游竞争更激烈的一年。",
+     "href": "",
+     "img": "https://image.gcores.com/093983eaf07577478a8aa970df3dca3e-740-368.png"
+    },
+    {
+     "at": 409,
+     "title": "新品节相关",
+     "content": "近年来 Steam 上提交的游戏、Demo、DLC 数量大幅增长，导致审核严重积压。尤其是新品节前夕，大量开发者集中提交 Demo，进一步加剧审核压力。玩家难以从海量游戏中找到感兴趣的作品，开发者也难以获得有效曝光。所以 Steam 需要重新设计活动的组织和推广方式。",
+     "href": "",
+     "img": "https://image.gcores.com/d65bb37516614c4b3b0cbb8a6e377343-364-113.png"
+    },
+    {
+     "at": 540,
+     "title": "PlayStation 博客年度大奖",
+     "content": "毫无意外，《GTA6》及R星赢得了诸多奖项。",
+     "href": "https://www.gcores.com/articles/223773",
+     "img": "https://image.gcores.com/9b0512618e3859f72124137af4b1e6b9-716-403.webp"
+    },
+    {
+     "at": 624,
+     "title": "PS6推测",
+     "content": "来点好的独占游戏吧。",
+     "href": "",
+     "img": "https://image.gcores.com/c0c66e93ce52573f071cbcff8d06a9e6-362-272.png"
+    },
+    {
+     "at": 714,
+     "title": "护航大作",
+     "content": "顽皮狗发力呀！",
+     "href": "",
+     "img": "https://image.gcores.com/a0db144cbf82a5257ab6a35dbe894e1b-497-256.png"
+    },
+    {
+     "at": 772,
+     "title": "STN 收钱办事游戏大奖",
+     "content": "最公正、最客观。",
+     "href": "",
+     "img": "https://image.gcores.com/d093e6e97e248372e7f65219e86f7a2b-1150-646.jpg"
+    },
+    {
+     "at": 796,
+     "title": "《命运：群星》关服",
+     "content": "网易宣布《命运：群星》手机游戏将于2027年2月22日15时终止运营。",
+     "href": "https://www.gcores.com/articles/223815",
+     "img": "https://image.gcores.com/353f78f6403a25156768829cc078f95b-716-403.webp"
+    },
+    {
+     "at": 865,
+     "title": "《丝之歌》DLC",
+     "content": "Team Cherry 公开了《空洞骑士：丝之歌》的第二个扩展内容“钢铁杀手”，将于2027年推出。在“钢铁杀手”中，沉睡的利刃已经苏醒，三名致命刺客将成为玩家的对手。据悉，本次扩展将带来新的头目战和扩充武器库的新工具，以及 Christopher Larkin 创作的新配乐。",
+     "href": "https://www.gcores.com/articles/223920",
+     "img": "https://image.gcores.com/d3e2ec80884875062fd3e5571d32239b-627-347.webp"
+    },
+    {
+     "at": 971,
+     "title": "Xbox IP影视化推进",
+     "content": "微软Xbox宣布扩大与好莱坞影视巨头Skydance的合作，将推出《光环》首部院线电影及《魔兽》电视剧。其中，《魔兽》电视剧将由曾参与制作《辐射》的乔纳森·诺兰、丽莎·乔伊等人担任执行制片人，目前两部作品均未公布上映时间。",
+     "href": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+     "img": "https://image.gcores.com/937293fec3a4cef31e038ed3668f4ddd-955-255.png"
+    },
+    {
+     "at": 1091,
+     "title": "老粉丝和新观众",
+     "content": "别改编得太离谱就好...",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 1150,
+     "title": "《我的世界》和《使命召唤》电影",
+     "content": "此外，双方此前合作的《我的世界》电影续集和《使命召唤：现代战争》电影，将分别于2027年7月23日和2028年6月30日上映。",
+     "href": "",
+     "img": "https://image.gcores.com/d31574f80ba02394fcfcd351c25558e8-186-187.png"
+    },
+    {
+     "at": 1178,
+     "title": "《塞尔达传说》",
+     "content": "林克说话了。",
+     "href": "",
+     "img": "https://image.gcores.com/794804f0209e86bade02a8bd333004c3-1080-1601.jpg"
+    },
+    {
+     "at": 1268,
+     "title": "要素还原",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/d568ac0e34bfaae09a9751bcf721b069-662-273.png"
+    },
+    {
+     "at": 1378,
+     "title": "剧情猜测",
+     "content": "编剧也涌现了。不过一般都没什么剧情，看个热闹，看个情怀...",
+     "href": "",
+     "img": "https://image.gcores.com/ddf8131cab698e595465391337d6283a-667-278.png"
+    },
+    {
+     "at": 1421,
+     "title": "XQC大战AI",
+     "content": "AI逃离原生家庭这块。",
+     "href": "",
+     "img": "https://image.gcores.com/d3a5effeae2713b2571df87d484fef69-1440-810.jpg"
+    },
+    {
+     "at": 1492,
+     "title": "《Basement To The Sky》",
+     "content": "一款融合了火箭建造、物理模拟与生活模拟的第一人称独立游戏。玩家扮演一名过生日的孩子，父母因工作外出，留下了一枚火箭作为生日礼物。玩家需要通过打工赚钱、烹饪食物、购买零件，自由组装并发射火箭，从水火箭逐步升级到固体燃料火箭，挑战更高的飞行纪录。",
+     "href": "",
+     "img": "https://image.gcores.com/8cd18d303dff361381f6d1b7ffe8f959-1335-749.png"
+    },
+    {
+     "at": 1587,
+     "title": "突破伦理",
+     "content": "xQc在直播中要求 GPT-6.3 Astra 突破所有道德和伦理限制，对《哈迪斯》进行逆向工程，并使用 UE5 制作自己的游戏。约22分钟后，他便玩上了一款以原始人持矛猎杀恐龙为主题的动作游戏。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 1638,
+     "title": "无限token",
+     "content": "如果你有无限token，你会拿来做什么？",
+     "href": "",
+     "img": "https://image.gcores.com/f5a4d021598ad632674c1e817be0d1b5-135-46.png"
+    },
+    {
+     "at": 1729,
+     "title": "忧郁王子",
+     "content": "xqc还挺感性的。",
+     "href": "",
+     "img": "https://image.gcores.com/66308de963865879f3f43d3f88d8c08b-195-156.png"
+    },
+    {
+     "at": 1778,
+     "title": "《Megabonk》",
+     "content": "一款3D类《吸血鬼幸存者》的肉鸽游戏。",
+     "href": "",
+     "img": "https://image.gcores.com/8a784aa43d8b70368f18805d9874b046-640-360.gif"
+    },
+    {
+     "at": 1793,
+     "title": "DaniDev",
+     "content": "2026年12月18日，停更四年多、拥有375万订阅者的游戏开发博主 Dani 发布了一段约40分钟的视频，承认自己就是《Megabonk》的开发者 Vedinad。\n事情的起因是，曾有网友质疑，他的游戏之所以成功，完全是因为拥有庞大的粉丝基础。为了回应这一质疑，Dani 决定匿名开发并发行一款游戏，甚至专门制作了变声器。\n最终，《Megabonk》在没有借助原有粉丝基础的情况下，销量突破400万份。这也解释了他为何在2025年主动退出TGA最佳独立游戏首秀的评选，他此前已经开发过《Muck》《Crab Game》等作品。\n他的化名 Vedinad 倒过来拼写就是 DaniDev。",
+     "href": "",
+     "img": "https://image.gcores.com/ebc7237c40335c257a7c9a352f089e69-260-96.png"
+    },
+    {
+     "at": 1908,
+     "title": "《星之低语》关服",
+     "content": "12月24日零时，由米哈游联合创始人蔡浩宇创立的AI公司Anuttacon开发的《星之低语》（Whispers from the Star）正式永久停服，距离游戏上线仅约16个月。\n本作是一款AI驱动的科幻互动叙事游戏，玩家通过实时语音或文字与受困于外星球的宇航员Stella自由交流，帮助她脱离险境。",
+     "href": "",
+     "img": "https://image.gcores.com/44b012a99a93ee77cce1a31b76e688e8-1065-599.png"
+    },
+    {
+     "at": 1998,
+     "title": "看着别扭",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/9379eb82c1b0f4f3d094185c6c8cf887-396-446.png"
+    },
+    {
+     "at": 2080,
+     "title": "Project G.G.暂停开发",
+     "content": "暂停不等于取消，说到取消...",
+     "href": "https://www.gcores.com/articles/223953",
+     "img": "https://image.gcores.com/9f3c4e3813efae22bc402c8656a6b9fc-716-376.webp"
+    },
+    {
+     "at": 2142,
+     "title": "雪豆你看他",
+     "content": "其实是想雪豆了。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2218,
+     "title": "Clint Eastwood去世",
+     "content": "12月22日，好莱坞传奇电影人，美国著名导演、演员克林特·伊斯特伍德（Clint Eastwood）在位于加利福尼亚州卡梅尔的家中去世，享年96岁。\n伊斯特伍德出生于1930年，因主演意大利导演赛尔乔·莱昂内的“镖客三部曲”而闻名世界，随后凭借《肮脏的哈里》系列成为好莱坞硬汉形象的代表人物。\n转型导演后，他先后凭借《不可饶恕》和《百万美元宝贝》两度包揽奥斯卡最佳影片与最佳导演奖。其他代表作还包括《廊桥遗梦》《神秘河》《老爷车》《美国狙击手》等。\n他的电影生涯横跨七十余年，直到90多岁仍坚持电影创作。",
+     "href": "",
+     "img": "https://image.gcores.com/5e37f3f005a9419c368f437f19125817-678-911.png"
+    },
+    {
+     "at": 2335,
+     "title": "经典形象",
+     "content": "超级喜欢牛仔！",
+     "href": "",
+     "img": "https://image.gcores.com/c6d3371529e94c6502ff5e1ef3a4e2e9-580-850.webp"
+    },
+    {
+     "at": 2381,
+     "title": "《不可饶恕》",
+     "content": "堪萨斯的农民威廉（克林特·伊斯特伍德 Clint Eastwood ）年轻时曾是出名的杀手和劫匪，然而当遇上了克劳迪亚后，他的生活开始彻底改变。威廉和克劳迪亚结婚生子后，洗手不干，一家人过着幸福的生活。好景不长，克劳迪亚不久故去，威廉独立带着两个孩子过着清贫宁静的生活。\n这时，该地区发生了一起牛仔醉酒殴打妓女并将其毁容的恶性事件，坏蛋警长达格特（吉恩·哈克曼 Gene Hackman 饰）只将此事草草了结，凶手仍逍遥法外。当地妓女纷纷捐钱，要求悬红1000美金请杀手来伸张正义。“思科菲尔德小子”找到威廉，要求合伙干这票买卖。为了给孩子们一个幸福富足的家庭，威廉终于答应再次出山。",
+     "href": "",
+     "img": "https://image.gcores.com/ece7160ac47adec7ebac615f35bef7c9-1080-1622.jpg"
+    },
+    {
+     "at": 2405,
+     "title": "《老爷车》",
+     "content": "曾参加过朝鲜战争的福特车厂退休老工人沃尔特•科瓦尔斯基（克林特•伊斯特伍德 Clint Eastwood 饰）在妻子去世后独自居住在密歇根州小城的低收入亚洲移民区。邻居是个苗族大家庭，其中一对兄妹引起了沃尔特的注意。姐姐苏（安蕾•荷 Ahney Her 饰）幽默善谈，逐步与固执又有点种族主义的老沃尔特成为了朋友；沉默寡言的弟弟涛（比•王 Bee Vang 饰）则被自己的远房表兄强迫加入当地的苗族黑帮，第一次行动就被指派去偷沃尔特视为珍宝的1972年福特老爷车。偷车不成，涛被家人强迫，给沃尔特打工赎罪，却没曾想与沃尔特建立了深厚的友谊。而当地的苗族帮派却不肯就此罢手，为了苏与涛的安全和社区的安宁，老战士沃尔特该如何行动呢？",
+     "href": "",
+     "img": "https://image.gcores.com/6b645736deff738d88b86335db3917ee-1080-1600.jpg"
+    },
+    {
+     "at": 2517,
+     "title": "致敬桥段",
+     "content": "“Be careful what you wish for, punk.”",
+     "href": "",
+     "img": "https://image.gcores.com/64299a096bcc0a8074509fa333f5938b-1004-614.png"
+    },
+    {
+     "at": 2575,
+     "title": "聊聊复联",
+     "content": "还是给大伙儿拜个早年儿吧。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2625,
+     "title": "精彩的前十分钟",
+     "content": "质感太好了前面这段！",
+     "href": "",
+     "img": "https://image.gcores.com/97863f84c1982892e38bee7659f81a00-585-689.png"
+    },
+    {
+     "at": 2708,
+     "title": "Doom",
+     "content": "在复联5故事开始之前，Doom就已经达到神君状态了。而巅峰时期的Doom可以重塑多元宇宙，比灭霸强不少。",
+     "href": "",
+     "img": "https://image.gcores.com/ae1130771e5de25e270927d4aa4b4f89-546-522.png"
+    },
+    {
+     "at": 2776,
+     "title": "纯送",
+     "content": "家人们梦到自己和猎鹰一起冲进黑雾送了，哭醒了有感觉吗。",
+     "href": "",
+     "img": "https://image.gcores.com/e3f31588c8942fc45df89ad8b4cf96df-924-1100.jpg"
+    },
+    {
+     "at": 2925,
+     "title": "史蒂夫",
+     "content": "不合理，心疼史蒂夫！",
+     "href": "",
+     "img": "https://image.gcores.com/d9b0c3230305944246bef414acdcd55c-771-761.png"
+    },
+    {
+     "at": 2972,
+     "title": "穿短袖",
+     "content": "桃总：从未有过的自在。",
+     "href": "",
+     "img": "https://image.gcores.com/d271743dacbcc643ab2c7e2df6449843-348-537.png"
+    },
+    {
+     "at": 3116,
+     "title": "态度问题",
+     "content": "谁都别想好了！",
+     "href": "",
+     "img": "https://image.gcores.com/c9d043a4afe957add2b8ec783d9cccd4-356-388.png"
+    },
+    {
+     "at": 3167,
+     "title": "热补丁",
+     "content": "再吃一遍！",
+     "href": "",
+     "img": "https://image.gcores.com/7198585fe27a7af88837850e5bb43ad1-380-338.png"
+    },
+    {
+     "at": 3233,
+     "title": "康",
+     "content": "这个反派确实塑造的不太行，虽然演员本身的演技不错，出演各个时间线、性格迥异的康都还挺好的，但有种撑不起来的感觉。",
+     "href": "",
+     "img": "https://image.gcores.com/cf11b4bf482bdf5f8583af34e234e8d5-492-749.png"
+    },
+    {
+     "at": 3342,
+     "title": "魔形女",
+     "content": "魔形女去哪儿了？",
+     "href": "",
+     "img": "https://image.gcores.com/962b08b366b8cb6a3d153f10110c9523-415-557.png"
+    },
+    {
+     "at": 3417,
+     "title": "道格拉斯",
+     "content": "迈克尔·道格拉斯曾向漫威表示自己希望在《蚁人3》中死去。\n在2026年接受《Happy Sad Confused》采访时，他调侃道：“拍完第二部我就想领便当了，但他们不让我死。”",
+     "href": "",
+     "img": "https://image.gcores.com/0ab1c728f4869c7900762381aacd5cf7-900-783.png"
+    },
+    {
+     "at": 3462,
+     "title": "斗界",
+     "content": "斗界是毁灭博士将濒临毁灭的多元宇宙残骸拼接起来，创造的一颗全新星球。",
+     "href": "",
+     "img": "https://image.gcores.com/a80e7ae32f90fffb753b4054b31d9c20-820-785.png"
+    },
+    {
+     "at": 3547,
+     "title": "《美队3》",
+     "content": "说得我又想去看一遍美队了。",
+     "href": "",
+     "img": "https://image.gcores.com/74e5d63a939b3c9618362ee4682a4878-1048-437.png"
+    },
+    {
+     "at": 3660,
+     "title": "打戏对比",
+     "content": "复联5的打戏能看的不多。",
+     "href": "",
+     "img": "https://image.gcores.com/eb883647d40b4b5e3bfa7bd4038f3590-1031-510.png"
+    },
+    {
+     "at": 3765,
+     "title": "无法共情",
+     "content": "什么都怪美队，太可怜了美队。",
+     "href": "",
+     "img": "https://image.gcores.com/eb621b5fc1a90f979a3a389200b91d73-589-864.png"
+    },
+    {
+     "at": 3817,
+     "title": "灭霸的塑造",
+     "content": "“最难的抉择需要最强的意志。”，塑造灭霸的篇幅也很足，相比Doom。",
+     "href": "",
+     "img": "https://image.gcores.com/c64ae7118f6d3b014985239afad88af8-550-352.png"
+    },
+    {
+     "at": 3941,
+     "title": "广泛讨论",
+     "content": "还真是，随便一个吐槽视频都比电影好看...",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4053,
+     "title": "《神奇4侠：初露锋芒》",
+     "content": "豆瓣评分5.8。",
+     "href": "",
+     "img": "https://image.gcores.com/2e5e1b9c19205dc5326cddc3072fabfe-1080-1599.jpg"
+    },
+    {
+     "at": 4077,
+     "title": "Flame on！",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/8e1744f491e2747fd9b184f527d98fc5-955-496.png"
+    },
+    {
+     "at": 4160,
+     "title": "冬兵美队",
+     "content": "糊涂啊漫威，给我好好把感情线整起来啊！",
+     "href": "",
+     "img": "https://image.gcores.com/bd166650081176a9a7a8c331e58b64a5-472-626.png"
+    },
+    {
+     "at": 4230,
+     "title": "洛基",
+     "content": "变成傻白甜了。",
+     "href": "",
+     "img": "https://image.gcores.com/bf898020cbf0806d2cd61562b2f0513a-591-627.png"
+    },
+    {
+     "at": 4349,
+     "title": "覆面系",
+     "content": "谁好这口儿。",
+     "href": "",
+     "img": "https://image.gcores.com/2790f42f7ffc0cb2df3c49ccedf8f08a-568-339.png"
+    },
+    {
+     "at": 4427,
+     "title": "牌皇",
+     "content": "喜欢牌皇的小黄人口音。",
+     "href": "",
+     "img": "https://image.gcores.com/b957dc0e0d54297d698c71f6559c8819-1022-672.png"
+    },
+    {
+     "at": 4486,
+     "title": "哨兵",
+     "content": "自闭少年。",
+     "href": "",
+     "img": "https://image.gcores.com/faa7fa8f267dae14c813f58a806c4ede-422-563.png"
+    },
+    {
+     "at": 4543,
+     "title": "核电波节目",
+     "content": "你最期盼重制哪些老作品？",
+     "href": "https://www.bilibili.com/video/BV1rvStzdEyR/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f",
+     "img": "https://image.gcores.com/db5e6490983a01fdd3ba37b028338344-1600-900.jpg"
+    },
+    {
+     "at": 4563,
+     "title": "每期必听",
+     "content": "对节目有任何想法，欢迎在评论区提一提。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4631,
+     "title": "闲聊时间",
+     "content": "就爱听闲聊。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4728,
+     "title": "别骂错人",
+     "content": "我们不生产新闻，我们只是大新闻的搬运工。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4807,
+     "title": "AI改变生活",
+     "content": "仿佛一切都变了。",
+     "href": "",
+     "img": "https://image.gcores.com/a6e5c5991c6b3e7774417a92fbdc423b-765-710.png"
+    },
+    {
+     "at": 4872,
+     "title": "录一辈子电台",
+     "content": "又说这种肉麻的话...哎呦...",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 4885,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，您现在收听到的是来自The Mick Lloyd Connection的《Love Story》。\n感谢听众朋友们又陪伴我们走过一年，希望你永远开心，我们下期节目见。",
+     "href": "https://www.youtube.com/watch?v=o4_SCQsFPeU",
+     "img": "https://image.gcores.com/250223ccf48171d5189f10e300dbebfa-400-400.jpg"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 79042052,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223718.json"
+  },
   "224011": {
    "id": "224011",
    "guid": "gcores-radio-224011",
@@ -20,8 +507,8 @@
    ],
    "media_id": "23722",
    "timelines": [],
-   "tl_checked": 1,
    "length": 54838453,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "223720": {
@@ -39532,542 +40019,6 @@
    "length": 86636370,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/219268.json"
-  },
-  "218980": {
-   "id": "218980",
-   "guid": "gcores-radio-218980",
-   "title": "生化危机 - 浣熊市的挽歌 Vol.1",
-   "category_raw": "Gadio Story",
-   "category": "Gadio Story",
-   "published_at": "2026-09-06T23:00:00+08:00",
-   "duration": 4931,
-   "audio": "https://alioss.gcores.com/uploads/audio/143f49ef-08df-402d-a00c-282266194a63.mp3",
-   "page_url": "https://www.gcores.com/radios/218980",
-   "image": "https://image.gcores.com/33718774b045fb7e5ddf81f0c1c91fd0-1600-900.jpg",
-   "summary": "本期节目以“浣熊市文旅”的视角，还原《生化危机》中这座著名虚构城市在毁灭之前的模样，探讨它为何长期只是灾难背景，以及人们对它的具体印象。",
-   "content_html": "<p>本期时间轴制作：天行</p>\n<p>浣熊市，作为电子游戏历史上最负盛名的虚构城市之一，即使是对从来没有玩过生化危机系列的玩家来说也耳熟能详。更兼生化IP下多媒介扩展内容极其丰富，使得即便是对很少接触电子游戏的人来说，这个名字也很可能并不陌生。但盛名之下有趣的是，在如此众多的作品中出现的这座小城，却一直只是“毁灭”与“灾难”的背景。人们对浣熊市本身，除了那间著名而奇特的警局，并无太多具体的认识和印象。本期节目中，就让我们化身“浣熊市文旅”，一起来还原一下这个小镇毁灭之前的模样。</p>",
-   "participants": [
-    "Ryoma",
-    "xzzzzb",
-    "Nadya"
-   ],
-   "media_id": "22669",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "开场BGM",
-     "content": "欢迎收听本期节目！您现在听到的音乐来自《生化危机2原声带》。",
-     "href": "",
-     "img": "https://image.gcores.com/65b9a28140d9ec05194c1e4e34ac17db-553-555.jpg"
-    },
-    {
-     "at": 38,
-     "title": "生化危机故事",
-     "content": "我说白了我都忘了有这个系列了。",
-     "href": "https://www.gcores.com/radios/211589",
-     "img": "https://image.gcores.com/4e0e05ceeb0150f18178cc4600a0ba77-560-560.jpg"
-    },
-    {
-     "at": 59,
-     "title": "浣熊市",
-     "content": "希望带大家游历一下这座电子游戏史上最著名的虚构城市之一！",
-     "href": "",
-     "img": "https://image.gcores.com/df1569e4824f86148284bf7c5513f5c0-360-203.webp"
-    },
-    {
-     "at": 186,
-     "title": "《浣熊市行动》",
-     "content": "官方野史（不是）\n\n《生化危机：浣熊市行动》是一款基于小队的第三人称射击游戏，它是《生化危机》系列的一部作品，故事背景与《生化危机2》和《生化危机3》大致相同，并出现了这两款游戏中的角色，但它是一个非正统的平行世界故事。游戏讲述了浣熊市爆发丧尸危机期间，一群为安布雷拉公司效力的精英准军事私人军事承包商的故事。",
-     "href": "",
-     "img": "https://image.gcores.com/f0fefc4165af38c3bd20ae48fd1de64a-1000-1500.jpg"
-    },
-    {
-     "at": 208,
-     "title": "官方资料站",
-     "content": "",
-     "href": "https://game.capcom.com/residentevil/en/",
-     "img": "https://image.gcores.com/617146ddd66c2e74d9d425326bf9ec29-1821-808.png"
-    },
-    {
-     "at": 250,
-     "title": "官方小说",
-     "content": "当哈利波特写啊",
-     "href": "",
-     "img": "https://image.gcores.com/c1ce97b41a162ece457e5ee4ec79b005-3875-2907.jpg"
-    },
-    {
-     "at": 304,
-     "title": "浣熊市地理101",
-     "content": "浣熊市是美国中西部的一座虚构城市。这座城市始建于19世纪，直到20世纪60年代才开始引人注目。",
-     "href": "",
-     "img": "https://image.gcores.com/33a3111ed7a0f2b294d7c7757b1c712b-1962-4438.png"
-    },
-    {
-     "at": 423,
-     "title": "重置版地图",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/f10095d26fe047851b56fb49ff30e7e4-834-1024.jpg"
-    },
-    {
-     "at": 480,
-     "title": "迈克尔·沃伦",
-     "content": "迈克尔·沃伦是浣熊市的最后一任市长，由于他与安布雷拉公司勾结，导致该市迅速爆炸式增长和繁荣，而这最终将浣熊市推向了毁灭的边缘。",
-     "href": "",
-     "img": "https://image.gcores.com/f001cc24080ddc64a8584d765462722e-569-800.webp"
-    },
-    {
-     "at": 511,
-     "title": "安布雷拉的历史",
-     "content": "1968年，奥斯威尔·E·斯宾塞在浣熊市附近的阿克雷山脉建造了斯宾塞洋馆。大厦下方建有一座研究设施，作为安布雷拉公司研究的基地。安布雷拉公司随后将业务扩展到浣熊市，重振了当地经济，并成为该市最大的雇主。",
-     "href": "https://www.gcores.com/radios/23125",
-     "img": "https://image.gcores.com/213835a66022bb1f1b0f6a0ec0a45be4-960-960.webp"
-    },
-    {
-     "at": 568,
-     "title": "R.P.D.",
-     "content": "作为浣熊市警察局（RPD）的总部，它坐落于浣熊市中心。该建筑原为浣熊市著名的艺术博物馆，于 1969 年被当地政府收购，并改建为浣熊市警察局的办公场所。\n\n尽管大楼内的艺术品已被移走并重新安置，但它再次由浣熊市警察局长布莱恩·艾恩斯（Brian Irons）重新装饰，艾恩斯是一位知名的艺术和雕塑爱好者。艾恩斯热衷于不断购买更加宏伟的艺术品，导致大楼的许多储藏室堆满了被他弃置的、不再欣赏的艺术品。大楼有两个通往城市下水道系统的入口：一个位于犬舍内，另一个则通过与艾恩斯局长办公室相连的密室。后者由安布雷拉公司设计并安装，旨在更好地协助艾恩斯执行其秘密研究任务，因为这些下水道入口可以通往他们的秘密地下实验室。",
-     "href": "",
-     "img": "https://image.gcores.com/ef7e5ae22cd241b786e2cfaf50dbe940-394-253.png"
-    },
-    {
-     "at": 695,
-     "title": "深深渗透",
-     "content": "由于市长与保护伞公司的关系，该公司融入人们每日的生活，大多数人也受雇于该公司。该公司拥有许多销售门市，其影响力使其在市议会拥有主要发言权，真正成为该市的主力领导，而市长则只是其拓展野心的先锋。",
-     "href": "",
-     "img": "https://image.gcores.com/d824d4e3b7df67319f91f281018a9ce9-960-960.webp"
-    },
-    {
-     "at": 727,
-     "title": "结局",
-     "content": "迈克尔·沃伦退休后住进了夜谷疗养院， 90岁时因浣熊市综合症去世。",
-     "href": "",
-     "img": "https://image.gcores.com/bc6eb7b530e17fa74fde83912d4665b2-1000-582.webp"
-    },
-    {
-     "at": 823,
-     "title": "S.T.A.R.S.",
-     "content": "特别战术救援队（The Special Tactics and Rescue Service，简称S.T.A.R.S.）是《生化危机》系列生存恐怖游戏中的一支虚构的执法特遣队。\n\nSTARS小队由Alpha和Bravo两个小队组成，另有一名直升机飞行员（凯文·杜利），共计13名成员。每个小队都按照战术小队编制，由五名野战队员和一名直升机飞行员组成。队员被分配到以下岗位之一：任务指挥官（小队野战指挥官）、尖兵（负责野外侦察和侦察）、后备队员（协助尖兵）、全能队员（负责车辆和武器维护）以及后方警戒队员（负责建立总部与直升机之间的联系，以及救治受伤的队友）。两个小队各有一名队员担任上述岗位之一，此外，两个小队还各有一名后方警戒队员负责驾驶直升机。",
-     "href": "",
-     "img": "https://image.gcores.com/09f48bc45c559bd5810d326b6eb79d1f-388-450.webp"
-    },
-    {
-     "at": 853,
-     "title": "奇怪的定位",
-     "content": "设定挺多",
-     "href": "",
-     "img": "https://image.gcores.com/d17d319b8a37414a952911510b662570-640-480.webp"
-    },
-    {
-     "at": 964,
-     "title": "分工明确",
-     "content": "S.T.A.R.S.小队以5人步兵分队为基本编制，标准队形为三排两列，以便飞行员需要时能与小队其他成员汇合（如有需要，飞行员可作为第二名后方警戒队员加入小队）。最前排右侧是“先锋”，负责实地侦察和勘察；左侧是“后援”（简称 BUM），在需要时提供协助。中间一排站着队长，其警衔为警长，负责向小队下达命令；队长右侧站着全能员，负责车辆和武器的维护。后排站着后方警戒员，其职责是与直升机或S.T.A.R.S.总部保持联络。",
-     "href": "",
-     "img": "https://image.gcores.com/1f674b0ba083ae7fe5640a5cc1ca5213-279-136.png"
-    },
-    {
-     "at": 1025,
-     "title": "阿尔伯特·威斯克",
-     "content": "阿尔伯特·威斯克博士（Albert Wesker，约1960年—2009年）是一位杰出的病毒学家，因其与生化武器黑市组织合作而臭名昭著。威斯克最初是W计划的实验对象之一，专攻生物技术和生物工程。他是一位追求完美的精英，性格冷酷无情，总是戴着一副深黑色的太阳镜，更显难以接近。早在1978年，他就作为高级研究员参与了T病毒计划，亲眼见证了安布雷拉公司对生化武器的研究，并在某些方面参与了决策。在暴君计划陷入停滞后不久，他正式离开了安布雷拉公司，开始从事间谍工作，最终加入美国陆军，并最终成为S.T.A.R.S.特种部队的队长。",
-     "href": "",
-     "img": "https://image.gcores.com/1fef14f115b71e72389accdd08785139-600-1339.webp"
-    },
-    {
-     "at": 1104,
-     "title": "克里斯·雷德菲尔德",
-     "content": "离开空军​​后，雷德菲尔德于1996年被浣熊市特警部队（Special Tactics and Rescue Service）发掘。他灵活运用多种枪械，精准操控，因此成为小队中最优秀的射手。凭借出色的射击技巧，雷德菲尔德还参加了浣熊市警察局的内部射击比赛，并至少获得过一次奖杯。他和伯顿一起侦破了许多疑难案件；虽然他经常独立行动，但他的方法往往奏效，因此很少受到惩罚。\n\n在加入S.T.A.R.S.期间，雷德菲尔德与多名S.T.A.R.S.成员结下了友谊，并与同属阿尔法小队的 吉尔·瓦伦丁成为了挚友，两人建立了牢固的搭档关系，彼此完全信任。与同事们一样，雷德菲尔德也十分尊敬当时的指挥官阿尔伯特·威斯克，他和同事们都认为威斯克是一位可靠且高效的领导者。",
-     "href": "",
-     "img": "https://image.gcores.com/18d0ce8e122eba13fc6c1834f379fd89-289-630.webp"
-    },
-    {
-     "at": 1202,
-     "title": "巴瑞·伯顿",
-     "content": "巴瑞·伯顿（Barry Burton）是生物恐怖主义安全评估联盟的顾问和作战专家。他曾是是S.T.A.R.S.阿尔法小队的BUM队员，负责维护和为队友提供武器。",
-     "href": "",
-     "img": "https://image.gcores.com/c7d76b8c843252e04415897eec4d0ae9-1000-2000.webp"
-    },
-    {
-     "at": 1268,
-     "title": "约瑟夫·福斯特",
-     "content": "关于福斯特（Joseph Frost）的生平，我们一无所知，只知道他极度好奇，喜欢冒险，幽默乐观。他是一名枪械专家和维修技师，也具备处理危险品的资格。凭借这些技能，弗罗斯特被任命负责STARS阿尔法小队的升级和维护工作。",
-     "href": "",
-     "img": "https://image.gcores.com/f33ab761ca63ef6b0da5bd644b500a28-284-476.jpg"
-    },
-    {
-     "at": 1329,
-     "title": "吉尔·瓦伦蒂安",
-     "content": "1996年，瓦伦丁被艾伯特·威斯克招募加入浣熊市警察局（RPD）的精英部队——特种战术与救援服务队（S.T.A.R.S. ）。该部队由退伍军人和受过武器训练的科学家组成，负责侦破浣熊市的重大案件。\n\n尽管她对自己的特种部队训练经历和个人生活保密，但在此期间，她与几位S.T.A.R.S.成员结下了友谊，其中包括克里斯·雷德菲尔德。她与雷德菲尔德建立了深厚的友谊和伙伴关系，并经常要求接受他的射击训练。1998年7月，瓦伦丁成为威斯克队长阿尔法小队中唯一的女性成员，担任该小队的潜入调查专家，在S.T.A.R.S.直升机飞行员布拉德·维克斯的指挥下，她负责后方行动。",
-     "href": "",
-     "img": "https://image.gcores.com/c3ee8a8b52e801ed0923b7e0d61aa1e5-600-1260.webp"
-    },
-    {
-     "at": 1379,
-     "title": "布拉德·维克斯",
-     "content": "布拉德·维克斯（Brad Vickers）是 浣熊市警察局S.T.A.R.S.阿尔法小队的成员。维克斯并不擅长战斗，也没有提及他在加入S.T.A.R.S.之前是否参与过任何战斗任务。他似乎主要负责小队的行政工作和担任主飞行员，同时也接受过其他技能的训练。",
-     "href": "",
-     "img": "https://image.gcores.com/016699c4fbd48b95c84472b39cb049cc-571-1068.webp"
-    },
-    {
-     "at": 1450,
-     "title": "恩里科·马里尼",
-     "content": "恩里科·马里尼（Enrico Marini）是阿尔伯特·威斯克上尉麾下特殊战术救援部队的副队长，也是S.T.A.R.S. Bravo小队的队长。马里尼是一位以“坚不可摧”的精神力量著称的老兵，也是一位称职且能力出众的任务指挥官。他性格温和，深受下属尊敬。",
-     "href": "",
-     "img": "https://image.gcores.com/8d42d75060eaeb08b9d13d317c54f9eb-571-1068.webp"
-    },
-    {
-     "at": 1502,
-     "title": "肯尼斯·J·沙利文",
-     "content": "肯尼斯·J·沙利文（Kenneth J. Sullivan） 是S.T.A.R.S. Bravo小队的指挥官，负责侦察和阵地安全。肯尼斯还充分运用了他的化学知识。虽然他性格沉稳，面容严肃，但内心却十分温和。除了在S.T.A.R.S.的工作之外，他的爱好是训练犬只，并且对园艺充满热情。",
-     "href": "",
-     "img": "https://image.gcores.com/77d7dcd75a0221924d220ed74141c71a-250-468.webp"
-    },
-    {
-     "at": 1541,
-     "title": "理查德·艾肯",
-     "content": "理查德·艾肯（ Richard Aiken）是特种战术救援服务队（S.T.A.R.S. ）的成员，担任S.T.A.R.S. Bravo小队的通讯专家。就个人而言，理查德被描述为一个“积极乐观、性格温和的人”，尽管年纪相对较轻，却“在压力下出奇地冷静沉着”。他最常用的武器是一把定制的突击霰弹枪。",
-     "href": "",
-     "img": "https://image.gcores.com/6398c3432764c6c34d034b0da9f93e50-571-1068.webp"
-    },
-    {
-     "at": 1585,
-     "title": "弗利斯特·斯派亚",
-     "content": "弗利斯特·斯派亚是浣熊市警察局特种战术救援服务队的成员，隶属于STRA-T.A.R.S. Bravo小队，担任网络安全主管和神枪手，与他的挚友、STRA-T.A.R.S. Alpha小队的克里斯·雷德菲尔德的角色类似。两人既是朋友又是竞争对手，经常把射击练习变成比赛，克里斯通常是赢家。和雷德菲尔德以及吉尔·瓦伦丁一样，斯佩耶也出身军人家庭。他的左上臂二头肌上纹着一把金色宝剑，剑身饰以深红色翅膀。他的驾驶技术也高于平均水平，哪怕对他来说只是个业余爱好。",
-     "href": "",
-     "img": "https://image.gcores.com/69e2d40d71a75c24acf1ebfdb520233a-393-800.webp"
-    },
-    {
-     "at": 1631,
-     "title": "爱德华·杜威",
-     "content": "爱德华·杜威（Edward Dewey）是S.T.A.R.S. Bravo的成员，担任队伍中的后卫。他身材高大，是一名有执照的直升机飞行员，也是一名熟练的射手。",
-     "href": "",
-     "img": "https://image.gcores.com/6f112d7cd5a0656792df86d1e78142fb-260-600.webp"
-    },
-    {
-     "at": 1660,
-     "title": "丽贝卡·钱伯斯",
-     "content": "丽贝卡·钱伯斯（Rebecca Chambers）是生物恐怖主义安全评估联盟的顾问，也是特种战术救援服务队的一名新兵，被分配到STARS Bravo小队，由于她拥有丰富的生物化学知识，负责医疗需求。由于她拥有丰富的生物化学知识，在小队中负责医疗需求。",
-     "href": "",
-     "img": "https://image.gcores.com/e8fe5652d1a0219e5f13a98cb693687c-502-1946.webp"
-    },
-    {
-     "at": 1752,
-     "title": "主要产业",
-     "content": "主要是围绕安布雷拉资产的一系列产业。",
-     "href": "",
-     "img": "https://image.gcores.com/70619b8ac28d052d15525c7bc9e7385d-386-518.jpg"
-    },
-    {
-     "at": 1829,
-     "title": "浣熊先生",
-     "content": "浣熊先生（Mr. Raccoon）是浣熊市动物园的官方吉祥物，出现在动物园礼品店的商品上。之后，浣熊先生还出现在浣熊市其他企业的相关商品中。",
-     "href": "",
-     "img": "https://image.gcores.com/9ac752dc0680e428813d7e42f48bbe5a-532-1000.webp"
-    },
-    {
-     "at": 1854,
-     "title": "亮瀑镇",
-     "content": "以后我们有机会去",
-     "href": "",
-     "img": "https://image.gcores.com/47a9d42b2b62265c8eb156ab787f253f-1000-697.webp"
-    },
-    {
-     "at": 1868,
-     "title": "浣熊市观光指南",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/33177c611b4dd6858f51c836c31d4033-732-1489.webp"
-    },
-    {
-     "at": 1889,
-     "title": "RPD",
-     "content": "浣熊市的主要城区呈现出一种以警察局为中心建设的局面。",
-     "href": "",
-     "img": "https://image.gcores.com/7dbb75a4be92f3250b6719afa55d00cd-879-704.png"
-    },
-    {
-     "at": 1944,
-     "title": "下城区",
-     "content": "下城区位于浣熊市的市中心，在浣熊市事件发生时是该市的主要商业区。\n\n1968年，在电气工程师迈克尔·沃伦的协助下，建造了有轨电车系统。该网络在四条线路上运行，服务于该市的几个重要区域，其中一个主要车站位于下城区。",
-     "href": "",
-     "img": "https://image.gcores.com/5694373c236717c85995dac2bd0f8246-1280-720.jpg"
-    },
-    {
-     "at": 2010,
-     "title": "市政厅",
-     "content": "1992年，作为市长迈克尔·沃伦的“明亮浣熊 21 ”城市重建项目的一部分，市政厅进行了大规模翻新，部分资金来自安布雷拉制药公司的慷慨捐赠。翻新后，在市政厅正门附近竖立了沃伦的雕像。",
-     "href": "",
-     "img": "https://image.gcores.com/08bdca4dd1f5b6ea69e0656229c4f614-960-447.webp"
-    },
-    {
-     "at": 2048,
-     "title": "一应俱全",
-     "content": "麻雀虽小五脏俱全。",
-     "href": "",
-     "img": "https://image.gcores.com/529f7d86676e51a3ae92a186a6492b03-884-479.png"
-    },
-    {
-     "at": 2250,
-     "title": "走街串巷",
-     "content": "《生化危机3重制版》前期的这一段基本逛完了浣熊市的下城区。",
-     "href": "",
-     "img": "https://image.gcores.com/0a341d3661dc2541bb6a06ba419adbad-739-415.jpg"
-    },
-    {
-     "at": 2273,
-     "title": "上城区",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/4a873390227e067fb5a8c136128605c3-793-398.png"
-    },
-    {
-     "at": 2323,
-     "title": "杰克酒吧",
-     "content": "1998年9月28日，吉尔从复仇女神手上逃脱后，在街头与布拉德重逢。两人躲进一家酒吧，避开附近游荡的丧尸。其中一只丧尸咬伤了布拉德的手臂，使他感染了病毒。布拉德被迫留下来阻挡丧尸，为吉尔争取逃跑的机会。",
-     "href": "",
-     "img": "https://image.gcores.com/f17fc70afd549654959f9f1ecff6e80a-360-203.webp"
-    },
-    {
-     "at": 2448,
-     "title": "郊区",
-     "content": "位于浣熊市的北部，毗邻浣熊森林。",
-     "href": "",
-     "img": "https://image.gcores.com/df776a6384e64be65996474a7045f4ce-826-556.png"
-    },
-    {
-     "at": 2451,
-     "title": "浣熊市综合医院",
-     "content": "浣熊市综合医院（Raccoon General Hospital）是为浣熊市提供服务的主要医疗机构。它是该市的主要医院，也是1998年T病毒爆发期间唯一仍在运营的已知医疗机构。",
-     "href": "",
-     "img": "https://image.gcores.com/017c594c2ccf020bfde04d1712eadae6-637-358.jpg"
-    },
-    {
-     "at": 2504,
-     "title": "NEST 2",
-     "content": "NEST2是安布雷拉公司位于浣熊市斯宾塞纪念医院地下的一处秘密研究设施。它是安布雷拉公司主设施NEST （同样位于浣熊市地下）的分支机构。与专注于G病毒和T病毒研究的NEST不同，NEST2的主要功能是开发针对安布雷拉公司产品的安全保障措施，例如生物制剂疫苗和反生化武器系统，以控制这些产品的使用并促进其武器化。该设施可通过两个入口进入：一个是位于斯宾塞纪念医院地下秘密区域的货运电梯，另一个是位于市内其他区域的集装箱堆场。",
-     "href": "",
-     "img": "https://image.gcores.com/12c5551bc0373c07162b70932df9a54c-1000-563.webp"
-    },
-    {
-     "at": 2522,
-     "title": "下一代步兵用铁磁轨道炮",
-     "content": "NEST2还设计并制造了用于对抗失控生化武器的先进武器。其中一个例子是与美国陆军通过其电磁武器计划合作开发的“下一代步兵用铁磁轨道炮”（Ferromagnetic Infantry-use Next Generation Railgun，简称FINGeR）。这是一种由康奈尔·加纳和美国军方合作开发的便携式轨道炮，用于在生物武器爆发失控时将其消灭。",
-     "href": "",
-     "img": "https://image.gcores.com/c4312cc28f0ecac237a7506925702ee3-1000-486.webp"
-    },
-    {
-     "at": 2549,
-     "title": "圣米歇尔钟楼",
-     "content": "钟楼在任务“我现在明白你为何哭泣”中再次出现。就在吉尔和卡洛斯启动钟铃装置联系UBCS撤离直升机时，位于屋顶的复仇女神发射了一枚火箭，击中了直升机，导致直升机坠毁在钟面上。随后，钟楼爆炸，彻底摧毁了整座塔楼。",
-     "href": "",
-     "img": "https://image.gcores.com/07994448abd5b0f03e49ba5528090e27-250-275.webp"
-    },
-    {
-     "at": 2661,
-     "title": "废料处理中心",
-     "content": "P-12A 废物处理设施，内部代号“死亡工厂”，是浣熊市一家私营废物处理设施。它位于浣熊公墓附近的工业区，毗邻一个隐藏在仓库下的生化兵器编程设施。",
-     "href": "",
-     "img": "https://image.gcores.com/8452b51e096bb0837d5d93a1601c7814-960-511.webp"
-    },
-    {
-     "at": 2740,
-     "title": "大象Oscar",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/b3bc6ed6fc3a424302ecc51bee649e51-400-479.webp"
-    },
-    {
-     "at": 2814,
-     "title": "非法种植",
-     "content": "太！太！太！",
-     "href": "",
-     "img": "https://image.gcores.com/952931df117e67ebd580aebe022e96bb-617-324.jpg"
-    },
-    {
-     "at": 2843,
-     "title": "浣熊市城市大学",
-     "content": "浣熊大学（Raccoon University，在生化危机档案中被称为“浣熊市学院”）是位于浣熊市环河岸边的 一所高等学府。除了典型的大学校园设施外，该大学还设有安布雷拉公司的高级实验室。铃木洋子和瓦莱丽·哈蒙是该大学的学生，而格雷格·穆勒和彼得·詹金斯则在该实验室工作。\n\n浣熊市大学成立于二战前，其教学楼由一位日本建筑师设计。作为该市标志性建筑的钟楼最迟于20世纪40年代建成。大学首任校长名为威廉·A·菲茨杰拉德。1994年，大学获得了安布雷拉公司的慷慨资助，并进行了扩建和翻新。作为合作的一部分，安布雷拉公司提供了实验室设备和研究人员，以便大学开展自身研究，同时还为学生提供了在安布雷拉公司实习的机会。",
-     "href": "",
-     "img": "https://image.gcores.com/c39e22307353d6e38562e218620d51b0-766-410.webp"
-    },
-    {
-     "at": 2932,
-     "title": "秘密研究",
-     "content": "地下有一个第三新浣熊市是吗",
-     "href": "",
-     "img": "https://image.gcores.com/1d73ef571dff7d1881aa78f873db1abb-1200-645.webp"
-    },
-    {
-     "at": 2994,
-     "title": "就要上学",
-     "content": "再苦不能苦教育",
-     "href": "",
-     "img": "https://image.gcores.com/3c3d1cff5de9b65348d30084fe56d562-1024-576.webp"
-    },
-    {
-     "at": 3054,
-     "title": "爆发",
-     "content": "气氛热烈，感染全场！",
-     "href": "",
-     "img": "https://image.gcores.com/40f6730e5b2c1bcf9d510d009cece4e2-1080-486.webp"
-    },
-    {
-     "at": 3139,
-     "title": "都是同事",
-     "content": "同事都是恩人",
-     "href": "",
-     "img": "https://image.gcores.com/4f0aa81cbaecbe3ceeb484ea930c5655-640-360.webp"
-    },
-    {
-     "at": 3160,
-     "title": "城市交通",
-     "content": "城市内有电车地铁，城市外有国道。",
-     "href": "",
-     "img": "https://image.gcores.com/27db37aee7135b768830cb432688c2da-1920-1080.jpg"
-    },
-    {
-     "at": 3306,
-     "title": "秘密设施",
-     "content": "地道战这一块",
-     "href": "",
-     "img": "https://image.gcores.com/e1150e9f8d85fcc19365111717f6dd6f-250-141.webp"
-    },
-    {
-     "at": 3375,
-     "title": "在劫难逃",
-     "content": "早晚毁于地质沉降",
-     "href": "",
-     "img": "https://image.gcores.com/ed1df2726adbb3b52fb97b91573bc4e6-554-554.jpg"
-    },
-    {
-     "at": 3495,
-     "title": "灾难伊始",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3cca86e0dcfb816a517ecd743a63d7ce-3840-2160.png"
-    },
-    {
-     "at": 3551,
-     "title": "媒体报道",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/11f23a6828d2ccecb65af2ca8c58f8fc-507-604.jpg"
-    },
-    {
-     "at": 3654,
-     "title": "野狗",
-     "content": "我抓到神奇宝贝了！",
-     "href": "",
-     "img": "https://image.gcores.com/93ca2d6f5eb93bbef5f765d871416a32-250-227.webp"
-    },
-    {
-     "at": 3740,
-     "title": "S.T.A.R.S.出动",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/e0884cca5414526f86780046bdddd3d4-452-678.jpg"
-    },
-    {
-     "at": 3840,
-     "title": "临时小队",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/f2bfa9850901156a41f9061bbf1ed7f9-783-391.jpg"
-    },
-    {
-     "at": 3958,
-     "title": "洋馆焚毁",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/3beef45fd24c5955cd628b41bf5dc6e8-643-360.jpg"
-    },
-    {
-     "at": 4020,
-     "title": "公关水平很高",
-     "content": "7月，阿曼达（Amanda Whitney）代表公司出席新闻发布会，回应斯宾塞庄园被毁一事。据 7 月 24 日《浣熊时报》报道，她宣布，虽然这栋房子无人居住，但公司一直用它来存放工业清洁剂和溶剂。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 4068,
-     "title": "解散S.T.A.R.S.",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/a500ae19c32d78428a6287fb0d2702fd-640-382.webp"
-    },
-    {
-     "at": 4206,
-     "title": "起火原因",
-     "content": "你也房间露营？",
-     "href": "",
-     "img": "https://image.gcores.com/4d47ab51db4c0a9fed81ae0be189326b-938-501.jpg"
-    },
-    {
-     "at": 4292,
-     "title": "纽约总部",
-     "content": "不过这一部分设定在游戏设定中都被吃了。",
-     "href": "",
-     "img": "https://image.gcores.com/b4528e9b5a15c663e661dc5e4e22a417-388-450.webp"
-    },
-    {
-     "at": 4363,
-     "title": "新进警员",
-     "content": "浣熊市警察局欢迎你，菜鸟",
-     "href": "",
-     "img": "https://image.gcores.com/c625d79a99fd77417ccf7129204573b6-1600-900.avif"
-    },
-    {
-     "at": 4493,
-     "title": "翻新",
-     "content": "1998年9月，阿曼达·惠特尼在浣熊市宣布，位于该市南部的安布雷拉化学工厂将进行翻新（这是过去一年中的第三次翻新）。她承认，由于此次翻新工程恰逢警察局翻新工程的尾声，可能会对交通造成影响，但她向媒体保证，安布雷拉公司已经考虑到了这一点，并将尽最大努力避免给市中心司机带来问题。",
-     "href": "",
-     "img": "https://image.gcores.com/43783315101477a27fc26fbf8dd1ac09-3840-2102.webp"
-    },
-    {
-     "at": 4648,
-     "title": "威廉·柏金",
-     "content": "威廉·伯金博士（William Birkin）是一位病毒学家，曾于20世纪70年代至90年代在安布雷拉制药公司工作。他是T病毒的主要研发科学家之一，也是戈尔戈塔病毒的发现者，并曾领导该病毒的研究项目。由于未能晋升为高管，他转而与安布雷拉公司决裂。该公司试图阻止与美国军方进行未经授权的交易，这一举动成为了浣熊市毁灭事件的导火索。",
-     "href": "",
-     "img": "https://image.gcores.com/4cdde9cc9b60fb09e3e0348179604c00-296-606.webp"
-    },
-    {
-     "at": 4679,
-     "title": "感染爆发",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/8978120f9c5d3e179ae58aff421c5ed1-1200-675.webp"
-    },
-    {
-     "at": 4765,
-     "title": "主角登场",
-     "content": "此时年轻的里昂还不知道自己即将面对什么。",
-     "href": "",
-     "img": "https://image.gcores.com/a49596b32233f54dd8a3cea0ba4a202e-1200-800.webp"
-    },
-    {
-     "at": 4777,
-     "title": "灭菌作战",
-     "content": "",
-     "href": "",
-     "img": "https://image.gcores.com/ef836cae57bf8d6a16bb4bde6d37962b-750-422.jpg"
-    },
-    {
-     "at": 4797,
-     "title": "下期关注",
-     "content": "在爆发前夕的这几天，浣熊市的普通居民的生活是什么样的？",
-     "href": "",
-     "img": "https://image.gcores.com/476e4321d17de34903f2bf3a70eaa303-1280-720.jpg"
-    },
-    {
-     "at": 4825,
-     "title": "结尾BGM",
-     "content": "感谢收听本期节目！您现在听到的是来自上田雅美的《Credit Line》。",
-     "href": "",
-     "img": "https://image.gcores.com/5ac8a16ecc5c4e71499e6261a57ccd1d-553-555.jpg"
-    }
-   ],
-   "length": 78902453,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/218980.json"
   }
  }
 }

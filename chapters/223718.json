@@ -1,0 +1,335 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "开场BGM",
+   "img": "https://image.gcores.com/6ed3246f2995f59d49a72b4847e6d192-1400-1400.jpg",
+   "url": "https://music.163.com/song?id=29722263&uct2=U2FsdGVkX1/34hbLOTqbOyAUtEuVSSjOZXRtEXcjy60="
+  },
+  {
+   "startTime": 27,
+   "title": "欢迎收听"
+  },
+  {
+   "startTime": 35,
+   "title": "「吉考斯工业×影之刃零」",
+   "img": "https://image.gcores.com/8afd861c7cf02b2cf8f0471b8df95bfd-1601-901.webp",
+   "url": "https://www.gcores.com/articles/223639"
+  },
+  {
+   "startTime": 110,
+   "title": "2026中国游戏产业年会",
+   "img": "https://image.gcores.com/8303856fc88ee326f309590473f0d4ef-630-420.webp",
+   "url": "https://www.gcores.com/articles/223800"
+  },
+  {
+   "startTime": 181,
+   "title": "稳中向好",
+   "img": "https://image.gcores.com/ee2d4cd8a4ff9b87d31a6ac3ade43cc9-794-222.png"
+  },
+  {
+   "startTime": 297,
+   "title": "二游厮杀",
+   "img": "https://image.gcores.com/093983eaf07577478a8aa970df3dca3e-740-368.png"
+  },
+  {
+   "startTime": 409,
+   "title": "新品节相关",
+   "img": "https://image.gcores.com/d65bb37516614c4b3b0cbb8a6e377343-364-113.png"
+  },
+  {
+   "startTime": 540,
+   "title": "PlayStation 博客年度大奖",
+   "img": "https://image.gcores.com/9b0512618e3859f72124137af4b1e6b9-716-403.webp",
+   "url": "https://www.gcores.com/articles/223773"
+  },
+  {
+   "startTime": 624,
+   "title": "PS6推测",
+   "img": "https://image.gcores.com/c0c66e93ce52573f071cbcff8d06a9e6-362-272.png"
+  },
+  {
+   "startTime": 714,
+   "title": "护航大作",
+   "img": "https://image.gcores.com/a0db144cbf82a5257ab6a35dbe894e1b-497-256.png"
+  },
+  {
+   "startTime": 772,
+   "title": "STN 收钱办事游戏大奖",
+   "img": "https://image.gcores.com/d093e6e97e248372e7f65219e86f7a2b-1150-646.jpg"
+  },
+  {
+   "startTime": 796,
+   "title": "《命运：群星》关服",
+   "img": "https://image.gcores.com/353f78f6403a25156768829cc078f95b-716-403.webp",
+   "url": "https://www.gcores.com/articles/223815"
+  },
+  {
+   "startTime": 865,
+   "title": "《丝之歌》DLC",
+   "img": "https://image.gcores.com/d3e2ec80884875062fd3e5571d32239b-627-347.webp",
+   "url": "https://www.gcores.com/articles/223920"
+  },
+  {
+   "startTime": 971,
+   "title": "Xbox IP影视化推进",
+   "img": "https://image.gcores.com/937293fec3a4cef31e038ed3668f4ddd-955-255.png",
+   "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+  },
+  {
+   "startTime": 1091,
+   "title": "老粉丝和新观众"
+  },
+  {
+   "startTime": 1150,
+   "title": "《我的世界》和《使命召唤》电影",
+   "img": "https://image.gcores.com/d31574f80ba02394fcfcd351c25558e8-186-187.png"
+  },
+  {
+   "startTime": 1178,
+   "title": "《塞尔达传说》",
+   "img": "https://image.gcores.com/794804f0209e86bade02a8bd333004c3-1080-1601.jpg"
+  },
+  {
+   "startTime": 1268,
+   "title": "要素还原",
+   "img": "https://image.gcores.com/d568ac0e34bfaae09a9751bcf721b069-662-273.png"
+  },
+  {
+   "startTime": 1378,
+   "title": "剧情猜测",
+   "img": "https://image.gcores.com/ddf8131cab698e595465391337d6283a-667-278.png"
+  },
+  {
+   "startTime": 1421,
+   "title": "XQC大战AI",
+   "img": "https://image.gcores.com/d3a5effeae2713b2571df87d484fef69-1440-810.jpg"
+  },
+  {
+   "startTime": 1492,
+   "title": "《Basement To The Sky》",
+   "img": "https://image.gcores.com/8cd18d303dff361381f6d1b7ffe8f959-1335-749.png"
+  },
+  {
+   "startTime": 1587,
+   "title": "突破伦理"
+  },
+  {
+   "startTime": 1638,
+   "title": "无限token",
+   "img": "https://image.gcores.com/f5a4d021598ad632674c1e817be0d1b5-135-46.png"
+  },
+  {
+   "startTime": 1729,
+   "title": "忧郁王子",
+   "img": "https://image.gcores.com/66308de963865879f3f43d3f88d8c08b-195-156.png"
+  },
+  {
+   "startTime": 1778,
+   "title": "《Megabonk》",
+   "img": "https://image.gcores.com/8a784aa43d8b70368f18805d9874b046-640-360.gif"
+  },
+  {
+   "startTime": 1793,
+   "title": "DaniDev",
+   "img": "https://image.gcores.com/ebc7237c40335c257a7c9a352f089e69-260-96.png"
+  },
+  {
+   "startTime": 1908,
+   "title": "《星之低语》关服",
+   "img": "https://image.gcores.com/44b012a99a93ee77cce1a31b76e688e8-1065-599.png"
+  },
+  {
+   "startTime": 1998,
+   "title": "看着别扭",
+   "img": "https://image.gcores.com/9379eb82c1b0f4f3d094185c6c8cf887-396-446.png"
+  },
+  {
+   "startTime": 2080,
+   "title": "Project G.G.暂停开发",
+   "img": "https://image.gcores.com/9f3c4e3813efae22bc402c8656a6b9fc-716-376.webp",
+   "url": "https://www.gcores.com/articles/223953"
+  },
+  {
+   "startTime": 2142,
+   "title": "雪豆你看他"
+  },
+  {
+   "startTime": 2218,
+   "title": "Clint Eastwood去世",
+   "img": "https://image.gcores.com/5e37f3f005a9419c368f437f19125817-678-911.png"
+  },
+  {
+   "startTime": 2335,
+   "title": "经典形象",
+   "img": "https://image.gcores.com/c6d3371529e94c6502ff5e1ef3a4e2e9-580-850.webp"
+  },
+  {
+   "startTime": 2381,
+   "title": "《不可饶恕》",
+   "img": "https://image.gcores.com/ece7160ac47adec7ebac615f35bef7c9-1080-1622.jpg"
+  },
+  {
+   "startTime": 2405,
+   "title": "《老爷车》",
+   "img": "https://image.gcores.com/6b645736deff738d88b86335db3917ee-1080-1600.jpg"
+  },
+  {
+   "startTime": 2517,
+   "title": "致敬桥段",
+   "img": "https://image.gcores.com/64299a096bcc0a8074509fa333f5938b-1004-614.png"
+  },
+  {
+   "startTime": 2575,
+   "title": "聊聊复联"
+  },
+  {
+   "startTime": 2625,
+   "title": "精彩的前十分钟",
+   "img": "https://image.gcores.com/97863f84c1982892e38bee7659f81a00-585-689.png"
+  },
+  {
+   "startTime": 2708,
+   "title": "Doom",
+   "img": "https://image.gcores.com/ae1130771e5de25e270927d4aa4b4f89-546-522.png"
+  },
+  {
+   "startTime": 2776,
+   "title": "纯送",
+   "img": "https://image.gcores.com/e3f31588c8942fc45df89ad8b4cf96df-924-1100.jpg"
+  },
+  {
+   "startTime": 2925,
+   "title": "史蒂夫",
+   "img": "https://image.gcores.com/d9b0c3230305944246bef414acdcd55c-771-761.png"
+  },
+  {
+   "startTime": 2972,
+   "title": "穿短袖",
+   "img": "https://image.gcores.com/d271743dacbcc643ab2c7e2df6449843-348-537.png"
+  },
+  {
+   "startTime": 3116,
+   "title": "态度问题",
+   "img": "https://image.gcores.com/c9d043a4afe957add2b8ec783d9cccd4-356-388.png"
+  },
+  {
+   "startTime": 3167,
+   "title": "热补丁",
+   "img": "https://image.gcores.com/7198585fe27a7af88837850e5bb43ad1-380-338.png"
+  },
+  {
+   "startTime": 3233,
+   "title": "康",
+   "img": "https://image.gcores.com/cf11b4bf482bdf5f8583af34e234e8d5-492-749.png"
+  },
+  {
+   "startTime": 3342,
+   "title": "魔形女",
+   "img": "https://image.gcores.com/962b08b366b8cb6a3d153f10110c9523-415-557.png"
+  },
+  {
+   "startTime": 3417,
+   "title": "道格拉斯",
+   "img": "https://image.gcores.com/0ab1c728f4869c7900762381aacd5cf7-900-783.png"
+  },
+  {
+   "startTime": 3462,
+   "title": "斗界",
+   "img": "https://image.gcores.com/a80e7ae32f90fffb753b4054b31d9c20-820-785.png"
+  },
+  {
+   "startTime": 3547,
+   "title": "《美队3》",
+   "img": "https://image.gcores.com/74e5d63a939b3c9618362ee4682a4878-1048-437.png"
+  },
+  {
+   "startTime": 3660,
+   "title": "打戏对比",
+   "img": "https://image.gcores.com/eb883647d40b4b5e3bfa7bd4038f3590-1031-510.png"
+  },
+  {
+   "startTime": 3765,
+   "title": "无法共情",
+   "img": "https://image.gcores.com/eb621b5fc1a90f979a3a389200b91d73-589-864.png"
+  },
+  {
+   "startTime": 3817,
+   "title": "灭霸的塑造",
+   "img": "https://image.gcores.com/c64ae7118f6d3b014985239afad88af8-550-352.png"
+  },
+  {
+   "startTime": 3941,
+   "title": "广泛讨论"
+  },
+  {
+   "startTime": 4053,
+   "title": "《神奇4侠：初露锋芒》",
+   "img": "https://image.gcores.com/2e5e1b9c19205dc5326cddc3072fabfe-1080-1599.jpg"
+  },
+  {
+   "startTime": 4077,
+   "title": "Flame on！",
+   "img": "https://image.gcores.com/8e1744f491e2747fd9b184f527d98fc5-955-496.png"
+  },
+  {
+   "startTime": 4160,
+   "title": "冬兵美队",
+   "img": "https://image.gcores.com/bd166650081176a9a7a8c331e58b64a5-472-626.png"
+  },
+  {
+   "startTime": 4230,
+   "title": "洛基",
+   "img": "https://image.gcores.com/bf898020cbf0806d2cd61562b2f0513a-591-627.png"
+  },
+  {
+   "startTime": 4349,
+   "title": "覆面系",
+   "img": "https://image.gcores.com/2790f42f7ffc0cb2df3c49ccedf8f08a-568-339.png"
+  },
+  {
+   "startTime": 4427,
+   "title": "牌皇",
+   "img": "https://image.gcores.com/b957dc0e0d54297d698c71f6559c8819-1022-672.png"
+  },
+  {
+   "startTime": 4486,
+   "title": "哨兵",
+   "img": "https://image.gcores.com/faa7fa8f267dae14c813f58a806c4ede-422-563.png"
+  },
+  {
+   "startTime": 4543,
+   "title": "核电波节目",
+   "img": "https://image.gcores.com/db5e6490983a01fdd3ba37b028338344-1600-900.jpg",
+   "url": "https://www.bilibili.com/video/BV1rvStzdEyR/?spm_id_from=333.337.search-card.all.click&vd_source=10f70a0b56af366d650f24a25b6a989f"
+  },
+  {
+   "startTime": 4563,
+   "title": "每期必听"
+  },
+  {
+   "startTime": 4631,
+   "title": "闲聊时间"
+  },
+  {
+   "startTime": 4728,
+   "title": "别骂错人"
+  },
+  {
+   "startTime": 4807,
+   "title": "AI改变生活",
+   "img": "https://image.gcores.com/a6e5c5991c6b3e7774417a92fbdc423b-765-710.png"
+  },
+  {
+   "startTime": 4872,
+   "title": "录一辈子电台"
+  },
+  {
+   "startTime": 4885,
+   "title": "感谢收听",
+   "img": "https://image.gcores.com/250223ccf48171d5189f10e300dbebfa-400-400.jpg",
+   "url": "https://www.youtube.com/watch?v=o4_SCQsFPeU"
+  }
+ ]
+}
