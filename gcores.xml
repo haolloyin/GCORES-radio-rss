@@ -5,8 +5,8 @@
 <link>https://www.gcores.com/radios?filter=gcores</link>
 <description>机核出品的播客节目，按发布时间降序排列，每集附时间轴与参与者。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 23:50:49 +0800</lastBuildDate>
-<pubDate>Sat, 26 Dec 2026 23:50:49 +0800</pubDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:19:31 +0800</lastBuildDate>
+<pubDate>Sun, 27 Dec 2026 04:19:31 +0800</pubDate>
 <generator>gcores-rss</generator>
 <ttl>30</ttl>
 <atom:link href="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/gcores.xml" rel="self" type="application/rss+xml"/>
@@ -19,12 +19,12 @@
 <itunes:image href="https://www.gcores.com/android-chrome-256x256.png"/>
 <image><url>https://www.gcores.com/android-chrome-256x256.png</url><title>机核 GCORES · 机核出品</title><link>https://www.gcores.com/radios?filter=gcores</link></image>
 <item>
-<title>稳中向好，核周报 12.26 | Gadio News</title>
+<title>最后一期，核周报 12.26 | Gadio News</title>
 <link>https://www.gcores.com/radios/223718</link>
 <guid isPermaLink="false">gcores-radio-223718</guid>
 <pubDate>Sat, 26 Dec 2026 23:00:00 +0800</pubDate>
-<description>本期核周报汇总游戏与影视要闻：《2026年中国游戏产业报告》发布，《命运：群星》宣布2027年2月停服，《空洞骑士：丝之歌》将推出第二弹免费DLC，Xbox与Skydance扩大合作，另有《塞尔达传说》真人电影预告及白金工作室项目暂停等消息。</description>
-<content:encoded><![CDATA[<p>本期核周报汇总游戏与影视要闻：《2026年中国游戏产业报告》发布，《命运：群星》宣布2027年2月停服，《空洞骑士：丝之歌》将推出第二弹免费DLC，Xbox与Skydance扩大合作，另有《塞尔达传说》真人电影预告及白金工作室项目暂停等消息。</p>
+<description>本期核周报汇总本周要闻：《2026年中国游戏产业报告》发布，《命运：群星》将于2027年2月22日停服，《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」官宣，Xbox与Skydance扩大合作，《塞尔达传说》真人电影首支预告公开，白金工作室Project G.G.开发暂停。</description>
+<content:encoded><![CDATA[<p>本期核周报汇总本周要闻：《2026年中国游戏产业报告》发布，《命运：群星》将于2027年2月22日停服，《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」官宣，Xbox与Skydance扩大合作，《塞尔达传说》真人电影首支预告公开，白金工作室Project G.G.开发暂停。</p>
 <p><a href="https://www.gcores.com/radios/223718">🔗 在机核查看本集原始页面</a></p>
 <p>本期参与：Ryoma、Nadya、萝萝又卜卜</p>
 <hr/>
@@ -104,7 +104,7 @@
 <itunes:author>机核 GCORES</itunes:author>
 <category>Gadio News</category>
 <itunes:keywords>Gadio News</itunes:keywords>
-<itunes:summary>本期核周报汇总游戏与影视要闻：《2026年中国游戏产业报告》发布，《命运：群星》宣布2027年2月停服，《空洞骑士：丝之歌》将推出第二弹免费DLC，Xbox与Skydance扩大合作，另有《塞尔达传说》真人电影预告及白金工作室项目暂停等消息。</itunes:summary>
+<itunes:summary>本期核周报汇总本周要闻：《2026年中国游戏产业报告》发布，《命运：群星》将于2027年2月22日停服，《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」官宣，Xbox与Skydance扩大合作，《塞尔达传说》真人电影首支预告公开，白金工作室Project G.G.开发暂停。</itunes:summary>
 <itunes:duration>1:22:20</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 <itunes:episodeType>full</itunes:episodeType>

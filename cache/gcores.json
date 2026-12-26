@@ -3,7 +3,7 @@
   "223718": {
    "id": "223718",
    "guid": "gcores-radio-223718",
-   "title": "稳中向好，核周报 12.26",
+   "title": "最后一期，核周报 12.26",
    "category_raw": "Gadio News",
    "category": "Gadio News",
    "published_at": "2026-12-26T23:00:00+08:00",
@@ -11,7 +11,7 @@
    "audio": "https://alioss.gcores.com/uploads/audio/4a390c3a-a5f2-46a3-ba3f-dccbf1fdf6f4.mp3",
    "page_url": "https://www.gcores.com/radios/223718",
    "image": "https://image.gcores.com/34fa26a2b193c08b6608cc7c3f632eac-1600-900.png",
-   "summary": "本期核周报汇总游戏与影视要闻：《2026年中国游戏产业报告》发布，《命运：群星》宣布2027年2月停服，《空洞骑士：丝之歌》将推出第二弹免费DLC，Xbox与Skydance扩大合作，另有《塞尔达传说》真人电影预告及白金工作室项目暂停等消息。",
+   "summary": "本期核周报汇总本周要闻：《2026年中国游戏产业报告》发布，《命运：群星》将于2027年2月22日停服，《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」官宣，Xbox与Skydance扩大合作，《塞尔达传说》真人电影首支预告公开，白金工作室Project G.G.开发暂停。",
    "content_html": "<p>本期时间轴制作：西楼</p>\n<p>本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。</p>",
    "participants": [
     "Ryoma",
@@ -483,8 +483,8 @@
      "img": "https://image.gcores.com/250223ccf48171d5189f10e300dbebfa-400-400.jpg"
     }
    ],
-   "tl_checked": 1,
    "length": 79042052,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/223718.json"
   },
   "224011": {
