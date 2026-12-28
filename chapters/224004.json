@@ -1,0 +1,401 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "《科隆在场》",
+   "img": "https://image.gcores.com/f2cba2053f7f662cdf211c6d91d3a9b9-1600-900.jpg",
+   "url": "https://www.bilibili.com/video/BV1cV27znEyA"
+  },
+  {
+   "startTime": 49,
+   "title": "开场音乐",
+   "img": "https://image.gcores.com/be6b3ad3ad1c3f55f1961e06aeaf1246-1425-1425.jpg",
+   "url": "https://music.163.com/#/song?id=17260001"
+  },
+  {
+   "startTime": 95,
+   "title": "Gadio Pro"
+  },
+  {
+   "startTime": 125,
+   "title": "《New Frontier》",
+   "img": "https://image.gcores.com/f60e8f439eb35107eff1fa909c8c9af8-1425-1425.jpg",
+   "url": "https://music.163.com/#/song?id=17260001"
+  },
+  {
+   "startTime": 184,
+   "title": "后院科幻",
+   "img": "https://image.gcores.com/b84675efce5a42346a1cda698b562283-738-414.jpg"
+  },
+  {
+   "startTime": 226,
+   "title": "美式科幻",
+   "img": "https://image.gcores.com/bd7eb50a22a91db107b50583ee5ca52b-678-452.jpg"
+  },
+  {
+   "startTime": 352,
+   "title": "核心支点",
+   "img": "https://image.gcores.com/1d0c87539ae66e86f420f06799f9e28c-1920-1920.jpg"
+  },
+  {
+   "startTime": 447,
+   "title": "粗劣感",
+   "img": "https://image.gcores.com/bfeb217c931fab04634bea1d9dc3af4f-427-719.jpg"
+  },
+  {
+   "startTime": 509,
+   "title": "代表游戏",
+   "img": "https://image.gcores.com/b7702810da75448d113737a441f01bfa-1920-1080.jpg"
+  },
+  {
+   "startTime": 565,
+   "title": "中间态",
+   "img": "https://image.gcores.com/49efa8b93ec9b261c37164e2fecaaee9-597-335.jpg"
+  },
+  {
+   "startTime": 647,
+   "title": "分支",
+   "img": "https://image.gcores.com/4c4044a80ae22dab3ad22a7a51d4a838-507-415.png"
+  },
+  {
+   "startTime": 703,
+   "title": "《Cataclysm》",
+   "img": "https://image.gcores.com/09de7438ce5a4ed500252f031e9d5aea-3456-2168.png"
+  },
+  {
+   "startTime": 788,
+   "title": "《CDDA》",
+   "img": "https://image.gcores.com/023ffadb6921073043d6ec6b7f44535d-572-349.jpg"
+  },
+  {
+   "startTime": 812,
+   "title": "拟真主义",
+   "img": "https://image.gcores.com/46c6dbb79e14840069c811aecdf2dbd4-1498-1067.jpg"
+  },
+  {
+   "startTime": 837,
+   "title": "《游戏帝国》",
+   "img": "https://image.gcores.com/4fd00c586598b7a591f324bc4f828a4d-1001-1001.jpg",
+   "url": "https://www.gcores.com/albums/364"
+  },
+  {
+   "startTime": 871,
+   "title": "极限深化",
+   "img": "https://image.gcores.com/8aa14c1928737a29f36018b8e1c6f24d-640-338.webp"
+  },
+  {
+   "startTime": 913,
+   "title": "新分支",
+   "img": "https://image.gcores.com/429b4b9058f88c01d42cadaf401dc69d-590-338.jpg"
+  },
+  {
+   "startTime": 998,
+   "title": "末日堡垒",
+   "img": "https://image.gcores.com/af98ef94106edcc8275a32d96f42ba26-384-216.jpg"
+  },
+  {
+   "startTime": 1106,
+   "title": "拟真模拟",
+   "img": "https://image.gcores.com/e889a5cd5b3cc1453457e7140aa7025a-2114-1289.webp"
+  },
+  {
+   "startTime": 1191,
+   "title": "制造系统",
+   "img": "https://image.gcores.com/c1ab6647d2334c8762688954e382817a-633-813.png"
+  },
+  {
+   "startTime": 1236,
+   "title": "技能等级",
+   "img": "https://image.gcores.com/1360a6a1a57c1909cb865e4c462f5bf7-639-747.png"
+  },
+  {
+   "startTime": 1395,
+   "title": "版本更新",
+   "img": "https://image.gcores.com/5c8b95231e2c59c9965b116f7f7a257b-332-602.jpg"
+  },
+  {
+   "startTime": 1557,
+   "title": "配方调整",
+   "img": "https://image.gcores.com/4994a6085e2f212802e740f7b5ba5c6b-256-256.png"
+  },
+  {
+   "startTime": 1693,
+   "title": "电池",
+   "img": "https://image.gcores.com/faca0bb5e7ec252552f52ad39edc10fa-682-449.png"
+  },
+  {
+   "startTime": 1751,
+   "title": "移除配方",
+   "img": "https://image.gcores.com/447e7d9d0fb65c4fd29e07e5cd10e46d-656-467.jpg"
+  },
+  {
+   "startTime": 1833,
+   "title": "技术官僚主义"
+  },
+  {
+   "startTime": 1929,
+   "title": "后院科幻底色",
+   "img": "https://image.gcores.com/0e3bd76fc1858074fc0a756240e976b6-678-452.jpg"
+  },
+  {
+   "startTime": 2007,
+   "title": "科技拼贴主义",
+   "img": "https://image.gcores.com/81bded9226164e8c0a1d6f5a7208f7e2-417-626.jpg"
+  },
+  {
+   "startTime": 2063,
+   "title": "熟悉空间的陌生化"
+  },
+  {
+   "startTime": 2145,
+   "title": "主观能动性",
+   "img": "https://image.gcores.com/251de650d7fac03d6e9ee9d67b2fe773-450-600.jpg"
+  },
+  {
+   "startTime": 2276,
+   "title": "《英灵神殿》",
+   "img": "https://image.gcores.com/26e0f678aa4ed45e89253b7ef1356744-550-309.jpg"
+  },
+  {
+   "startTime": 2313,
+   "title": "安全屋情结",
+   "img": "https://image.gcores.com/74815530779afa2ee59c74774b4790c7-525-505.jpg"
+  },
+  {
+   "startTime": 2390,
+   "title": "末世求生",
+   "img": "https://image.gcores.com/4a7a09f6f0c7cacf608689eb28e724e8-597-335.jpg"
+  },
+  {
+   "startTime": 2451,
+   "title": "后院发明家",
+   "img": "https://image.gcores.com/962e1ce383e01cd36f5988e818b0a9fb-480-368.gif"
+  },
+  {
+   "startTime": 2564,
+   "title": "防核地堡",
+   "img": "https://image.gcores.com/aebbcf65b4ff8249a719593219f2d5c9-442-452.jpg"
+  },
+  {
+   "startTime": 2575,
+   "title": "车库文化",
+   "img": "https://image.gcores.com/801a33c5699e7a614fe8490871a0a678-739-415.jpg"
+  },
+  {
+   "startTime": 2621,
+   "title": "爱迪生式科幻",
+   "img": "https://image.gcores.com/2e51229538ddf176424cd9235bb03e3f-374-534.jpg"
+  },
+  {
+   "startTime": 2655,
+   "title": "《瑞克与莫蒂》",
+   "img": "https://image.gcores.com/26e01c9b88e7cd86ffd97ed2933e83b8-365-547.jpg"
+  },
+  {
+   "startTime": 2664,
+   "title": "乡土怪奇",
+   "img": "https://image.gcores.com/d5d2e5510038d3e2138f3912540d6672-212-300.jpg"
+  },
+  {
+   "startTime": 2736,
+   "title": "克利福德·西马克",
+   "img": "https://image.gcores.com/82f6a0777a343a5b8a58b1bea07d0bb2-400-544.jpg"
+  },
+  {
+   "startTime": 2748,
+   "title": "郊区科幻",
+   "img": "https://image.gcores.com/3afa551930c9335dfbbdec9e4102b1c5-179-281.jpg"
+  },
+  {
+   "startTime": 2806,
+   "title": "《我把孩子缩小了》",
+   "img": "https://image.gcores.com/e16b89177370ee81707ca4de6d693312-640-360.webp"
+  },
+  {
+   "startTime": 2913,
+   "title": "棚屋朋克",
+   "img": "https://image.gcores.com/b9f2313faab4f547eaac011fd71d8bd9-364-549.jpg"
+  },
+  {
+   "startTime": 3056,
+   "title": "Man in a Shed",
+   "img": "https://image.gcores.com/891eced9a0ecdcfab5207292e2c5ae15-452-678.jpg"
+  },
+  {
+   "startTime": 3136,
+   "title": "《神秘博士》",
+   "img": "https://image.gcores.com/c47e3bc25dc9ccbdf2d4d59b48de52f7-622-493.jpg"
+  },
+  {
+   "startTime": 3187,
+   "title": "BBC电子音响工作坊",
+   "img": "https://image.gcores.com/525d0d0a9e85231f5dc132dc5d90354d-400-225.jpg"
+  },
+  {
+   "startTime": 3281,
+   "title": "科幻音效",
+   "img": "https://image.gcores.com/cc3784dc3d48929eb367e228dff8de83-1920-1080.jpg"
+  },
+  {
+   "startTime": 3410,
+   "title": "中国的后院科幻",
+   "img": "https://image.gcores.com/bc5b425ecc468e0c7707bb159ced35bb-300-225.jpg"
+  },
+  {
+   "startTime": 3524,
+   "title": "趣味性",
+   "img": "https://image.gcores.com/1edffb5ad89fc92c03def50d8dabe8c9-497-400.jpg"
+  },
+  {
+   "startTime": 3632,
+   "title": "积累共识",
+   "img": "https://image.gcores.com/b55f138f675473e6b187261ebdd8027b-1002-668.jpg"
+  },
+  {
+   "startTime": 3718,
+   "title": "题材匮乏",
+   "img": "https://image.gcores.com/1250f6914e685815543afccbbd9cee8b-530-350.jpg"
+  },
+  {
+   "startTime": 3825,
+   "title": "温榆河公园"
+  },
+  {
+   "startTime": 3890,
+   "title": "《完美的一天》",
+   "img": "https://image.gcores.com/58fbabc0088709b81fa04e7d07e219b7-460-215.jpg"
+  },
+  {
+   "startTime": 3922,
+   "title": "科幻类型",
+   "img": "https://image.gcores.com/f36422a9b8459bc2f89800d44d309a45-1200-630.webp"
+  },
+  {
+   "startTime": 3971,
+   "title": "《星际驿站》",
+   "img": "https://image.gcores.com/1295c6563b40e36afd6ee4cd5745806b-240-320.jpg"
+  },
+  {
+   "startTime": 4058,
+   "title": "米泽尔统计学",
+   "img": "https://image.gcores.com/01c9ff036a49700e44aba3a59064443a-250-368.jpg"
+  },
+  {
+   "startTime": 4073,
+   "title": "宇宙心理学",
+   "img": "https://image.gcores.com/c6922a06cc7691def13392389bc84c65-250-349.jpg"
+  },
+  {
+   "startTime": 4100,
+   "title": "香昧混合器"
+  },
+  {
+   "startTime": 4291,
+   "title": "《我把孩子缩小了》",
+   "img": "https://image.gcores.com/16e544dbf90b259fc5f7a79f9a2145f6-1074-574.jpg"
+  },
+  {
+   "startTime": 4405,
+   "title": "《超级无敌掌门狗》",
+   "img": "https://image.gcores.com/e965e3941fa0f45864f3699240213e06-794-597.jpg"
+  },
+  {
+   "startTime": 4485,
+   "title": "《回到未来》",
+   "img": "https://image.gcores.com/dc6baddd6856a586db988bac320b8133-1062-595.jpg"
+  },
+  {
+   "startTime": 4512,
+   "title": "《环形物语》",
+   "img": "https://image.gcores.com/de0a8a9539ada1faaeee8bd67a6c8140-1100-994.jpg"
+  },
+  {
+   "startTime": 4665,
+   "title": "《瑞克和莫蒂》",
+   "img": "https://image.gcores.com/8e0d432ec0a5ef4944306bd810d811c7-451-602.jpg"
+  },
+  {
+   "startTime": 4738,
+   "title": "《芬奇》",
+   "img": "https://image.gcores.com/118a2e151d526bd4e77c90ea507f622e-989-414.jpg"
+  },
+  {
+   "startTime": 4836,
+   "title": "别较真",
+   "img": "https://image.gcores.com/8e460edd8d89317b5c91bf72c6b35772-989-414.jpg"
+  },
+  {
+   "startTime": 4944,
+   "title": "《命运石之门》",
+   "img": "https://image.gcores.com/9f8f9b27b1f0ddb3d90e8b5ade310c26-1060-594.jpg"
+  },
+  {
+   "startTime": 4993,
+   "title": "《战衣》",
+   "img": "https://image.gcores.com/625e4a69b69d2f8296ccb34671ab287c-1074-515.jpg"
+  },
+  {
+   "startTime": 5020,
+   "title": "《路边野餐》",
+   "img": "https://image.gcores.com/9046d734d49ab988a2f93223a5c91ce3-360-450.jpg"
+  },
+  {
+   "startTime": 5050,
+   "title": "SOC游戏",
+   "img": "https://image.gcores.com/26b80a160f61be2a2c80c38ddbe305a0-1920-1080.jpg"
+  },
+  {
+   "startTime": 5111,
+   "title": "拟真生存游戏",
+   "img": "https://image.gcores.com/e8427894414a768cdf849fce0791c78c-2114-1289.webp"
+  },
+  {
+   "startTime": 5190,
+   "title": "游戏推荐"
+  },
+  {
+   "startTime": 5212,
+   "title": "《禁闭求生》",
+   "img": "https://image.gcores.com/2dc99c174812624b96c24665a17626c3-258-341.jpg"
+  },
+  {
+   "startTime": 5273,
+   "title": "《非生物因素》",
+   "img": "https://image.gcores.com/022f6e5290b3bd3ced33e76df14c2dec-286-215.jpg"
+  },
+  {
+   "startTime": 5314,
+   "title": "《掠食》",
+   "img": "https://image.gcores.com/11f7f6607efc434028040f65580501ba-345-425.jpg"
+  },
+  {
+   "startTime": 5416,
+   "title": "《超自然车旅》",
+   "img": "https://image.gcores.com/491f22e50c2f8db4f8683f97f0844d38-553-415.jpg"
+  },
+  {
+   "startTime": 5565,
+   "title": "亚型分类观",
+   "img": "https://image.gcores.com/67ee7f6080cd078fe17e985463c78803-450-600.jpg"
+  },
+  {
+   "startTime": 5682,
+   "title": "科幻文学"
+  },
+  {
+   "startTime": 5801,
+   "title": "偏好的集合"
+  },
+  {
+   "startTime": 5891,
+   "title": "催生灵感"
+  },
+  {
+   "startTime": 6062,
+   "title": "下期再见",
+   "img": "https://image.gcores.com/0c849163cb94c503ab157d104054fce9-1425-1425.jpg",
+   "url": "https://music.163.com/#/song?id=17260005"
+  }
+ ]
+}
