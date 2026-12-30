@@ -8,7 +8,7 @@
    "category": "游戏茶话会",
    "published_at": "2026-12-29T23:00:00+08:00",
    "duration": 13044,
-   "audio": "https://alioss.gcores.com/uploads/audio/3ba425ff-0797-45e8-986e-9892adc4d0e8.mp3",
+   "audio": "https://alioss.gcores.com/uploads/audio/7932372f-eecc-4168-8f1f-bf3d523ab9ca.mp3",
    "page_url": "https://www.gcores.com/radios/224005",
    "image": "https://image.gcores.com/c60b6f7290fef7e0ef538cbf3d10206a-1600-900.jpg",
    "summary": "机核编辑部在2026年末推出年度游戏节目，回顾这一年游戏大作交汇、令人兴奋又迷茫焦躁的时光，并送上编辑部真诚、激动又温暖的年度总结。",
@@ -390,7 +390,7 @@
     },
     {
      "at": 3129,
-     "title": "进度停在亚瑟生病前",
+     "title": "停在亚瑟生病前",
      "content": "把他留在了最美好的年华。",
      "href": "",
      "img": "https://image.gcores.com/4a44216fc34e19363eac7d904a6d1414-2048-1152.jpg"
@@ -449,7 +449,7 @@
      "title": "装备构筑有深度",
      "content": "角色天赋宛如满天繁星。",
      "href": "",
-     "img": "https://image.gcores.com/89170d0dbb7fc65f1edf4a869b947518-1275-746.png"
+     "img": "https://image.gcores.com/e605527278690b119dcffc76d704c09a-841-737.png"
     },
     {
      "at": 3901,
@@ -1164,7 +1164,7 @@
    "category": "Gadio Pro",
    "published_at": "2026-12-28T23:00:00+08:00",
    "duration": 6145,
-   "audio": "https://alioss.gcores.com/uploads/audio/b01a649a-b120-4354-8636-5a4a30a1d065.mp3",
+   "audio": "https://alioss.gcores.com/uploads/audio/6085e6f3-48ff-4005-b4a9-eac0313e2b82.mp3",
    "page_url": "https://www.gcores.com/radios/224004",
    "image": "https://image.gcores.com/b2385c8482a6173206e74394fce40536-1600-900.jpg",
    "summary": "节目从《大灾变：暗黑之日》的拟真争论谈起，梳理“后院科幻”这一亚型：用改锥、胶带和扳手在车库拯救世界，并借《瑞克和莫蒂》《禁闭求生》《辐射4》等作品，探讨其轻松幽默如何为当下游戏玩法注入活力。",
@@ -1737,8 +1737,8 @@
      "img": "https://image.gcores.com/0c849163cb94c503ab157d104054fce9-1425-1425.jpg"
     }
    ],
-   "length": 98327106,
    "tl_checked": 1,
+   "length": 98327106,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224004.json"
   },
   "223719": {

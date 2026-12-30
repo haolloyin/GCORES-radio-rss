@@ -5,8 +5,8 @@
 <link>https://www.gcores.com/radios?filter=gcores</link>
 <description>机核出品的播客节目，按发布时间降序排列，每集附时间轴与参与者。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:11:28 +0800</lastBuildDate>
-<pubDate>Wed, 30 Dec 2026 01:11:28 +0800</pubDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:47:32 +0800</lastBuildDate>
+<pubDate>Wed, 30 Dec 2026 17:47:32 +0800</pubDate>
 <generator>gcores-rss</generator>
 <ttl>30</ttl>
 <atom:link href="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/gcores.xml" rel="self" type="application/rss+xml"/>
@@ -86,7 +86,7 @@
 <li>49:18 房子能进了<br/>游戏比现实更丰富了。</li>
 <li>50:44 开局先苟住<br/>上一代重拳出击，这一代唯唯诺诺。</li>
 <li>51:29 开心的年度游戏<br/>归来还是大表哥。</li>
-<li>52:09 进度停在亚瑟生病前<br/>把他留在了最美好的年华。</li>
+<li>52:09 停在亚瑟生病前<br/>把他留在了最美好的年华。</li>
 <li>53:03 罗杰·克拉克<br/>1978年7月14日出生于美国新泽西州，爱尔兰裔美国影视、配音演员。他在The Game Awards上凭借扮演亚瑟·摩根获得最佳表演奖。</li>
 <li>54:16 生活常识<br/>帮助玩家学会生活。</li>
 <li>57:11 善恶系统不完善<br/>系统和角色塑造有冲突。</li>
@@ -205,7 +205,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://image.gcores.com/c60b6f7290fef7e0ef538cbf3d10206a-1600-900.jpg"/>
-<enclosure url="https://alioss.gcores.com/uploads/audio/3ba425ff-0797-45e8-986e-9892adc4d0e8.mp3" length="208708455" type="audio/mpeg"/>
+<enclosure url="https://alioss.gcores.com/uploads/audio/7932372f-eecc-4168-8f1f-bf3d523ab9ca.mp3" length="208708455" type="audio/mpeg"/>
 <podcast:chapters url="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224005.json" type="application/json+chapters"/>
 </item>
 <item>
@@ -313,7 +313,7 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://image.gcores.com/b2385c8482a6173206e74394fce40536-1600-900.jpg"/>
-<enclosure url="https://alioss.gcores.com/uploads/audio/b01a649a-b120-4354-8636-5a4a30a1d065.mp3" length="98327106" type="audio/mpeg"/>
+<enclosure url="https://alioss.gcores.com/uploads/audio/6085e6f3-48ff-4005-b4a9-eac0313e2b82.mp3" length="98327106" type="audio/mpeg"/>
 <podcast:chapters url="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224004.json" type="application/json+chapters"/>
 </item>
 <item>
