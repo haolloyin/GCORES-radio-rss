@@ -1,5 +1,28 @@
 {
  "items": {
+  "224265": {
+   "id": "224265",
+   "guid": "gcores-radio-224265",
+   "title": "2027年了是谁还在玩黑夜君临 再荐茶社47",
+   "category_raw": "再荐茶社",
+   "category": "再荐茶社",
+   "published_at": "2026-12-31T17:23:46+08:00",
+   "duration": 5760,
+   "audio": "https://alioss.gcores.com/uploads/audio/a0d3b290-a382-4546-898a-48dfe3116a11.mp3",
+   "page_url": "https://www.gcores.com/radios/224265",
+   "image": "https://image.gcores.com/1a6c585c21a31b5f572cf9b143122ff5-661-662.jpg",
+   "summary": "《再荐茶社》第47期节目，先聊TGA颁奖结果与近期新闻，随后依次介绍《monomoon 幻月迷踪》《银松镇》《The Thief, the Witch, the Toad, and the Mushroom.》《艾尔登法环 黑夜君临》和《梅尔沃放置2：符文世界之旅》等游戏。",
+   "content_html": "<p>🐧👉《再荐茶社》更新通知QQ群：1055561149</p>\n<p>感谢大家一直以来的赞赏、订阅和支持，欢迎朋友们在评论中和我们一起分享游戏体验！</p>\n<p>BGM: 《monomoon 幻月迷踪》 OST Gentle Wind</p>\n<p>-----------------</p>\n<p>01:16 近期新闻雏选</p>\n<p>TGA颁奖结果以及各种饼</p>\n<p>27:37 monomoon幻月迷踪</p>\n<p>38:02 银松镇</p>\n<p>51:28 The Thief, the Witch, the Toad, and the Mushroom.</p>\n<p>1:04:16 艾尔登法环 黑夜君临 - 基米包</p>\n<p>1:16:18 梅尔沃放置2：符文世界之旅</p>",
+   "participants": [
+    "NoSleepLee",
+    "雏雏"
+   ],
+   "media_id": "23784",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 92164298,
+   "chapters_url": ""
+  },
   "224246": {
    "id": "224246",
    "guid": "gcores-radio-224246",
@@ -18,8 +41,8 @@
    ],
    "media_id": "23779",
    "timelines": [],
-   "tl_checked": 1,
    "length": 48424479,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "224191": {
@@ -410,19 +433,19 @@
    "category": "再荐茶社",
    "published_at": "2026-12-13T14:31:32+08:00",
    "duration": 6437,
-   "audio": "https://teatalk.nosleeplee.me/media/audio/6b1e3a4d8b841ef58e623fcb.m4a",
+   "audio": "https://alioss.gcores.com/uploads/audio/2287941c-1025-43ed-966c-6d5bba9beb7f.mp3",
    "page_url": "https://www.gcores.com/radios/224167",
    "image": "https://image.gcores.com/945b32aeb49582f24903dd861e6009ea-1440-1440.png",
-   "summary": "《再荐茶社》第46期从《塞尔达传说：时之笛》谈起，聊到对宫崎英高作品的看法，并穿插近期新闻、新游推荐，以及《Queen's Domain》《MONOMOON：幻月迷踪》和《炉石传说》酒馆战棋等内容。",
+   "summary": "《再荐茶社》第46期从《塞尔达传说：时之笛》谈起，聊到对宫崎英高作品的看法，并穿插Steam新品节、Team Cherry发布会等新闻，以及《点点岛》《浣熊模拟器》等新游和《炉石传说》酒馆战棋。",
    "content_html": "<p>🐧👉《再荐茶社》更新通知QQ群：1055561149<br/>感谢大家一直以来的赞赏、订阅和支持，欢迎朋友们在评论中和我们一起分享游戏体验！<br/>BGM: “烟花落尽处，正式起点”｜Pop x Guitar x Bixby x Summer Type Beat ｜prod by<br/>_24t<br/>- - - - - - - - - - - - -<br/>01:52 近期新闻雏选<br/>* Steam取消2月新品节<br/>* steam名座堂，10款佳作你pick谁<br/>* Team cherry发布会三款新游戏<br/>29:26 近期新游李选<br/>* Clicky Islands / 点点岛<br/>* 哞琪牛奶屋<br/>* Am I Nima<br/>* Hela：鼠鼠奇旅<br/>* 浣熊模拟器<br/>* 磕磕绊绊圆舞曲<br/>42:08 拾光修复<br/>48:28 塞尔达传说：时之笛<br/>1:00:12 Queen&#x27;s Domain<br/>1:16:15 MONOMOON：幻月迷踪<br/>1:37:42 炉石传说 酒馆战棋</p>",
    "participants": [
     "NoSleepLee",
     "雏雏"
    ],
-   "media_id": "23758",
+   "media_id": "23782",
    "timelines": [],
-   "length": 104112480,
    "tl_checked": 1,
+   "length": 103002398,
    "chapters_url": ""
   },
   "223451": {
@@ -990,7 +1013,7 @@
    "category": "再荐茶社",
    "published_at": "2026-11-21T11:38:09+08:00",
    "duration": 7894,
-   "audio": "https://teatalk.nosleeplee.me/media/audio/6b0110e477e5b18a3330831b.m4a",
+   "audio": "https://alioss.gcores.com/uploads/audio/e0b6ede5-623d-4d41-96dc-22dc5dbbf191.mp3",
    "page_url": "https://www.gcores.com/radios/222682",
    "image": "https://image.gcores.com/7756fc3ee33f1875a80c793425e3682c-1177-662.jpg",
    "summary": "本期《再荐茶社》盘点金摇杆获奖、BIG WALK因AI被IGF拒评等新闻，介绍《渊舟蚀影》等多款新游，并聊《Queen's Domain》《影之刃零》《塞尔达传说：时之笛》与《深空当铺》。",
@@ -999,10 +1022,10 @@
     "雏雏",
     "NoSleepLee"
    ],
-   "media_id": "23422",
+   "media_id": "23783",
    "timelines": [],
-   "length": 127667766,
    "tl_checked": 1,
+   "length": 126306548,
    "chapters_url": ""
   },
   "222623": {
@@ -2196,28 +2219,6 @@
    "media_id": "23181",
    "timelines": [],
    "length": 74261411,
-   "tl_checked": 1,
-   "chapters_url": ""
-  },
-  "221421": {
-   "id": "221421",
-   "guid": "gcores-radio-221421",
-   "title": "《鬼武者》中年男性觉醒的热血剑戟爽片",
-   "category_raw": "超级游文化",
-   "category": "超级游文化",
-   "published_at": "2026-10-24T06:00:00+08:00",
-   "duration": 10014,
-   "audio": "https://jt.ximalaya.com//GKwRIDoOsQEPBNTqjgTt3j57.m4a?channel=rss&album_id=26799004&track_id=1027001034&uid=464525081&jt=https://podcast.xmcdn.com/storages/a599-audiofreehighqps/E6/20/GKwRIDoOsQEPBNTqjgTt3j57.m4a",
-   "page_url": "https://www.gcores.com/radios/221421",
-   "image": "https://image.gcores.com/31c3ed77-bff6-48cd-91f0-4f006b92e70d-1024-1024.jpeg",
-   "summary": "机核主播蛋挞、金花、小朱与野人聊《鬼武者》最新作，蛋挞称玩得很爽；节目除新作外还简单梳理历代作品，并补充新鬼武者队友天海即前作主人公明智左马介。",
-   "content_html": "<p>主播：蛋挞、金花、小朱、野人<br/><br/>《鬼武者》最新作，给蛋挞打爽了，这期不只是讲最新作，也把历代作品做了简单梳理。</p>\n<p>据蛋老师说，录的时候聊得有点兴奋少说了一个信息，在这里补上。</p>\n<p>蛋挞：“补充：新鬼武者队友天海为前作主人公明智左马介”<br/><br/>后期：蛋挞<br/><br/>你的点赞、评论、转发和订阅对超游很重要，在此再次谢谢大家的支持了！</p>",
-   "participants": [
-    "超级游文化"
-   ],
-   "media_id": "23173",
-   "timelines": [],
-   "length": 81062542,
    "tl_checked": 1,
    "chapters_url": ""
   }
