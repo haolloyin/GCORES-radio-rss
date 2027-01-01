@@ -1,0 +1,391 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "欢迎收听"
+  },
+  {
+   "startTime": 44,
+   "title": "康复新液"
+  },
+  {
+   "startTime": 66,
+   "title": "《哈利·波特》电视剧",
+   "img": "https://image.gcores.com/334a3d7f7eff18755da10643f9a6db35-495-619.jpg"
+  },
+  {
+   "startTime": 79,
+   "title": "剧透预警",
+   "img": "https://image.gcores.com/033bb8fafcbe1656004bf12ec9bbf8d2-612-365.jpg"
+  },
+  {
+   "startTime": 109,
+   "title": "时间转换器",
+   "img": "https://image.gcores.com/cd499898182656351ca58544ce901ad1-245-125.webp"
+  },
+  {
+   "startTime": 218,
+   "title": "上映年代"
+  },
+  {
+   "startTime": 232,
+   "title": "对角巷",
+   "img": "https://image.gcores.com/2346bc1bfa2e747a1f04c0a08dd058c4-1273-579.png"
+  },
+  {
+   "startTime": 262,
+   "title": "电影版《哈利·波特》的对角巷",
+   "img": "https://image.gcores.com/ed864fe6f6fce75ed63b1fcb8ae7412c-1800-1248.png"
+  },
+  {
+   "startTime": 333,
+   "title": "破釜酒吧",
+   "img": "https://image.gcores.com/1a2adb54bd9f7aeea04024c1ced1f51a-1816-816.jpg"
+  },
+  {
+   "startTime": 391,
+   "title": "哈利·波特的选角",
+   "img": "https://image.gcores.com/b925b95599c0da37ae3acb0ad9daa140-900-1200.jpg"
+  },
+  {
+   "startTime": 408,
+   "title": "电影版的哈利",
+   "img": "https://image.gcores.com/fa8aace7346bf7dae7463a0f77ce47d7-450-306.jpg"
+  },
+  {
+   "startTime": 417,
+   "title": "电影版的赫敏",
+   "img": "https://image.gcores.com/bfe48576f2e748e3b1ff8aef3fe201e4-1918-796.jpg"
+  },
+  {
+   "startTime": 462,
+   "title": "电影版的罗恩",
+   "img": "https://image.gcores.com/5e4f7a36fc9a1fd1620a815a6f934995-1024-575.jpg"
+  },
+  {
+   "startTime": 503,
+   "title": "剧版赫敏",
+   "img": "https://image.gcores.com/b782f57afc4c7ee3d9a4c366eb4193be-1024-577.jpg"
+  },
+  {
+   "startTime": 581,
+   "title": "德思礼家",
+   "img": "https://image.gcores.com/31768a5f3bb98adccd6b7cd7c793dd6f-1024-466.jpg"
+  },
+  {
+   "startTime": 652,
+   "title": "复杂的情感",
+   "img": "https://image.gcores.com/b361e1a6a6465ba4c3ed9d6e5a1ed5b8-1024-615.jpg"
+  },
+  {
+   "startTime": 727,
+   "title": "调整状态",
+   "img": "https://image.gcores.com/237563afda960c9c6d27d7e3d3e0c881-1920-874.jpg"
+  },
+  {
+   "startTime": 782,
+   "title": "争取",
+   "img": "https://image.gcores.com/4fec2a63eb94281230bf74fe7702475e-1920-874.jpg"
+  },
+  {
+   "startTime": 847,
+   "title": "达力·德思礼",
+   "img": "https://image.gcores.com/d3cc815035a0c1eeecf9d41485ba43bb-1920-874.jpg"
+  },
+  {
+   "startTime": 890,
+   "title": "背包",
+   "img": "https://image.gcores.com/dfa83fa493b350f3116b5257f817c51a-1920-874.jpg"
+  },
+  {
+   "startTime": 925,
+   "title": "拼对了",
+   "img": "https://image.gcores.com/3966c6556fe7ebc9c8c67bd938fd2121-1920-874.jpg"
+  },
+  {
+   "startTime": 1024,
+   "title": "小表情",
+   "img": "https://image.gcores.com/74fd7df17c54ae2c970f1c5cb263b9e7-1920-874.jpg"
+  },
+  {
+   "startTime": 1045,
+   "title": "剧版纳威",
+   "img": "https://image.gcores.com/90a7b3f0b317eb46d1fc08f3c87a4958-1920-874.jpg"
+  },
+  {
+   "startTime": 1069,
+   "title": "采访",
+   "img": "https://image.gcores.com/451271c60b1ae86c98697caf56369b36-2048-1110.jpg"
+  },
+  {
+   "startTime": 1094,
+   "title": "繁体翻译",
+   "img": "https://image.gcores.com/4357d24216fbd34eaa90d51427cdbad1-1500-843.webp"
+  },
+  {
+   "startTime": 1131,
+   "title": "剧版金妮",
+   "img": "https://image.gcores.com/a78166f5552befa583e8d12e260c4211-1920-874.jpg"
+  },
+  {
+   "startTime": 1148,
+   "title": "邦妮·希尔",
+   "img": "https://image.gcores.com/a904243eb078755d7e14f109c9c989ff-1200-675.webp"
+  },
+  {
+   "startTime": 1157,
+   "title": "剧版马尔福",
+   "img": "https://image.gcores.com/1b1d58b80f106bf807b0b7d32b9742f7-1920-874.jpg"
+  },
+  {
+   "startTime": 1398,
+   "title": "撞进去",
+   "img": "https://image.gcores.com/6e6f653926ce0d14d0da7b9df269342b-1920-874.jpg"
+  },
+  {
+   "startTime": 1433,
+   "title": "马尔福的鞋",
+   "img": "https://image.gcores.com/f9d227f73b579faf84b3f7c089038015-1920-874.jpg"
+  },
+  {
+   "startTime": 1450,
+   "title": "面善不少",
+   "img": "https://image.gcores.com/dd4dc022daf5d6db1597b511196d98de-1920-874.jpg"
+  },
+  {
+   "startTime": 1492,
+   "title": "剧版卢修斯·马尔福",
+   "img": "https://image.gcores.com/cadaf9dfb1067e6e94dd2fa7c7b981d3-1920-874.jpg"
+  },
+  {
+   "startTime": 1517,
+   "title": "影版卢修斯·马尔福",
+   "img": "https://image.gcores.com/5f8a70f9a75b4899ecc99b1230c40a5f-446-687.jpg"
+  },
+  {
+   "startTime": 1605,
+   "title": "洛克斯·普拉特",
+   "img": "https://image.gcores.com/a045b4d3332e173eac73ad916df52164-536-804.webp"
+  },
+  {
+   "startTime": 1665,
+   "title": "剧版斯内普",
+   "img": "https://image.gcores.com/0652cf73d73cc0c5c01b9ee3ea420113-1920-874.jpg"
+  },
+  {
+   "startTime": 1739,
+   "title": "剧版奎里纳斯·奇洛",
+   "img": "https://image.gcores.com/d6399ea4cdda97d7f15ed44fef8986f7-480-639.jpg"
+  },
+  {
+   "startTime": 1795,
+   "title": "甲亢哥",
+   "img": "https://image.gcores.com/d02c02cd611153424d374cbe0655d19e-365-547.jpg"
+  },
+  {
+   "startTime": 1892,
+   "title": "死忠粉",
+   "img": "https://image.gcores.com/7e5768b38131f70726dc768ef724d169-828-1253.webp"
+  },
+  {
+   "startTime": 2036,
+   "title": "怪怪的",
+   "img": "https://image.gcores.com/aa03dc181a0344074f731df66a7734e2-1920-874.jpg"
+  },
+  {
+   "startTime": 2092,
+   "title": "剧版乔治·韦斯莱和弗雷德·韦斯莱",
+   "img": "https://image.gcores.com/8e5e278780ab2219c90435abcedb09fd-1920-874.jpg"
+  },
+  {
+   "startTime": 2211,
+   "title": "剧版幽灵",
+   "img": "https://image.gcores.com/be24fe2fdc10f2e23d3f32706574fdd4-1920-874.jpg"
+  },
+  {
+   "startTime": 2296,
+   "title": "剧本银行工作人员",
+   "img": "https://image.gcores.com/c8f6df2be1ed502d44fd7935c52389e5-1920-874.jpg"
+  },
+  {
+   "startTime": 2333,
+   "title": "剧版珀西·韦斯莱",
+   "img": "https://image.gcores.com/77db2ecf85e513a2f3ce67b6c1a96b48-1920-874.jpg"
+  },
+  {
+   "startTime": 2447,
+   "title": "多米尼克·麦克劳克林",
+   "img": "https://image.gcores.com/e0f9052117ace7effd1db21e44c30986-2000-1334.jpg"
+  },
+  {
+   "startTime": 2466,
+   "title": "约翰·利思戈",
+   "img": "https://image.gcores.com/dd4ba4284772eba51d849b3548231408-1920-874.jpg"
+  },
+  {
+   "startTime": 2527,
+   "title": "还真是",
+   "img": "https://image.gcores.com/42e2553513528f7faa3c8611ea0236f8-450-300.jpg"
+  },
+  {
+   "startTime": 2731,
+   "title": "《塞尔达传说》电影",
+   "img": "https://image.gcores.com/5fd3385ac4446c33c853f0b8878c1af7-1955-1112.webp"
+  },
+  {
+   "startTime": 2762,
+   "title": "选角",
+   "img": "https://image.gcores.com/5543a0d90e42adec9578b99aa574e668-1280-720.webp"
+  },
+  {
+   "startTime": 2771,
+   "title": "商人特里",
+   "img": "https://image.gcores.com/c247d23595cc1b39ce34cff58ad0c933-412-549.webp"
+  },
+  {
+   "startTime": 2841,
+   "title": "有点丑",
+   "img": "https://image.gcores.com/c0fb546f17bdf22cc858e754127a56a2-1759-992.jpg"
+  },
+  {
+   "startTime": 2941,
+   "title": "萨姆·尼尔",
+   "img": "https://image.gcores.com/071a039d993a4402d167633b46e51193-412-549.webp"
+  },
+  {
+   "startTime": 3033,
+   "title": "《超级马力欧银河大电影》",
+   "img": "https://image.gcores.com/4e5d2a8bd568b7d2266823bfac501348-536-849.webp"
+  },
+  {
+   "startTime": 3098,
+   "title": "《指环王：猎捕咕噜》",
+   "img": "https://image.gcores.com/33686dfdcab18ffcc150813850ca653d-536-804.webp"
+  },
+  {
+   "startTime": 3177,
+   "title": "《指环王：猎捕咕噜》的塞壬",
+   "img": "https://image.gcores.com/0440170847cb0c6438cd21eae577d04b-1365-2048.jpg"
+  },
+  {
+   "startTime": 3195,
+   "title": "《进击的巨人》美版电影"
+  },
+  {
+   "startTime": 3205,
+   "title": "《进击的巨人》日版电影",
+   "img": "https://image.gcores.com/d3d330b2a7fd9b3cb804d20893c3cb65-707-1000.jpg"
+  },
+  {
+   "startTime": 3253,
+   "title": "《海贼王》真人版",
+   "img": "https://image.gcores.com/e3ac0f05f0eb92c37d09a6dfefe62a0a-718-1024.jpg"
+  },
+  {
+   "startTime": 3294,
+   "title": "《幽游白书》网飞版",
+   "img": "https://image.gcores.com/c876df2919920b3670a0d09a2b01ff6d-1383-2048.jpg"
+  },
+  {
+   "startTime": 3385,
+   "title": "《辐射》美剧",
+   "img": "https://image.gcores.com/acec118b789bf69ef5ae40f61622f1b2-1944-2880.jpg"
+  },
+  {
+   "startTime": 3450,
+   "title": "《攻壳机动队 THE GHOST IN THE SHELL》",
+   "img": "https://image.gcores.com/e2f4b1a4e5f65d61b93460786dfc94c9-536-758.webp"
+  },
+  {
+   "startTime": 3482,
+   "title": "《新古墓丽影2》",
+   "img": "https://image.gcores.com/532a73c70b77029c4f83eb00138308b3-1280-720.jpg"
+  },
+  {
+   "startTime": 3507,
+   "title": "《艾尔登法环》电影",
+   "img": "https://image.gcores.com/96f5a3b20b8074600d4ffd9ac4bf7fd1-1600-901.webp"
+  },
+  {
+   "startTime": 3525,
+   "title": "《林冲：风雪山神庙》",
+   "img": "https://image.gcores.com/d985fd024fb6b66605e5b233c1b3286d-536-880.webp"
+  },
+  {
+   "startTime": 3532,
+   "title": "《三国第一部：争洛阳》",
+   "img": "https://image.gcores.com/f03e090a933ba1d14d227852e738677b-400-648.png"
+  },
+  {
+   "startTime": 3732,
+   "title": "被发现了",
+   "img": "https://image.gcores.com/0c25d992c1e146d70aafe63a1b4b45df-1920-874.jpg"
+  },
+  {
+   "startTime": 3829,
+   "title": "《青春共体》",
+   "img": "https://image.gcores.com/7752b92bc49b2b5ff78d6749d53827b8-400-500.webp"
+  },
+  {
+   "startTime": 4031,
+   "title": "Confide In Me",
+   "url": "https://c6.y.qq.com/base/fcgi-bin/u?__=Bjvd4UhKqlK3"
+  },
+  {
+   "startTime": 4061,
+   "title": "Crying in the Chapel",
+   "url": "https://c6.y.qq.com/base/fcgi-bin/u?__=agknz4HNUJRH"
+  },
+  {
+   "startTime": 4243,
+   "title": "《克里夫·布斯的惊险再冒险》",
+   "img": "https://image.gcores.com/69db437182812b9ea7e7a5988acf2e58-536-794.webp"
+  },
+  {
+   "startTime": 4347,
+   "title": "《杀手》",
+   "img": "https://image.gcores.com/af97991342cfa358f31523f5af4fd485-536-794.webp"
+  },
+  {
+   "startTime": 4427,
+   "title": "剧情创作",
+   "img": "https://image.gcores.com/8ee24c3e5226a4f3b719c4b87b3e002c-536-794.webp"
+  },
+  {
+   "startTime": 4523,
+   "title": "《子弹列车》",
+   "img": "https://image.gcores.com/e4343843426f8c70d73017fb12228f5c-536-720.webp"
+  },
+  {
+   "startTime": 4647,
+   "title": "《耳中的世界：音乐在文化中的诞生》",
+   "img": "https://image.gcores.com/c81298a09da02c27397ff7f820f2a763-350-350.webp"
+  },
+  {
+   "startTime": 4693,
+   "title": "拉蒙·安德烈斯",
+   "img": "https://image.gcores.com/3aadc5413343bf2e3f153cc45ee91cb0-800-915.jpg"
+  },
+  {
+   "startTime": 4728,
+   "title": "玩的核",
+   "img": "https://image.gcores.com/1af71738eb3fa71dc584389db95ccd16-1128-634.jpg",
+   "url": "https://www.bilibili.com/video/BV1EwUgzaEhi"
+  },
+  {
+   "startTime": 4792,
+   "title": "《太阳的葬礼》",
+   "img": "https://image.gcores.com/beacf9bb8d2fb395bffeb13776cab1fb-474-242.jpg"
+  },
+  {
+   "startTime": 4923,
+   "title": "游戏玩法",
+   "img": "https://image.gcores.com/2d1728345064647543a5d33eb57b2417-1280-720.png"
+  },
+  {
+   "startTime": 5199,
+   "title": "感谢收听"
+  }
+ ]
+}

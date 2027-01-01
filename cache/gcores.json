@@ -1,5 +1,577 @@
 {
  "items": {
+  "224007": {
+   "id": "224007",
+   "guid": "gcores-radio-224007",
+   "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
+   "category_raw": "核市奇谭",
+   "category": "核市奇谭",
+   "published_at": "2027-01-01T23:00:00+08:00",
+   "duration": 5235,
+   "audio": "https://alioss.gcores.com/uploads/audio/840d6284-38f4-4a75-8d0c-4c5840309a9c.mp3",
+   "page_url": "https://www.gcores.com/radios/224007",
+   "image": "https://image.gcores.com/f62900ec51673e7e7ccf737941a5fa38-1600-900.jpg",
+   "summary": "本期节目聊《哈利·波特》新剧前两集的观后感（含剧透），并分享各自印象深刻的改编作品，最后推荐了近期观看的其他作品。",
+   "content_html": "<p>本期时间轴制作：老斧子</p>\n<p>本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！</p>",
+   "participants": [
+    "annann",
+    "困鼠",
+    "搞搞就是hustle的意思",
+    "说书人Jerry"
+   ],
+   "media_id": "23789",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "欢迎收听",
+     "content": "欢迎收听本期核市奇谭！",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 44,
+     "title": "康复新液",
+     "content": "康复新液是一种通利血脉、养阴生肌类中成药，常见剂型为淡棕色液体。核心活性成分为美洲大蠊干燥虫体提取物。该药内服可通利血脉、养阴生肌，外用可促进创面愈合，用于消化系统疾病、皮肤损伤及口腔疾病等。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 66,
+     "title": "《哈利·波特》电视剧",
+     "content": "《哈利·波特》是一部2026年英美合拍奇幻电视剧，由HBO开发，改编自J.K.罗琳的同名小说系列。该剧由华纳兄弟电视公司、Brontë Film and TV和盛日影业联合制作，多米尼克·麦克劳克林、阿拉斯泰尔·斯托特、阿拉贝拉·斯坦顿、约翰·利思戈、珍妮·麦克蒂尔、帕帕·厄希度及尼克·弗罗斯特主演。",
+     "href": "",
+     "img": "https://image.gcores.com/334a3d7f7eff18755da10643f9a6db35-495-619.jpg"
+    },
+    {
+     "at": 79,
+     "title": "剧透预警",
+     "content": "前方约40分钟篇幅涉及美剧《哈利·波特与魔法石》剧透，介意的朋友请跳转时间轴至45:31《塞尔达传说》电影。",
+     "href": "",
+     "img": "https://image.gcores.com/033bb8fafcbe1656004bf12ec9bbf8d2-612-365.jpg"
+    },
+    {
+     "at": 109,
+     "title": "时间转换器",
+     "content": "首次出现于《哈利·波特与阿兹卡班囚徒》，是一种用来进行时光旅行的设备，看上去像是挂在金色项链上的沙漏。转动沙漏的次数，即代表着时间回溯的小时数。\n赫敏·格兰杰在三年级时从麦格教授那里得到了一个时间转换器，可以用来逆转时间以学习更多课程。",
+     "href": "",
+     "img": "https://image.gcores.com/cd499898182656351ca58544ce901ad1-245-125.webp"
+    },
+    {
+     "at": 218,
+     "title": "上映年代",
+     "content": "哈利·波特系列电影以及魔戒电影三部曲的首部作品都上映于2001年。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 232,
+     "title": "对角巷",
+     "content": "一条由鹅卵石铺砌的小巷，它位于英格兰的伦敦，藏在一个名字叫破釜酒吧的酒馆后面。小巷里有餐馆、商店、银行和其他各种小店铺，霍格沃茨必备用品单上的所有东西都能够在这里买到。对角巷与麻瓜世界是分隔开的，这里面积很大，差不多就是伦敦魔法世界的中心。",
+     "href": "",
+     "img": "https://image.gcores.com/2346bc1bfa2e747a1f04c0a08dd058c4-1273-579.png"
+    },
+    {
+     "at": 262,
+     "title": "电影版《哈利·波特》的对角巷",
+     "content": "十分应圣诞节的景。",
+     "href": "",
+     "img": "https://image.gcores.com/ed864fe6f6fce75ed63b1fcb8ae7412c-1800-1248.png"
+    },
+    {
+     "at": 333,
+     "title": "破釜酒吧",
+     "content": "压抑了半集的情绪终于得到了释放。",
+     "href": "",
+     "img": "https://image.gcores.com/1a2adb54bd9f7aeea04024c1ced1f51a-1816-816.jpg"
+    },
+    {
+     "at": 391,
+     "title": "哈利·波特的选角",
+     "content": "电视剧版本的哈利·波特由多米尼克·麦克劳克林饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/b925b95599c0da37ae3acb0ad9daa140-900-1200.jpg"
+    },
+    {
+     "at": 408,
+     "title": "电影版的哈利",
+     "content": "电影版的哈利·波特由丹尼尔·丹尼尔·雷德克里夫饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/fa8aace7346bf7dae7463a0f77ce47d7-450-306.jpg"
+    },
+    {
+     "at": 417,
+     "title": "电影版的赫敏",
+     "content": "电影版的赫敏由爱玛·华森饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/bfe48576f2e748e3b1ff8aef3fe201e4-1918-796.jpg"
+    },
+    {
+     "at": 462,
+     "title": "电影版的罗恩",
+     "content": "电影版的罗恩由鲁拔·格连特饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/5e4f7a36fc9a1fd1620a815a6f934995-1024-575.jpg"
+    },
+    {
+     "at": 503,
+     "title": "剧版赫敏",
+     "content": "剧版赫敏由阿拉贝拉·斯坦顿饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/b782f57afc4c7ee3d9a4c366eb4193be-1024-577.jpg"
+    },
+    {
+     "at": 581,
+     "title": "德思礼家",
+     "content": "麻瓜家庭，哈利·波特唯一已知的近亲。佩妮·德思礼（原姓伊万斯）是哈利母亲莉莉·波特（原姓伊万斯）的姐姐，但在嫁给弗农·德思礼之后随了夫姓。有一个叫做达力的儿子。",
+     "href": "",
+     "img": "https://image.gcores.com/31768a5f3bb98adccd6b7cd7c793dd6f-1024-466.jpg"
+    },
+    {
+     "at": 652,
+     "title": "复杂的情感",
+     "content": "害怕，憎恶，嫉妒和亲情。",
+     "href": "",
+     "img": "https://image.gcores.com/b361e1a6a6465ba4c3ed9d6e5a1ed5b8-1024-615.jpg"
+    },
+    {
+     "at": 727,
+     "title": "调整状态",
+     "content": "调整状态，准备应对来自表哥达力的霸凌。",
+     "href": "",
+     "img": "https://image.gcores.com/237563afda960c9c6d27d7e3d3e0c881-1920-874.jpg"
+    },
+    {
+     "at": 782,
+     "title": "争取",
+     "content": "借着姨夫的身体奋力拿到的信。",
+     "href": "",
+     "img": "https://image.gcores.com/4fec2a63eb94281230bf74fe7702475e-1920-874.jpg"
+    },
+    {
+     "at": 847,
+     "title": "达力·德思礼",
+     "content": "达力·德思礼是弗农·德思礼和佩妮·德思礼的儿子，是哈利的表哥。他身材很胖，脾气很暴躁，常常对父母发脾气，任何的不顺心都不可以发生。\n在剧版《哈利波特》中由阿莫斯·基特森饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/d3cc815035a0c1eeecf9d41485ba43bb-1920-874.jpg"
+    },
+    {
+     "at": 890,
+     "title": "背包",
+     "content": "哈利的背包，都是达力用剩下的。",
+     "href": "",
+     "img": "https://image.gcores.com/dfa83fa493b350f3116b5257f817c51a-1920-874.jpg"
+    },
+    {
+     "at": 925,
+     "title": "拼对了",
+     "content": "这回拼对了。",
+     "href": "",
+     "img": "https://image.gcores.com/3966c6556fe7ebc9c8c67bd938fd2121-1920-874.jpg"
+    },
+    {
+     "at": 1024,
+     "title": "小表情",
+     "content": "太可爱了！",
+     "href": "",
+     "img": "https://image.gcores.com/74fd7df17c54ae2c970f1c5cb263b9e7-1920-874.jpg"
+    },
+    {
+     "at": 1045,
+     "title": "剧版纳威",
+     "content": "剧版纳威由罗里·威尔莫特饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/90a7b3f0b317eb46d1fc08f3c87a4958-1920-874.jpg"
+    },
+    {
+     "at": 1069,
+     "title": "采访",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/451271c60b1ae86c98697caf56369b36-2048-1110.jpg"
+    },
+    {
+     "at": 1094,
+     "title": "繁体翻译",
+     "content": "哈利、妙丽（赫敏）、荣恩（罗恩）。",
+     "href": "",
+     "img": "https://image.gcores.com/4357d24216fbd34eaa90d51427cdbad1-1500-843.webp"
+    },
+    {
+     "at": 1131,
+     "title": "剧版金妮",
+     "content": "剧版金妮由格蕾西·科克伦饰演。该角色在第二季将由邦妮·希尔接棒。",
+     "href": "",
+     "img": "https://image.gcores.com/a78166f5552befa583e8d12e260c4211-1920-874.jpg"
+    },
+    {
+     "at": 1148,
+     "title": "邦妮·希尔",
+     "content": "第二季的金妮·韦斯莱。",
+     "href": "",
+     "img": "https://image.gcores.com/a904243eb078755d7e14f109c9c989ff-1200-675.webp"
+    },
+    {
+     "at": 1157,
+     "title": "剧版马尔福",
+     "content": "剧版马尔福由洛克斯·普拉特饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/1b1d58b80f106bf807b0b7d32b9742f7-1920-874.jpg"
+    },
+    {
+     "at": 1398,
+     "title": "撞进去",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/6e6f653926ce0d14d0da7b9df269342b-1920-874.jpg"
+    },
+    {
+     "at": 1433,
+     "title": "马尔福的鞋",
+     "content": "乐福鞋，一种无鞋带的低帮皮鞋。",
+     "href": "",
+     "img": "https://image.gcores.com/f9d227f73b579faf84b3f7c089038015-1920-874.jpg"
+    },
+    {
+     "at": 1450,
+     "title": "面善不少",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/dd4dc022daf5d6db1597b511196d98de-1920-874.jpg"
+    },
+    {
+     "at": 1492,
+     "title": "剧版卢修斯·马尔福",
+     "content": "剧版卢修斯·马尔福由约翰尼·弗林饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/cadaf9dfb1067e6e94dd2fa7c7b981d3-1920-874.jpg"
+    },
+    {
+     "at": 1517,
+     "title": "影版卢修斯·马尔福",
+     "content": "剧版卢修斯·马尔福由詹森·艾萨克饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/5f8a70f9a75b4899ecc99b1230c40a5f-446-687.jpg"
+    },
+    {
+     "at": 1605,
+     "title": "洛克斯·普拉特",
+     "content": "洛克斯·普拉特，在《蝇王》中饰演学校唱诗班个性傲慢的领头人杰克。",
+     "href": "",
+     "img": "https://image.gcores.com/a045b4d3332e173eac73ad916df52164-536-804.webp"
+    },
+    {
+     "at": 1665,
+     "title": "剧版斯内普",
+     "content": "剧版斯内普由帕帕·厄希杜饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/0652cf73d73cc0c5c01b9ee3ea420113-1920-874.jpg"
+    },
+    {
+     "at": 1739,
+     "title": "剧版奎里纳斯·奇洛",
+     "content": "剧版奎里纳斯·奇洛由卢克·莎伦饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/d6399ea4cdda97d7f15ed44fef8986f7-480-639.jpg"
+    },
+    {
+     "at": 1795,
+     "title": "甲亢哥",
+     "content": "小达伦·沃特金斯，网络名称IShowSpeed，中文昵称“甲亢哥”。美国男主播、游戏、足球与户外实况领域自媒体创作者、说唱歌手。截至2025年4月在YouTube粉丝量超3850万。",
+     "href": "",
+     "img": "https://image.gcores.com/d02c02cd611153424d374cbe0655d19e-365-547.jpg"
+    },
+    {
+     "at": 1892,
+     "title": "死忠粉",
+     "content": "阿莫斯·基特森在Instagram上分享了一张自己扮演哈利的照片。",
+     "href": "",
+     "img": "https://image.gcores.com/7e5768b38131f70726dc768ef724d169-828-1253.webp"
+    },
+    {
+     "at": 2036,
+     "title": "怪怪的",
+     "content": "拍得像是妈妈刻意冷落罗恩。",
+     "href": "",
+     "img": "https://image.gcores.com/aa03dc181a0344074f731df66a7734e2-1920-874.jpg"
+    },
+    {
+     "at": 2092,
+     "title": "剧版乔治·韦斯莱和弗雷德·韦斯莱",
+     "content": "乔治·韦斯莱由加布里埃尔·哈兰德饰演。\n弗雷德·韦斯莱由特里斯坦·哈兰德饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/8e5e278780ab2219c90435abcedb09fd-1920-874.jpg"
+    },
+    {
+     "at": 2211,
+     "title": "剧版幽灵",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/be24fe2fdc10f2e23d3f32706574fdd4-1920-874.jpg"
+    },
+    {
+     "at": 2296,
+     "title": "剧本银行工作人员",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/c8f6df2be1ed502d44fd7935c52389e5-1920-874.jpg"
+    },
+    {
+     "at": 2333,
+     "title": "剧版珀西·韦斯莱",
+     "content": "剧版珀西·韦斯莱由鲁阿瑞·斯普纳饰演。",
+     "href": "",
+     "img": "https://image.gcores.com/77db2ecf85e513a2f3ce67b6c1a96b48-1920-874.jpg"
+    },
+    {
+     "at": 2447,
+     "title": "多米尼克·麦克劳克林",
+     "content": "哈利波特演员多米尼克·麦克劳克林的近照。",
+     "href": "",
+     "img": "https://image.gcores.com/e0f9052117ace7effd1db21e44c30986-2000-1334.jpg"
+    },
+    {
+     "at": 2466,
+     "title": "约翰·利思戈",
+     "content": "约翰·利思戈，1945年10月19日出生于美国纽约罗切斯特市。",
+     "href": "",
+     "img": "https://image.gcores.com/dd4ba4284772eba51d849b3548231408-1920-874.jpg"
+    },
+    {
+     "at": 2527,
+     "title": "还真是",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/42e2553513528f7faa3c8611ea0236f8-450-300.jpg"
+    },
+    {
+     "at": 2731,
+     "title": "《塞尔达传说》电影",
+     "content": "《塞尔达传说》是任天堂、Arad Productions出品的奇幻冒险电影，于2027年4月29日在日本上映，同年4月30日在美国、中国内地上映。",
+     "href": "",
+     "img": "https://image.gcores.com/5fd3385ac4446c33c853f0b8878c1af7-1955-1112.webp"
+    },
+    {
+     "at": 2762,
+     "title": "选角",
+     "content": "本杰明·埃文·安斯沃思 饰演 林克，\n博·布拉加森 饰演 塞尔达。",
+     "href": "",
+     "img": "https://image.gcores.com/5543a0d90e42adec9578b99aa574e668-1280-720.webp"
+    },
+    {
+     "at": 2771,
+     "title": "商人特里",
+     "content": "西蒙·赫尔伯格 饰演 特里。",
+     "href": "",
+     "img": "https://image.gcores.com/c247d23595cc1b39ce34cff58ad0c933-412-549.webp"
+    },
+    {
+     "at": 2841,
+     "title": "有点丑",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/c0fb546f17bdf22cc858e754127a56a2-1759-992.jpg"
+    },
+    {
+     "at": 2941,
+     "title": "萨姆·尼尔",
+     "content": "萨姆·尼尔 饰演 罗姆国王。\n2026年7月13日，萨姆·尼尔去世，享年78岁。",
+     "href": "",
+     "img": "https://image.gcores.com/071a039d993a4402d167633b46e51193-412-549.webp"
+    },
+    {
+     "at": 3033,
+     "title": "《超级马力欧银河大电影》",
+     "content": "《超级马力欧银河大电影》是照明娱乐公司、任天堂出品的动画电影。影片是动画电影《超级马力欧兄弟大电影》的续作，讲述了马力欧与路易吉为了对抗尝试解救父亲酷霸的酷霸Jr.而踏上探索未知银河的冒险的故事。",
+     "href": "",
+     "img": "https://image.gcores.com/4e5d2a8bd568b7d2266823bfac501348-536-849.webp"
+    },
+    {
+     "at": 3098,
+     "title": "《指环王：猎捕咕噜》",
+     "content": "《指环王：猎捕咕噜》是由华纳兄弟与新线影业联合制作的奇幻冒险电影。故事时间线设定在《指环王1：魔戒再现》中佛罗多离开夏尔前往瑞文戴尔之前，介于《霍比特人》与《指环王》之间，主要讲述甘道夫监督阿拉贡追捕咕噜的任务，以防止其将魔戒信息泄露给索隆的冒险历程。计划2027年12月17日上映。",
+     "href": "",
+     "img": "https://image.gcores.com/33686dfdcab18ffcc150813850ca653d-536-804.webp"
+    },
+    {
+     "at": 3177,
+     "title": "《指环王：猎捕咕噜》的塞壬",
+     "content": "安雅·泰勒-乔伊 饰演 塞壬。",
+     "href": "",
+     "img": "https://image.gcores.com/0440170847cb0c6438cd21eae577d04b-1365-2048.jpg"
+    },
+    {
+     "at": 3195,
+     "title": "《进击的巨人》美版电影",
+     "content": "《进击的巨人》是由华纳兄弟出品的美国动作奇幻电影，改编自谏山创作画的同名漫画作品。原计划于2025年在美国上映。2026年12月18日消息，该影片正在重写Jane Goldman创作的初版剧本。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 3205,
+     "title": "《进击的巨人》日版电影",
+     "content": "《进击的巨人 ATTACK ON TITAN》是2015年8月1日在日本上映的科幻动作电影，由樋口真嗣执导，渡边雄介、町山智浩编剧，三浦春马、水原希子、长谷川博己、本乡奏多、石原里美领衔主演。",
+     "href": "",
+     "img": "https://image.gcores.com/d3d330b2a7fd9b3cb804d20893c3cb65-707-1000.jpg"
+    },
+    {
+     "at": 3253,
+     "title": "《海贼王》真人版",
+     "content": "2023年8月28日至9月3日，《海贼王》真人版以1亿4010万观看时数获得全球英语剧集排行榜Top10冠军，该剧超越《星期三》与《怪奇物语》。",
+     "href": "",
+     "img": "https://image.gcores.com/e3ac0f05f0eb92c37d09a6dfefe62a0a-718-1024.jpg"
+    },
+    {
+     "at": 3294,
+     "title": "《幽游白书》网飞版",
+     "content": "《幽游白书》是由Netflix制作、月川翔执导，北村匠海、志尊淳、本乡奏多、上杉柊平主演，泷藤贤一、绫野刚、町田启太等共同出演的日本真人剧集。为还原原作精髓，并采用170台摄影机进行360度动态捕捉以呈现超自然战斗场面。",
+     "href": "",
+     "img": "https://image.gcores.com/c876df2919920b3670a0d09a2b01ff6d-1383-2048.jpg"
+    },
+    {
+     "at": 3385,
+     "title": "《辐射》美剧",
+     "content": "《辐射》美剧改编自同名电子系列游戏，以一个艺术、科技和文化风格为1950年代的复古未来主义的架空世界为背景，讲述了核弹爆炸200年后，一位生活在辐射避难所中的和平居民，不得不重返地表世界，然而令她震惊的是，地表已是一片荒芜，在这个几乎一无所有的世界里，由此展开了富人与穷人之间的故事。",
+     "href": "",
+     "img": "https://image.gcores.com/acec118b789bf69ef5ae40f61622f1b2-1944-2880.jpg"
+    },
+    {
+     "at": 3450,
+     "title": "《攻壳机动队 THE GHOST IN THE SHELL》",
+     "content": "电视动画《攻壳机动队 THE GHOST IN THE SHELL》改编自士郎正宗创作的漫画《攻壳机动队》，由Science SARU制作。故事背景设定在近未来的日本，全身义体化的草薙素子与巴特等人受荒卷大辅招募，组建公安九课，打击网络犯罪与国际阴谋。随着神秘黑客“傀儡师”现身，一场关乎人类、意识与未来的赛博朋克危机就此展开。",
+     "href": "",
+     "img": "https://image.gcores.com/e2f4b1a4e5f65d61b93460786dfc94c9-536-758.webp"
+    },
+    {
+     "at": 3482,
+     "title": "《新古墓丽影2》",
+     "content": "《新古墓丽影2》目前已取消。",
+     "href": "",
+     "img": "https://image.gcores.com/532a73c70b77029c4f83eb00138308b3-1280-720.jpg"
+    },
+    {
+     "at": 3507,
+     "title": "《艾尔登法环》电影",
+     "content": "《艾尔登法环》是由英国作家兼导演亚历克斯·加兰执导并编剧的奇幻题材电影，改编自同名电子游戏，由A24影业与万代南梦宫娱乐联合出品。计划于2028年3月3日在北美上映。",
+     "href": "",
+     "img": "https://image.gcores.com/96f5a3b20b8074600d4ffd9ac4bf7fd1-1600-901.webp"
+    },
+    {
+     "at": 3525,
+     "title": "《林冲：风雪山神庙》",
+     "content": "《林冲：风雪山神庙》是由追光动画制作的中国动画电影。改编自中国古典文学名著《水浒传》，影片以北宋年间为背景，讲述八十万禁军教头林冲在汴梁安身立命时遭遇变故，最终被逼上梁山的故事。",
+     "href": "",
+     "img": "https://image.gcores.com/d985fd024fb6b66605e5b233c1b3286d-536-880.webp"
+    },
+    {
+     "at": 3532,
+     "title": "《三国第一部：争洛阳》",
+     "content": "《三国第一部：争洛阳》是追光动画“三国”系列开篇之作，聚焦于三国时代的开端，故事围绕着青年时期的曹操和袁绍展开，讲述了他们从昔日好友到在洛阳城下分庭抗礼、展开激烈权谋与军事博弈的过程。",
+     "href": "",
+     "img": "https://image.gcores.com/f03e090a933ba1d14d227852e738677b-400-648.png"
+    },
+    {
+     "at": 3732,
+     "title": "被发现了",
+     "content": "",
+     "href": "",
+     "img": "https://image.gcores.com/0c25d992c1e146d70aafe63a1b4b45df-1920-874.jpg"
+    },
+    {
+     "at": 3829,
+     "title": "《青春共体》",
+     "content": "《青春共体》，2026 年 11 月在 Netflix 上线的美剧，由奎恩·谢法德担任主创、编剧与导演，全季共 8 集。\n\n讲述一群天主教女校舞蹈队成员在万圣夜入会仪式失控后深陷宗教罪疚与集体恐慌的暗黑青春悬疑故事。",
+     "href": "",
+     "img": "https://image.gcores.com/7752b92bc49b2b5ff78d6749d53827b8-400-500.webp"
+    },
+    {
+     "at": 4031,
+     "title": "Confide In Me",
+     "content": "第一集结尾的音乐是《Confide In Me》，有兴趣朋友可以先听听。",
+     "href": "https://c6.y.qq.com/base/fcgi-bin/u?__=Bjvd4UhKqlK3",
+     "img": ""
+    },
+    {
+     "at": 4061,
+     "title": "Crying in the Chapel",
+     "content": "第七集中的插曲。",
+     "href": "https://c6.y.qq.com/base/fcgi-bin/u?__=agknz4HNUJRH",
+     "img": ""
+    },
+    {
+     "at": 4243,
+     "title": "《克里夫·布斯的惊险再冒险》",
+     "content": "《克里夫·布斯的惊险再冒险》是由Netflix出品的剧情喜剧片，于2026年11月25日在全球IMAX院线上映。该片是《好莱坞往事》的续集，讲述了特技演员克里夫·布斯作为片场问题处理人在好莱坞斡旋的故事。该片的剧本源自昆汀·塔伦蒂诺原计划拍摄的电影《影评人》的某个版本，布拉德·皮特看到后很喜欢，并提议由其他导演拍摄，皮特随后邀请大卫·芬奇执导。",
+     "href": "",
+     "img": "https://image.gcores.com/69db437182812b9ea7e7a5988acf2e58-536-794.webp"
+    },
+    {
+     "at": 4347,
+     "title": "《杀手》",
+     "content": "《杀手》是由大卫·芬奇执导的犯罪悬疑动作片。该片于2023年9月3日在威尼斯电影节首映，11月10日上线Netflix。该片改编自亚历克西斯·诺尔撰写的同名漫画，讲述了一个冷血杀手在一个没有道德准则的世界中开始出现心理危机的故事。",
+     "href": "",
+     "img": "https://image.gcores.com/af97991342cfa358f31523f5af4fd485-536-794.webp"
+    },
+    {
+     "at": 4427,
+     "title": "剧情创作",
+     "content": "该片主要故事发生在1977年的洛杉矶，距离《好莱坞往事》所描述的1969年的事件已经过去了8年。那段时间里，好莱坞正处于产业与文化的变革之中，那些曾经的电影明星、特技演员以及电影场地的工作人员，也都面临着不同的人生状况。这部电影不仅再现了70年代的服饰、场景以及生活氛围，还将镜头对准了当时洛杉矶的各种人物与社会风貌。",
+     "href": "",
+     "img": "https://image.gcores.com/8ee24c3e5226a4f3b719c4b87b3e002c-536-794.webp"
+    },
+    {
+     "at": 4523,
+     "title": "《子弹列车》",
+     "content": "《子弹列车》是改编自伊坂幸太郎推理悬疑小说《瓢虫》的喜剧动作惊悚片。讲述了自认霉运缠身的落魄杀手瓢虫接下运送行李箱的任务，登上高速列车后才发现这是一场圈套。车上多名顶尖杀手各怀目的、任务暗藏牵绊，狭小车厢里杀机四起。疾速列车沦为杀手角斗场，平安抵达终点站，一切才刚刚拉开序幕。",
+     "href": "",
+     "img": "https://image.gcores.com/e4343843426f8c70d73017fb12228f5c-536-720.webp"
+    },
+    {
+     "at": 4647,
+     "title": "《耳中的世界：音乐在文化中的诞生》",
+     "content": "《耳中的世界：音乐在文化中的诞生》，西班牙哲学家、散文家和诗人拉蒙·安德烈斯作品。书中以医学、数学、天文学、神话传说和信仰为棱镜，从人类与声音的初次相遇开始，途经古代两河流域、印度、埃及、希腊、罗马帝国、以色列和中国，直至现代西方世界，探索音乐始于何时。音乐在文化中的诞生是聆听世界声音、理解其意义、识别与人类紧密相连的声音、见证个体自我回响融合的结果。",
+     "href": "",
+     "img": "https://image.gcores.com/c81298a09da02c27397ff7f820f2a763-350-350.webp"
+    },
+    {
+     "at": 4693,
+     "title": "拉蒙·安德烈斯",
+     "content": "拉蒙·安德烈斯，1955年生于西班牙潘普洛纳，哲学家、散文家和诗人，曾担任那不勒斯大学教授，目前作为圣霍尔迪加泰罗尼亚皇家美术学院和圣费尔南多皇家美术学院院士活跃在西班牙文化界，并与巴塞罗那人文艺术研究院合作从事文化推广活动，定期在西班牙国内举办哲学和艺术类讲座和研讨会。年轻时曾作为职业音乐家在欧洲多国巡回演出中世纪和文艺复兴时期曲目，专业的音乐训练使他能够从音乐语言的角度深入研究音乐和思想史。2006年，凭借《巴赫传》获巴塞罗那城市奖；2015年，因其广博的学识和文学成就被西班牙国王授予维亚纳亲王文化奖；2021年，凭借《音乐的哲学与慰藉》获西班牙国家散文奖。被誉为“具有文艺复兴人物气质”的百科全书式学者。",
+     "href": "",
+     "img": "https://image.gcores.com/3aadc5413343bf2e3f153cc45ee91cb0-800-915.jpg"
+    },
+    {
+     "at": 4728,
+     "title": "玩的核",
+     "content": "《佛罗里达打工记：杰与露》在2026年的TGA颁奖典礼上斩获了8项大奖，成为了游戏界本年度最大的赢家。\n但就在当晚，它拿到“最佳游戏音乐/配乐”奖项的时候，我们的直播间弹幕就有人问：“这个游戏里全都是收录的歌曲，也配获奖吗？”\n但其实呢，这个游戏里的音乐分为三种：游戏电台收录曲、原创歌曲、原创配乐。今天我们就聊一聊这三套截然不同的音乐系统到底是凭什么拿下了这座奖杯。",
+     "href": "https://www.bilibili.com/video/BV1EwUgzaEhi",
+     "img": "https://image.gcores.com/1af71738eb3fa71dc584389db95ccd16-1128-634.jpg"
+    },
+    {
+     "at": 4792,
+     "title": "《太阳的葬礼》",
+     "content": "《太阳的葬礼》由Nicolás G. Cid Delgado制作并发行的冒险游戏。故事设定于1968年，公司小镇Cerro Milagroso一周内消失，官方称大火致724名居民中仅一人幸存，玩家不相信并发现隐藏故事。作品为非线性的悬疑侦探游戏，玩家在废弃小镇探索、搜集线索，借助记忆回溯见证过去，梳理人物关联与死因，对照史料辨析矛盾，还原被篡改的历史。",
+     "href": "",
+     "img": "https://image.gcores.com/beacf9bb8d2fb395bffeb13776cab1fb-474-242.jpg"
+    },
+    {
+     "at": 4923,
+     "title": "游戏玩法",
+     "content": "《太阳的葬礼》采用非线性悬疑侦探玩法，玩家在奇迹坡废弃小镇中自由探索，搜寻散落各处的线索与隐藏信息，并借助记忆回溯亲眼目睹曾经发生的事件，一步步拼凑完整真相；玩家还需整理笔记本里收集到的信息，梳理人物之间的隐秘关联与家族谱系，确认每个人的死因，搭建完整的人物关系网络。",
+     "href": "",
+     "img": "https://image.gcores.com/2d1728345064647543a5d33eb57b2417-1280-720.png"
+    },
+    {
+     "at": 5199,
+     "title": "感谢收听",
+     "content": "感谢收听本期核市奇谭，我们下期见！掰掰~",
+     "href": "",
+     "img": ""
+    }
+   ],
+   "tl_checked": 1,
+   "length": 83772096,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224007.json"
+  },
   "224006": {
    "id": "224006",
    "guid": "gcores-radio-224006",
@@ -391,8 +963,8 @@
      "img": "https://image.gcores.com/36d4a329edcc5f07f89f9b0b7791e454-640-479.jpg"
     }
    ],
-   "tl_checked": 1,
    "length": 64786718,
+   "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224006.json"
   },
   "224005": {
@@ -40972,30 +41544,6 @@
    "length": 94305921,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/219272.json"
-  },
-  "219619": {
-   "id": "219619",
-   "guid": "gcores-radio-219619",
-   "title": "为什么这些神作，偏偏没有续作？【视频播客音频版】",
-   "category_raw": "核电波",
-   "category": "核电波",
-   "published_at": "2026-09-12T17:00:00+08:00",
-   "duration": 2906,
-   "audio": "https://alioss.gcores.com/uploads/audio/b8e17b58-bad7-4757-bb47-3165ada36724.mp3",
-   "page_url": "https://www.gcores.com/radios/219619",
-   "image": "https://image.gcores.com/7db1a230b278196e6a900c17b6f60ea2-1600-900.jpg",
-   "summary": "机核播客“核电波”本期由Nadya、西蒙、Ryoma聊那些令人期待却始终没有续作的游戏神作，节目为视频播客的音频版。",
-   "content_html": "<p>欢迎回到“核电波”！今天我们聊聊特别想玩到哪些游戏的续作。 本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【<a href=\"https://www.gcores.com/link?target=https%3A%2F%2Fspace.bilibili.com%2F39861398%3Fspm_id_from%3D333.1369.opus.module_author_name.click\">核电波</a>】       </p>\n<p>本期主播：Nadya / 西蒙 / Ryoma </p>",
-   "participants": [
-    "Ryoma",
-    "Nadya",
-    "西蒙"
-   ],
-   "media_id": "22795",
-   "timelines": [],
-   "length": 46510199,
-   "tl_checked": 1,
-   "chapters_url": ""
   }
  }
 }
