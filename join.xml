@@ -5,8 +5,8 @@
 <link>https://www.gcores.com/radios?filter=join</link>
 <description>机核「入驻播客」节目，按发布时间降序排列，每集附时间轴。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 23:40:52 +0800</lastBuildDate>
-<pubDate>Thu, 31 Dec 2026 23:40:52 +0800</pubDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:20:30 +0800</lastBuildDate>
+<pubDate>Fri, 01 Jan 2027 18:20:30 +0800</pubDate>
 <generator>gcores-rss</generator>
 <ttl>30</ttl>
 <atom:link href="https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/join.xml" rel="self" type="application/rss+xml"/>
@@ -18,6 +18,27 @@
 <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <itunes:image href="https://image.gcores.com/72c564186057a94288949bffc6865811-2048-2048.png?v=2"/>
 <image><url>https://image.gcores.com/72c564186057a94288949bffc6865811-2048-2048.png?v=2</url><title>机核 GCORES · 入驻播客</title><link>https://www.gcores.com/radios?filter=join</link></image>
+<item>
+<title>2026全球动漫年终盘点·这一年，动漫世界发生了什么？ | 菠萝油子</title>
+<link>https://www.gcores.com/radios/224295</link>
+<guid isPermaLink="false">gcores-radio-224295</guid>
+<pubDate>Thu, 31 Dec 2026 19:18:39 +0800</pubDate>
+<description>这期太厉害了，你就听吧～ 新年快乐！</description>
+<content:encoded><![CDATA[<p><a href="https://www.gcores.com/radios/224295">🔗 在机核查看本集原始页面</a></p>
+<hr/>
+<p>这期太厉害了，你就听吧～</p>
+<p>新年快乐！</p>]]></content:encoded>
+<author>机核 GCORES</author>
+<itunes:author>机核 GCORES</itunes:author>
+<category>菠萝油子</category>
+<itunes:keywords>菠萝油子</itunes:keywords>
+<itunes:summary>这期太厉害了，你就听吧～ 新年快乐！</itunes:summary>
+<itunes:duration>4:03:51</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://image.gcores.com/b4d82a46-23c7-4cf1-8216-5e53360b7083-1280-1280.jpeg"/>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPC_7-Bw9LTAUWd35s.m4a?channel=rss&amp;album_id=46600880&amp;track_id=1046287633&amp;uid=63393987&amp;jt=https://podcast.xmcdn.com/storages/c3b2-audiofreehighqps/6D/3C/GKwRIaIPC_7-Bw9LTAUWd35s.m4a" length="118442828" type="audio/mp4"/>
+</item>
 <item>
 <title>2027年了是谁还在玩黑夜君临 再荐茶社47 | 再荐茶社</title>
 <link>https://www.gcores.com/radios/224265</link>
@@ -2842,27 +2863,6 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://image.gcores.com/4bcefd25ab0a0d83d63aef84d48b4b7f-1440-1440.png"/>
 <enclosure url="https://dts-api.xiaoyuzhoufm.com/track/62de92508c5971a066098311/6adec857c96c8942ec123d07/media.xyzcdn.net/62de92508c5971a066098311/lr64RdSLB_5VRrEWnYBy9rSHyJUg.m4a" length="233411807" type="audio/mp4"/>
-</item>
-<item>
-<title>[290]杂谈回_南下！用AI统治游戏！ | 游戏章鱼</title>
-<link>https://www.gcores.com/radios/221447</link>
-<guid isPermaLink="false">gcores-radio-221447</guid>
-<pubDate>Sun, 25 Oct 2026 00:43:53 +0800</pubDate>
-<description>本期杂谈先聊《全境封锁2》国服停服、微软Xbox与BioWare等近期游戏新闻，随后围绕AI对游戏的影响展开激烈争论，主播称讨论中伴随争吵与攻击。</description>
-<content:encoded><![CDATA[<p>本期杂谈先聊《全境封锁2》国服停服、微软Xbox与BioWare等近期游戏新闻，随后围绕AI对游戏的影响展开激烈争论，主播称讨论中伴随争吵与攻击。</p>
-<p><a href="https://www.gcores.com/radios/221447">🔗 在机核查看本集原始页面</a></p>
-<hr/>
-<p>为了热场先聊了一些最近的事儿<br/>1、《全境封锁2》国服将于12月14日停服<br/>2、《使命召唤：现代战争4》火了<br/>3、微软宣布全新Xbox PC客户端<br/>光环新作让动视开发<br/>黑曜石交给贝塞斯达管理，辐射新作提上日程<br/>EA关闭“生软”BioWare，《质量效应》新作被砍<br/><br/><br/>之后就是大量争吵、谩骂、各种攻击的本期主题：AI对游戏的影响。<br/>具体是什么也不让AI总结了，<br/>大家自己听吧，很激烈。</p>]]></content:encoded>
-<author>机核 GCORES</author>
-<itunes:author>机核 GCORES</itunes:author>
-<category>游戏章鱼</category>
-<itunes:keywords>游戏章鱼</itunes:keywords>
-<itunes:summary>本期杂谈先聊《全境封锁2》国服停服、微软Xbox与BioWare等近期游戏新闻，随后围绕AI对游戏的影响展开激烈争论，主播称讨论中伴随争吵与攻击。</itunes:summary>
-<itunes:duration>2:32:53</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-<itunes:image href="https://image.gcores.com/b9a832fd-4a81-42f6-be30-a70868bfb352-1800-1800.jpeg"/>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4OsqTPBG0jowTurLhM.m4a?channel=rss&amp;album_id=15931022&amp;track_id=1027280509&amp;uid=117465422&amp;jt=https://podcast.xmcdn.com/storages/fdd8-audiofreehighqps/B4/3C/GKwRIW4OsqTPBG0jowTurLhM.m4a" length="74261411" type="audio/mp4"/>
 </item>
 </channel>
 </rss>

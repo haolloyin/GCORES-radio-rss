@@ -1,5 +1,28 @@
 {
  "items": {
+  "224295": {
+   "id": "224295",
+   "guid": "gcores-radio-224295",
+   "title": "2026全球动漫年终盘点·这一年，动漫世界发生了什么？",
+   "category_raw": "菠萝油子丨成年人听的动漫播客",
+   "category": "菠萝油子",
+   "published_at": "2026-12-31T19:18:39+08:00",
+   "duration": 14631,
+   "audio": "https://jt.ximalaya.com//GKwRIaIPC_7-Bw9LTAUWd35s.m4a?channel=rss&album_id=46600880&track_id=1046287633&uid=63393987&jt=https://podcast.xmcdn.com/storages/c3b2-audiofreehighqps/6D/3C/GKwRIaIPC_7-Bw9LTAUWd35s.m4a",
+   "page_url": "https://www.gcores.com/radios/224295",
+   "image": "https://image.gcores.com/b4d82a46-23c7-4cf1-8216-5e53360b7083-1280-1280.jpeg",
+   "summary": "这期太厉害了，你就听吧～ 新年快乐！",
+   "content_html": "<p>这期太厉害了，你就听吧～</p>\n<p>新年快乐！</p>",
+   "participants": [
+    "炸年糕大王",
+    "菠萝油子BiG"
+   ],
+   "media_id": "23797",
+   "timelines": [],
+   "tl_checked": 1,
+   "length": 118442828,
+   "chapters_url": ""
+  },
   "224265": {
    "id": "224265",
    "guid": "gcores-radio-224265",
@@ -19,8 +42,8 @@
    ],
    "media_id": "23784",
    "timelines": [],
-   "tl_checked": 1,
    "length": 92164298,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "224246": {
@@ -444,8 +467,8 @@
    ],
    "media_id": "23782",
    "timelines": [],
-   "tl_checked": 1,
    "length": 103002398,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "223451": {
@@ -1024,8 +1047,8 @@
    ],
    "media_id": "23783",
    "timelines": [],
-   "tl_checked": 1,
    "length": 126306548,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "222623": {
@@ -2197,28 +2220,6 @@
    "media_id": "23188",
    "timelines": [],
    "length": 233411807,
-   "tl_checked": 1,
-   "chapters_url": ""
-  },
-  "221447": {
-   "id": "221447",
-   "guid": "gcores-radio-221447",
-   "title": "[290]杂谈回_南下！用AI统治游戏！",
-   "category_raw": "游戏章鱼",
-   "category": "游戏章鱼",
-   "published_at": "2026-10-25T00:43:53+08:00",
-   "duration": 9173,
-   "audio": "https://jt.ximalaya.com//GKwRIW4OsqTPBG0jowTurLhM.m4a?channel=rss&album_id=15931022&track_id=1027280509&uid=117465422&jt=https://podcast.xmcdn.com/storages/fdd8-audiofreehighqps/B4/3C/GKwRIW4OsqTPBG0jowTurLhM.m4a",
-   "page_url": "https://www.gcores.com/radios/221447",
-   "image": "https://image.gcores.com/b9a832fd-4a81-42f6-be30-a70868bfb352-1800-1800.jpeg",
-   "summary": "本期杂谈先聊《全境封锁2》国服停服、微软Xbox与BioWare等近期游戏新闻，随后围绕AI对游戏的影响展开激烈争论，主播称讨论中伴随争吵与攻击。",
-   "content_html": "<p>为了热场先聊了一些最近的事儿<br/>1、《全境封锁2》国服将于12月14日停服<br/>2、《使命召唤：现代战争4》火了<br/>3、微软宣布全新Xbox PC客户端<br/>光环新作让动视开发<br/>黑曜石交给贝塞斯达管理，辐射新作提上日程<br/>EA关闭“生软”BioWare，《质量效应》新作被砍<br/><br/><br/>之后就是大量争吵、谩骂、各种攻击的本期主题：AI对游戏的影响。<br/>具体是什么也不让AI总结了，<br/>大家自己听吧，很激烈。</p>",
-   "participants": [
-    "南极的豆豆"
-   ],
-   "media_id": "23181",
-   "timelines": [],
-   "length": 74261411,
    "tl_checked": 1,
    "chapters_url": ""
   }
