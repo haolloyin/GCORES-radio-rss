@@ -1,5 +1,457 @@
 {
  "items": {
+  "224010": {
+   "id": "224010",
+   "guid": "gcores-radio-224010",
+   "title": "好好苟住，核周报1.2",
+   "category_raw": "Gadio News",
+   "category": "Gadio News",
+   "published_at": "2027-01-02T23:00:00+08:00",
+   "duration": 4698,
+   "audio": "https://alioss.gcores.com/uploads/audio/46d184b1-7c96-4c7e-a680-b73873aea779.mp3",
+   "page_url": "https://www.gcores.com/radios/224010",
+   "image": "https://image.gcores.com/eb4c152b393d7f6906e453676542035c-1600-900.png",
+   "summary": "核周报1.2汇总本周游戏行业要闻：2026年Steam新作首次突破3万款，Valve接入Sumsub自动身份核验，12月233款游戏过审，索尼更新PlayStation隐私政策。",
+   "content_html": "<p>本期时间轴制作：西楼</p>\n<p>本周要闻：2026年Steam新作首次突破3万款；Valve 接入 Sumsub 自动身份核验；12 月 233 款游戏过审；索尼更新PlayStation隐私政策等。</p>",
+   "participants": [
+    "Ryoma",
+    "雪豆",
+    "白广大"
+   ],
+   "media_id": "23795",
+   "timelines": [
+    {
+     "at": 0,
+     "title": "开场BGM",
+     "content": "您现在收听到的是《极限竞速：地平线6》游戏原声《Enchanting Stranger》。",
+     "href": "https://music.163.com/song?id=3381959978&uct2=U2FsdGVkX1+3zMXA7gUmpKsq17FAsK3Gpd+zf1Eb9Ag=",
+     "img": "https://image.gcores.com/bc1e7126f74ec45031d0a9a47239d537-1500-1500.jpg"
+    },
+    {
+     "at": 36,
+     "title": "欢迎收听",
+     "content": "本期节目成员：龙马、雪豆和老白。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 78,
+     "title": "老白后空翻",
+     "content": "这下看见了。",
+     "href": "",
+     "img": "https://image.gcores.com/69771e57c6b3deb4e04e9407edd1869c-735-683.gif"
+    },
+    {
+     "at": 106,
+     "title": "名越稔洋",
+     "content": "他在上周的Famitsu直播中说：“这一年发生了太多事，但我没事。”同时，他为没能交付工作室首作《Gang of Dragon》致歉。",
+     "href": "",
+     "img": "https://image.gcores.com/9e0d70a833f00cddf3dc4075ca5e08d8-520-368.png"
+    },
+    {
+     "at": 175,
+     "title": "铃木裕",
+     "content": "铃木裕（Yu Suzuki），1958年出生，日本传奇游戏制作人，世嘉黄金时代的代表人物之一。1983年加入世嘉，曾领导著名的AM2开发团队，先后打造了《Hang-On》《Out Run》《VR战士》《莎木》等经典作品。他是体感街机与3D格斗游戏的开拓者，1999年推出的《莎木》更凭借动态天气、昼夜交替、NPC独立作息等超前设计，深刻影响了后来的开放世界游戏。铃木裕以对技术创新和真实感的极致追求著称，被公认为电子游戏发展史上最具影响力的制作人之一。",
+     "href": "",
+     "img": "https://image.gcores.com/450e048eb7321f4a02711283f1f9da33-600-618.png"
+    },
+    {
+     "at": 284,
+     "title": "赐字",
+     "content": "传统师徒文化中的一种习俗。师父在认可徒弟后，按照师门的排字规矩，为其取一个艺名，象征着对其身份的认可与技艺的传承。",
+     "href": "",
+     "img": "https://image.gcores.com/e7ffe216b249a578e255da68168e2ae1-359-225.png"
+    },
+    {
+     "at": 333,
+     "title": "田畑端",
+     "content": "《电锯甜心2：Back2Back》和《龙宫果》预计2027年上线。",
+     "href": "",
+     "img": "https://image.gcores.com/7689aad27ff6dabbe791e8fe71083631-537-350.png"
+    },
+    {
+     "at": 361,
+     "title": "桥野桂",
+     "content": "他确认自己正在同时参与多个项目，目前主要精力集中在一款全新的RPG上，目标是打造「JRPG 3.0」。",
+     "href": "",
+     "img": "https://image.gcores.com/f1c9dc246657625fc828984c5d8f1a99-737-538.png"
+    },
+    {
+     "at": 397,
+     "title": "近藤季洋‌",
+     "content": "他希望继续亲自参与游戏开发，与年轻一代同台竞争，同时为公司内部的年轻人提供更多机会。他还确认《英雄传说 界之轨迹Ⅱ》将于2027年发售。此外，他认为游戏行业正逐渐从超大型项目转向中等规模的游戏开发，并对这一趋势十分关注。",
+     "href": "",
+     "img": "https://image.gcores.com/ba94f8b6b94bd295667db47ccfeef075-497-518.png"
+    },
+    {
+     "at": 496,
+     "title": "伊津野英昭",
+     "content": "新动作游戏开发顺利，角色已经能动了！",
+     "href": "",
+     "img": "https://image.gcores.com/783ea516ee7f54f0862ff25ed71f0c28-1024-591.png"
+    },
+    {
+     "at": 519,
+     "title": "五十岚孝司",
+     "content": "尽管自己每年都在说要推出新作，但2027年一定会兑现承诺。目前《血污：绯红契约》已进入最终调整阶段，故事发生在前作的200年前，游戏系统也将全面革新，新玩家可以放心入坑。此外，他十分关注近年来游戏影视化的热潮，也很好奇自己的IP如果被改编成影视作品会是什么样子。",
+     "href": "",
+     "img": "https://image.gcores.com/391a061ae58c45c50945626d02ec99c7-840-721.png"
+    },
+    {
+     "at": 531,
+     "title": "安田文彦",
+     "content": "希望2027年能够公布一款自己已经担任多年总监的新作。",
+     "href": "",
+     "img": "https://image.gcores.com/aa180b02b75b451078c42f6f61f67a43-447-457.png"
+    },
+    {
+     "at": 570,
+     "title": "庄知彦",
+     "content": "ω-Force迎来30周年，希望公布与之相称的消息，回应玩家对续作、系列及联动的期待。",
+     "href": "",
+     "img": "https://image.gcores.com/df2a1e922950cdab5d3681b1c530672c-369-324.png"
+    },
+    {
+     "at": 683,
+     "title": "外山圭一郎",
+     "content": "目前仍在幕后开展工作，但也差不多到了着手迈向下一个新起点的时候。",
+     "href": "",
+     "img": "https://image.gcores.com/3b0dde8082f64838e65ce8616c88501b-476-586.png"
+    },
+    {
+     "at": 744,
+     "title": "冈本基",
+     "content": "《寂静岭》复兴计划第一阶段已经完成，正在推进第二、第三阶段，并准备初代重制版的后续消息。",
+     "href": "",
+     "img": "https://image.gcores.com/6d82d6d812cc253d36d5953675361497-351-355.png"
+    },
+    {
+     "at": 773,
+     "title": "平林良章",
+     "content": "曾担任《生化危机 RE:2》《生化危机 RE:4》以及《龙之信条 2》《龙之信条 2：黑暗觉者》的制作人。最近参与制作的《生化危机 RE：代号维罗妮卡》预定于 2027 年秋季发售。2027 年将会是全力投入新准备以及为大家带来《生化危机 RE：代号维罗妮卡》的一年。团队全体成员正竭尽全力，力求打造一部能让各位乐在其中的作品，敬请期待。",
+     "href": "",
+     "img": "https://image.gcores.com/479883735f709c2da802d480f15bb147-233-293.png"
+    },
+    {
+     "at": 827,
+     "title": "原田胜弘",
+     "content": "原本以为成立新工作室后最困难的是人才招募，但许多老朋友和优秀的资深开发者主动加入，使团队几乎无需招聘便顺利组建起来。如今的开发环境让他想起了上世纪90年代纯粹的游戏公司，每天都能毫无压力地投入游戏开发，并不断获得新的发现。他也欢迎志同道合的开发者加入团队。",
+     "href": "",
+     "img": "https://image.gcores.com/78b30bf7e3d44f1634ec944ad69c7230-829-552.png"
+    },
+    {
+     "at": 921,
+     "title": "中山贵之",
+     "content": "2027年将以更加认真的态度对待目前正在运营的游戏，同时积极挑战新的事物。目前团队正在制作蒂法（Tifa）和博修（Bosch）两名追加角色，两者都极具个性，希望玩家能够期待。",
+     "href": "",
+     "img": "https://image.gcores.com/a4e291c3c4fa963f261cc5314e40792e-294-281.png"
+    },
+    {
+     "at": 1007,
+     "title": "另谋生路",
+     "content": "考虑来中国办个游戏开发培训班吧，很赚钱的。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 1083,
+     "title": "日野晃博",
+     "content": "2027年将兼顾玩家期待的重制作品与完全新作，希望以玩家理想中的形式推出《妖怪手表2》重制版，并通过完善世界观、故事及全新的游戏系统，将《Holy Horror Mansion》和《DECAPOLICE》确立为新的IP。目前，团队还在开发《闪电十一人》新作及尚未公布的新作。此外，Level-5将在2027年进一步提升公司的整体实力，并将总部迁至条件更好的办公场所。",
+     "href": "",
+     "img": "https://image.gcores.com/80cabb934320446d60142644789af2fa-237-296.png"
+    },
+    {
+     "at": 1115,
+     "title": "齐藤阳介",
+     "content": "《勇者斗恶龙》40周年纪念活动将在5月落下帷幕，《尼尔：机械纪元》将迎来发售10周年，2026年启动的游戏开发竞赛也将迎来成果揭晓，因此他认为2027年将是相当热闹的一年。",
+     "href": "",
+     "img": "https://image.gcores.com/8936f2e38bb86ca4367526d4a1a04420-234-296.png"
+    },
+    {
+     "at": 1210,
+     "title": "河津秋敏",
+     "content": "他表示《浪漫沙加3：Destinies United》将于2027年2月4日发售。",
+     "href": "",
+     "img": "https://image.gcores.com/07cdd0f54b06810a6b9521f0b4949f5d-235-297.png"
+    },
+    {
+     "at": 1245,
+     "title": "浅野智也",
+     "content": "他回顾了团队在2026年推出的五款作品，并表示2027年将进一步扩大这一势头，目前还有多个未公开项目正在稳步筹备。在结束《冒险家艾略特的千年物语》的开发后，他一边负责团队的整体工作，一边忙于下一部作品的开发日程。",
+     "href": "",
+     "img": "https://image.gcores.com/c388307d4d59762539853435d8ccda2b-445-523.png"
+    },
+    {
+     "at": 1312,
+     "title": "安江泰",
+     "content": "2027年将是《王国之心4》正式完成开发并发售的一年。游戏将带来全新的世界，每个世界都将提供不同的玩法体验，游戏内容量也将达到系列历史上最大的规模之一。",
+     "href": "",
+     "img": "https://image.gcores.com/44d74a6706d30aff9775a8464aef4989-778-625.png"
+    },
+    {
+     "at": 1404,
+     "title": "12月网游审批",
+     "content": "2026年12月，国家新闻出版署共发放233款游戏版号。其中，较受关注的作品包括米哈游的都市开放世界新作《雨之城》、腾讯的《遗落灯塔》、网易的《风华决战》、莉莉丝的《火线黎明》，以及《战意2》《异星探险家》等。",
+     "href": "https://www.gcores.com/articles/224214",
+     "img": "https://image.gcores.com/95da6d4d8122f9472c19946f96eb0c52-640-306.webp"
+    },
+    {
+     "at": 1504,
+     "title": "steam冬促",
+     "content": "冬促马上结束了，记得抓紧时间清空购物车！\n给听众朋友简单推荐几款游戏吧，买不了吃亏买不了上当。\n《文明6》（1折优惠，售价22），I can do this all day.\n《Cookie Clicker》(半价优惠，售价11)，不会还有人没玩过传说中的神作《点饼干》吧...\n《极乐迪斯科》（1折优惠，售价13块6），主角是平行宇宙老白。\n《消逝的光芒2》（1折优惠，售价19块8），一个人玩是恐怖游戏，和朋友一起玩是搞笑游戏，一个游戏两种体验，赶紧忽悠你的小伙伴陪你玩吧。\n《双点医院》（1折优惠，售价19块8），得让病人在死之前多消费几次。\n《冰汽时代》（1折优惠，售价10块8），冬天玩这个整个人都暖暖的。\n还有安老师推荐过的《深空梦里人》，也1折优惠了，想玩的赶紧买！！",
+     "href": "https://store.steampowered.com/",
+     "img": "https://image.gcores.com/03078a3c8d3dfcc164a3fe0c56ade14a-1899-505.png"
+    },
+    {
+     "at": 1660,
+     "title": "游戏暴增",
+     "content": "根据 SteamDB 最新统计，2026 年 Steam 共发行了 36,223 款游戏，同比增长约 71.4%，首次突破3万款，平均每天有99款新游戏上线。",
+     "href": "",
+     "img": "https://image.gcores.com/9bb184f67b1d0eca1c9d49ec3a460f4d-795-507.png"
+    },
+    {
+     "at": 1743,
+     "title": "探索者队列",
+     "content": "我库里有塔科夫怎么还给我推荐塔科夫。",
+     "href": "",
+     "img": "https://image.gcores.com/c99c7548cff28c6cb54087ab692f26ac-1422-612.png"
+    },
+    {
+     "at": 1805,
+     "title": "《铁巢重炮》",
+     "content": "向我开炮！！！！！",
+     "href": "https://store.steampowered.com/app/2950790/%E9%93%81%E5%B7%A2%E9%87%8D%E7%82%AE/",
+     "img": "https://image.gcores.com/e65dc94580fcceb61f211ce0228470d7-410-192.png"
+    },
+    {
+     "at": 1900,
+     "title": "全新体验",
+     "content": "你有没有遇到过同样的情景，想着把很久之前没打完的游戏打通，结果打开之后怎么操作都不记得了。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2002,
+     "title": "Sumsub",
+     "content": "一家提供自动化身份验证（KYC）、反洗钱（AML）及反欺诈服务的第三方公司。\n开发者只需回答相关问题、上传身份证明文件，必要时通过摄像头进行人脸识别，即可完成身份认证。原本需要等待45天甚至3个月的身份认证流程，在新系统下仅用5分钟。",
+     "href": "",
+     "img": "https://image.gcores.com/b5a7e9ad68a10c0157a56001c86b4924-175-55.png"
+    },
+    {
+     "at": 2097,
+     "title": "实体卡带",
+     "content": "平台方控制生产，发行商负责订购和销售。",
+     "href": "",
+     "img": "https://image.gcores.com/ed8222a47be5bd1742867c0c8123b9f9-691-932.png"
+    },
+    {
+     "at": 2147,
+     "title": "大卡带",
+     "content": "大就是好！（指卡带）",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2288,
+     "title": "Epic领游戏",
+     "content": "领鸡蛋咯。",
+     "href": "",
+     "img": "https://image.gcores.com/64843da7b881cb3b3ffef0fc55141e71-632-389.png"
+    },
+    {
+     "at": 2397,
+     "title": "和谐共生",
+     "content": "小游戏不需要担心和3A竞争。",
+     "href": "",
+     "img": "https://image.gcores.com/a7f54d626f2a11c86c8bb2620d693481-1270-832.png"
+    },
+    {
+     "at": 2486,
+     "title": "马太效应",
+     "content": "虽然游戏的供给在快速膨胀，但玩家的消费能力并没有同步增长。大量消费集中在少数头部作品上，绝大多数游戏只能争夺剩余的市场空间。同时开发者不仅要与同期新作竞争，还要与过去几十年积累的优秀作品、持续运营的服务型游戏争夺玩家时间。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2559,
+     "title": "生死线",
+     "content": "500份，听着还不算难，加油各位游戏开发者。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 2633,
+     "title": "基本靠吼",
+     "content": "以声波释放力量，便能使人硬直或飞起来！",
+     "href": "",
+     "img": "https://image.gcores.com/11277833aa69142f464e94bd25668ebe-294-298.png"
+    },
+    {
+     "at": 2703,
+     "title": "买量价格",
+     "content": "你很值钱。",
+     "href": "",
+     "img": "https://image.gcores.com/4f2848d85075164f749891959f6f9d7b-506-703.png"
+    },
+    {
+     "at": 2806,
+     "title": "动作村",
+     "content": "各路豪杰齐聚一堂。",
+     "href": "",
+     "img": "https://image.gcores.com/a72369bc792dafe53bd3fc99aaf725af-411-576.png"
+    },
+    {
+     "at": 2842,
+     "title": "AI短剧",
+     "content": "谁不想一边儿听机核一边儿吃山楂奶皮子麻糍巧克力黄油薄脆糖葫芦？",
+     "href": "",
+     "img": "https://image.gcores.com/a5e2e9bae3f3bf59eba67d7e33910a47-1380-982.png"
+    },
+    {
+     "at": 2864,
+     "title": "游戏风云正式下线",
+     "content": "守在电视机前看游戏是我永远难以忘记的回忆。",
+     "href": "",
+     "img": "https://image.gcores.com/fc91ec58a2f7196383f184902f64d738-495-369.png"
+    },
+    {
+     "at": 2940,
+     "title": "游戏实况",
+     "content": "《游戏风云》的节目给我的童年带来了极大的乐趣。",
+     "href": "",
+     "img": "https://image.gcores.com/4eca24019e8225e638e8e1f31aa7ad6b-798-527.png"
+    },
+    {
+     "at": 3049,
+     "title": "棋牌类节目",
+     "content": "天津有旗开得胜斗地主大赛。",
+     "href": "",
+     "img": "https://image.gcores.com/3c472c90873d683003ae90805418c55d-671-430.png"
+    },
+    {
+     "at": 3144,
+     "title": "核电波",
+     "content": "支持核电波收购机核。",
+     "href": "",
+     "img": "https://image.gcores.com/8550c045aeeb290a9e29f10ec9189544-248-266.png"
+    },
+    {
+     "at": 3235,
+     "title": "看电视",
+     "content": "已经很久没看过电视了...",
+     "href": "",
+     "img": "https://image.gcores.com/44e93c40167fc9b9138508676f527d85-996-638.png"
+    },
+    {
+     "at": 3312,
+     "title": "投屏B站",
+     "content": "一个好的酒店首先电视要能投屏B站。",
+     "href": "",
+     "img": "https://image.gcores.com/372a7daa626e684c468d04aa5309153f-193-189.png"
+    },
+    {
+     "at": 3389,
+     "title": "机核的未来",
+     "content": "机核员工赛博永生工程该提上日程了。",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 3431,
+     "title": "索尼隐私政策",
+     "content": "索尼互动娱乐于更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。",
+     "href": "https://www.gcores.com/articles/224079",
+     "img": "https://image.gcores.com/4bd05a5bfa13c65b3e44b8c595247897-716-403.webp"
+    },
+    {
+     "at": 3534,
+     "title": "名人名言",
+     "content": "索尼电影已经完蛋了——Ryoma",
+     "href": "",
+     "img": ""
+    },
+    {
+     "at": 3627,
+     "title": "大贺典雄",
+     "content": "索尼第四任社长，是推动索尼从消费电子企业走向全球娱乐巨头的关键人物。歌剧演员出身的他，因学生时代写信抱怨索尼录音机的质量问题，意外受到创始人井深大和盛田昭夫的赏识。1982年出任社长后，他推动了CD的普及，并带领索尼进军音乐、电影和电子游戏产业。在索尼与任天堂合作破裂、公司内部普遍反对继续开发游戏机时，力排众议支持久多良木健独立研发主机，最终促成了PlayStation的诞生。",
+     "href": "",
+     "img": "https://image.gcores.com/0d3722471d3894318dbadfee75d876e7-350-438.jpg"
+    },
+    {
+     "at": 3688,
+     "title": "索尼随身听",
+     "content": "尊贵的象征。",
+     "href": "",
+     "img": "https://image.gcores.com/16fe4e1ab312cb4b44c2f27985d08e51-1021-903.png"
+    },
+    {
+     "at": 3787,
+     "title": "《叶惠美》",
+     "content": "03年的专辑。",
+     "href": "",
+     "img": "https://image.gcores.com/cb69fe668b718205b8620eda59b5c955-1920-1440.jpg"
+    },
+    {
+     "at": 3916,
+     "title": "MTT S180",
+     "content": "2026年12月29日，摩尔线程在北京举办的 MUSA 开发者大会（MDC 2026）上，正式发布了新一代消费级全功能显卡 MTT S180。此次发布最引人注目的地方，一是高达 96GB 的显存，二是首次实现国产显卡的硬件光线追踪，三是纸面算力已经超过了英伟达 RTX 5080。",
+     "href": "",
+     "img": "https://image.gcores.com/9e87f3a12e16912de4e324c901bd0133-755-530.png"
+    },
+    {
+     "at": 4015,
+     "title": "「香水瓶」系列",
+     "content": "可以旋转选歌。",
+     "href": "",
+     "img": "https://image.gcores.com/939d3faf0fea2f2674d52eee5b65de82-1073-486.png"
+    },
+    {
+     "at": 4118,
+     "title": "苟住",
+     "content": "活着，然后看世界不断变化。",
+     "href": "",
+     "img": "https://image.gcores.com/fe5eacd37cdad3e0065b3ef69a2394b5-676-462.png"
+    },
+    {
+     "at": 4212,
+     "title": "与AI共生",
+     "content": "享受成果就好了。",
+     "href": "",
+     "img": "https://image.gcores.com/f59931fe7bde9429f52cba9db5bf441b-571-366.png"
+    },
+    {
+     "at": 4314,
+     "title": "努力活着",
+     "content": "真·度日如年，多活一天就是赚到！",
+     "href": "",
+     "img": "https://image.gcores.com/19139cd0f2104a9250793f290ce389cf-697-698.png"
+    },
+    {
+     "at": 4400,
+     "title": "眩晕瘫坐",
+     "content": "每一天都被AI炸晕。",
+     "href": "",
+     "img": "https://image.gcores.com/ed2f0ca1b72abb984f85cc292a1f6eac-916-668.png"
+    },
+    {
+     "at": 4509,
+     "title": "时代浪潮",
+     "content": "不要焦虑了，前面总有东西等着去发现，希望你永远不要放弃希望。",
+     "href": "",
+     "img": "https://image.gcores.com/a41f9c8a8f030392b139753d9121a68e-1920-1920.jpg"
+    },
+    {
+     "at": 4657,
+     "title": "感谢收听",
+     "content": "感谢收听本期节目，您现在收听到的是《GTA6》游戏原声《Starting From Zero》，我们下期节目再见！",
+     "href": "https://music.163.com/song?id=3471602022&uct2=U2FsdGVkX18HJypq0MjmquIFWrnBi8BLIt4o9hV8HIg=",
+     "img": "https://image.gcores.com/a212870309678efbac8db5078cdff012-400-400.jpg"
+    }
+   ],
+   "tl_checked": 1,
+   "length": 75170078,
+   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/224010.json"
+  },
   "224342": {
    "id": "224342",
    "guid": "gcores-radio-224342",
@@ -20,8 +472,8 @@
    ],
    "media_id": "23809",
    "timelines": [],
-   "tl_checked": 1,
    "length": 58037095,
+   "tl_checked": 1,
    "chapters_url": ""
   },
   "224007": {
@@ -40501,389 +40953,6 @@
    "length": 47481118,
    "tl_checked": 1,
    "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/219593.json"
-  },
-  "219592": {
-   "id": "219592",
-   "guid": "gcores-radio-219592",
-   "title": "从游戏商业帝国到国产单机游戏史，「GPASS回归游戏季」都会聊些什么？",
-   "category_raw": "Gadio Ad",
-   "category": "Gadio Ad",
-   "published_at": "2026-09-14T23:00:00+08:00",
-   "duration": 3280,
-   "audio": "https://alioss.gcores.com/uploads/audio/11058d72-595e-4d4d-bf17-6711278dd6e3.mp3",
-   "page_url": "https://www.gcores.com/radios/219592",
-   "image": "https://image.gcores.com/9fa363994c25f1155d8afa61b23c2876-1600-900.jpg",
-   "summary": "机核会员GPASS推出新一季「GPASS回归游戏季」，所有选题围绕游戏展开，并筹划录制多档全新系列播客。节目介绍了选题、嘉宾沟通与录制方式，并预告《游戏帝国》《玩家说法》等节目的内容方向。",
-   "content_html": "<p>本期时间轴制作：佟和</p>\n<p>首先感谢各位朋友支持机核会员GPASS！新一季节目「GPASS回归游戏季」筹划录制了全新的几档系列播客节目，并且所有选题都会围绕游戏展开。这些节目是如何选题、怎样与嘉宾沟通以及如何录制的，新一季的《游戏帝国》《玩家说法》等等节目又会讲些什么？今天我们想和您提前聊聊！</p>\n<p>更多关于GPASS「回归游戏季」的详细内容，请前往GPASS全新网站：<a href=\"https://site.gcores.com/gpass/\">https://site.gcores.com/gpass/</a></p>",
-   "participants": [
-    "annann",
-    "西蒙",
-    "说书人Jerry",
-    "白广大"
-   ],
-   "media_id": "22820",
-   "timelines": [
-    {
-     "at": 0,
-     "title": "Gadio Ad",
-     "content": "欢迎各位听众朋友们收听机核GPASS会员节目前瞻，本期节目由 Ann、Jerry、老白 以及 西蒙 主持。",
-     "href": "",
-     "img": "https://image.gcores.com/0afd7be8506c907aaa9b6a1d291c7804-1600-900.webp"
-    },
-    {
-     "at": 93,
-     "title": "在机核甚至可以聊游戏",
-     "content": "早期会员节目选题的出发点大部分都是游戏，但在制作过程中走得太远，导致节目上线时看起来与游戏关系不大。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 256,
-     "title": "《游戏帝国》第三季",
-     "content": "从2000年代至今，作为服务的游戏从未停止扩张。乘着计算设备日益普及、使用门槛不断降低的大势，电子游戏走出了少数爱好者的圈子，进入千家万户，渗透进日常生活的每一道缝隙。游戏玩家变成了所有人，也正是所有人供养着机核的听友们不甚熟悉的互动娱乐帝国。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/aa07955a30c4b162faf2baaa0501fd23-875-492.webp"
-    },
-    {
-     "at": 318,
-     "title": "秋季促销",
-     "content": "GPASS 新一季限时特惠将于9月14日正式开启，配合本季会员节目上新与限时特惠，我们全新升级了 GPASS 官网，完整节目阵容与会员权益现已上线，欢迎点击时间轴连接前往活动页查看。",
-     "href": "https://site.gcores.com/gpass/",
-     "img": "https://image.gcores.com/ccc322f60e69931ff3833652b9d84515-2541-1119.png"
-    },
-    {
-     "at": 356,
-     "title": "《游戏王国》",
-     "content": "在《游戏帝国》第三季完结后，重轻还将主讲全新的游戏产业分析节目《游戏王国》，请继续关注！",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/6aec9bcc28ee477dd6904441cdd16894-875-492.webp"
-    },
-    {
-     "at": 393,
-     "title": "免费游戏",
-     "content": "这里有狂热的粉丝，也有狡猾的商人；有唯数据至上的冷酷老兵，也有无知无畏、硬闯进来的外行。他们在金灿灿的抽卡音效里，在五光十色的混合媒介与超级IP里，也在精密到难以理解的高频数据交易里。曾几何时，开发者做出一款游戏，是向市场投下一次孤立的赌注。如今，游戏被改造成一个个精密运转的动态系统：行为→数据→反馈→调整……开发者、运营者、玩家与广义的娱乐生态成员们，都被卷入这条无休无止的反馈回路之中。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/03fed5a6dedca8f320c5f614f9c9d9f2-875-492.webp"
-    },
-    {
-     "at": 469,
-     "title": "十月开工",
-     "content": "预计今年十一月上线！",
-     "href": "",
-     "img": "https://image.gcores.com/164e6710dadaa2b4700785730ca35f3f-875-492.webp"
-    },
-    {
-     "at": 486,
-     "title": "《中国单机游戏三十年》",
-     "content": "从神鹰到悟空，国产单机游戏一路走来，风风雨雨三十年，太多的故事值得被重新讲述——而这，正是这档节目想陪你做的事情。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/9f349947a448a2cd82397db8ae2b2eff-875-492.webp"
-    },
-    {
-     "at": 508,
-     "title": "狼叔",
-     "content": "前《电脑游戏攻略》的编辑火狼，游戏老编、金牌节目《狼叔说游戏》主理人。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/a1c6254cfa435b83931ffa121db87889-513-491.png"
-    },
-    {
-     "at": 590,
-     "title": "历史亲历者",
-     "content": "1994 年，金盘电子以五人团队、十一万资金和十一个月时间，制作了中国大陆第一款原创商业游戏《神鹰突击队》。它仿佛一簇刚刚点燃的火种，虽小，却生机勃勃。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/1b58e67fa146ce0f8cc162d332333ce1-875-492.webp"
-    },
-    {
-     "at": 661,
-     "title": "武侠",
-     "content": "感兴趣的朋友欢迎点击时间轴链接收听《我有一个大侠梦：“武侠”入坑回忆录》。",
-     "href": "https://www.gcores.com/radios/215157",
-     "img": "https://image.gcores.com/0bb216679f6bf5852a466e6cefdbac53-1000-1000.jpg"
-    },
-    {
-     "at": 686,
-     "title": "黄金年代",
-     "content": "从整个九十年代到新世纪初，那是国产单机游戏爱好者反复追忆的黄金年代。西山居以《剑侠情缘》书写江湖的情仇，祖龙以《自由与荣耀》开辟三维的荒原，目标软件以《傲世三国》挺进E3，甚至跻身当年欧美游戏排行榜的百强席位……《大富翁》《轩辕剑》《天地劫》《阿猫阿狗》《明星志愿》《金庸群侠传》《炎龙骑士团》《仙剑奇侠传》……这些来自宝岛台湾的脍炙人口之作，也纷纷被两岸玩家捧回家中。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/1519e34f1e367dd9800eaf45f6e16924-387-516.jpg"
-    },
-    {
-     "at": 745,
-     "title": "暖场互动",
-     "content": "通过游戏截图的一部分推测该截图出自哪部游戏。",
-     "href": "",
-     "img": "https://image.gcores.com/296a19d47c36ebd9c163f159422a7846-862-647.png"
-    },
-    {
-     "at": 807,
-     "title": "佳作的诞生",
-     "content": "绕远路就是我最短的捷径。",
-     "href": "",
-     "img": "https://image.gcores.com/8540eff8f93c52c3a8eef7dcb95431f5-616-353.jpg"
-    },
-    {
-     "at": 867,
-     "title": "回顾过往",
-     "content": "从神鹰到悟空，国产单机游戏一路走来，风风雨雨三十年，太多的故事值得被重新讲述——而这，正是这档节目想陪你做的事情。",
-     "href": "",
-     "img": "https://image.gcores.com/0666aa451c6e82f13a47742529858214-875-492.webp"
-    },
-    {
-     "at": 899,
-     "title": "作品型游戏",
-     "content": "未来会是什么样，谁也说不好。",
-     "href": "",
-     "img": "https://image.gcores.com/0a521b5b74fc9b17b264e52257f904c1-2368-1500.jpg"
-    },
-    {
-     "at": 943,
-     "title": "文艺复兴",
-     "content": "怀旧不只是大人的专属活动，偶尔也会成为年轻人的流行文化。",
-     "href": "",
-     "img": "https://image.gcores.com/65fc343a08a6bd961adb14f3e977ee8a-250-162.jpg"
-    },
-    {
-     "at": 1065,
-     "title": "追根溯源",
-     "content": "是游戏，也是学问。",
-     "href": "",
-     "img": "https://image.gcores.com/40987521fecdb91c638f862a86f0b46d-1280-720.jpg"
-    },
-    {
-     "at": 1089,
-     "title": "《地下城主的魔物书》",
-     "content": "地下城主们如何绘声绘色地渲染一场位于奇幻世界的大战？那些有趣、奇怪、恐怖、令人生畏的怪物又缘起何处？",
-     "href": "",
-     "img": "https://image.gcores.com/2cdf75f01d2d8a02c9b5295442a5becf-875-492.webp"
-    },
-    {
-     "at": 1214,
-     "title": "弥诺陶洛斯",
-     "content": "希腊牛头人，希腊神话中一个著名的半人半牛怪物。",
-     "href": "",
-     "img": "https://image.gcores.com/fa49b711165bff41e4dba5348197aaa2-500-667.jpg"
-    },
-    {
-     "at": 1225,
-     "title": "史莱姆",
-     "content": "史莱姆、粘液怪，电子游戏与奇幻小说中时常出现的虚构生物，最初源自哪里？又经历了何种演变，发展过程中留下了哪些趣事？",
-     "href": "",
-     "img": "https://image.gcores.com/a4b0d5d18452106756af5d29ce98139b-300-360.jpg"
-    },
-    {
-     "at": 1287,
-     "title": "《迷宫饭》",
-     "content": "是“吃”，还是“被吃”，这是一个问题。",
-     "href": "",
-     "img": "https://image.gcores.com/b419df9f526ecaa1fc2bb7472c7315da-741-414.jpg"
-    },
-    {
-     "at": 1320,
-     "title": "龙",
-     "content": "祥瑞，抑或恶魔。奇幻世界的钥匙，传说故事的常客。",
-     "href": "",
-     "img": "https://image.gcores.com/6b0f7d5ef90ba9694cf67d21cd911483-552-539.webp"
-    },
-    {
-     "at": 1373,
-     "title": "《怪奇物语》",
-     "content": "由达菲兄弟创作的美国科幻恐怖剧集，现已完结，共五季。",
-     "href": "",
-     "img": "https://image.gcores.com/b6c8f7edf988b0b0308a6b350f148be9-250-371.jpg"
-    },
-    {
-     "at": 1409,
-     "title": "跑团计划",
-     "content": "未来，会员节目计划将每年发布一长一短两档跑团节目！\n\n在此推荐今年的会员长团《我将为你摘下星辰》以及短团《机核探灵实录》，感兴趣的朋友欢迎点击时间轴链接收听免费试听集。",
-     "href": "https://www.gcores.com/radios/207291",
-     "img": "https://image.gcores.com/efddc89090180fc3faadf589d645098d-1000-1000.jpg"
-    },
-    {
-     "at": 1478,
-     "title": "赛季制",
-     "content": "威世智在 2026年对《龙与地下城》的运营模式进行了重大转变，首次正式引入了“赛季制”运营蓝图。\n\n以往 D&D 的规则书或冒险集通常是独立发售的。而在全新制度下，全年被划分为三个主题赛季，每个赛季持续数月，威世智会将核心规则书、衍生配件、社区活动以及线上工具全部绑定在同一个赛季主题下。",
-     "href": "",
-     "img": "https://image.gcores.com/5fe63613087ed16bdcdb27b518e97a46-3840-2160.jpg"
-    },
-    {
-     "at": 1556,
-     "title": "猫牧师",
-     "content": "16 年桌面角色扮演玩家,是由游戏主持人们的良心变化而来的善良 DM。",
-     "href": "",
-     "img": "https://image.gcores.com/ea91ed03cd07924a01bbd82b54a16579-128-128.webp"
-    },
-    {
-     "at": 1628,
-     "title": "月之暗面",
-     "content": "感兴趣的朋友欢迎点击时间轴链接收听2026年五一跑团节目之《特朗普你不许登月！》。",
-     "href": "https://www.gcores.com/radios/213732",
-     "img": "https://image.gcores.com/f088db01e0951ab31e2be3fe7a9080e1-1000-1000.jpg"
-    },
-    {
-     "at": 1719,
-     "title": "四宝大闹猛鬼屋",
-     "content": "一个平凡的盛夏夜，四个不同年龄、来自不同环境的人汇聚到了一起，而在他们面前的是一栋被厉鬼诅咒纠缠的凶宅。四个人面面相觑，不知该如何是好，但他们必须进入其中，因为这关系到他们的生与死。请听中元节特别跑团节目——四宝大闹猛鬼屋！",
-     "href": "https://www.gcores.com/radios/170351",
-     "img": "https://image.gcores.com/40f83ea34a96cd29af2f7015f94a78c6-1000-1000.jpg"
-    },
-    {
-     "at": 1774,
-     "title": "《金属乐的暗面》",
-     "content": "它发源于工业时代，来自70年代，进入全球音乐的血液。金属乐，诞生于Black Sabbath之手，从英伦漂洋过海来到美国，在Iron Maiden、Motorhead等乐队后，被Metallica、Megadeth等乐队发扬光大，也使得金属质感成为音乐的独特印记。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/ab84e516d46cac0846a0af476704ce85-875-492.webp"
-    },
-    {
-     "at": 1822,
-     "title": "《吉他英雄》",
-     "content": "于2005年由Harmonix开发、RedOctane发行，随后由动视暴雪接手，推出多部续作的、使用吉他形控制器模拟摇滚乐演奏的音乐节奏游戏系列。",
-     "href": "",
-     "img": "https://image.gcores.com/cb69c36de61d08f7211ee7d507c4ed2f-250-352.jpg"
-    },
-    {
-     "at": 1862,
-     "title": "文雀乐队",
-     "content": "一般人我不告诉他。",
-     "href": "",
-     "img": "https://image.gcores.com/1fe1993bb883cf75d9963507489562a0-225-225.jpg"
-    },
-    {
-     "at": 1871,
-     "title": "游戏配乐",
-     "content": "在《毁灭战士》《战神》《赛博朋克2077》等游戏中，都曾使用金属乐作为游戏配乐。",
-     "href": "",
-     "img": "https://image.gcores.com/8ddf4f57e1f0e67059991f415e74e2e7-260-370.jpg"
-    },
-    {
-     "at": 1963,
-     "title": "爱恨情仇",
-     "content": "本系列节目我们要讲述的并非单纯乐队历史，而是人与人之间的情感纠葛与爱恨情仇。我们请来一位多年追随金属乐现场的知名乐迷Jokilicious，为我们讲述这些乐队的故事。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/e81ded94bc91690da79d84199dcdc1f6-875-492.webp"
-    },
-    {
-     "at": 2073,
-     "title": "主讲人",
-     "content": "Jokielicious，著名白人饭博主，资深金属乐追星爱好者。",
-     "href": "",
-     "img": "https://image.gcores.com/de5dd587834df4d3638f542e5a42e27c-128-128.webp"
-    },
-    {
-     "at": 2155,
-     "title": "上线排期",
-     "content": "部分还未上线的节目其实早已录制完成了。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2215,
-     "title": "《谜题构筑法》",
-     "content": "你是否也曾为一个绝妙的谜题拍案叫绝？无论是在推理小说最后恍然大悟的瞬间，还是在电子游戏通关后的激动时刻。但你是否有考虑过，这些谜题是如何构建的？推理小说的谜题和电子游戏的谜题有着怎样的共通点？这正是我们这档节目想要与你分享的思考。",
-     "href": "https://www.gcores.com/albums/343",
-     "img": "https://image.gcores.com/f2746b0179bb69f049046d0d511f6a8f-1000-1000.jpg"
-    },
-    {
-     "at": 2234,
-     "title": "质量优先",
-     "content": "不仅想给听众，也是想给自己一个交代。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2282,
-     "title": "补偿方案",
-     "content": "针对此前会员节目《博尔赫斯：迷宫与顿悟》的延期，我们也准备了节目权益补发方案。\n\n感谢新朋友的加入，也感谢老朋友一直以来的支持。",
-     "href": "https://www.gcores.com/articles/219535",
-     "img": "https://image.gcores.com/60320054b0c87715734a72221eb09ed4-1672-941.webp"
-    },
-    {
-     "at": 2366,
-     "title": "《玩家说法》第二季",
-     "content": "你有没有在打游戏、刷剧、翻漫画的时候，突然心里一紧——这情节，怎么跟某条社会新闻那么像？\n\n玩家说法第二季，机核编辑部的主播们再次轮番上阵，每人挑一个让自己“后背发凉”的真实案件，案件依然和流行的ACG文化深度绑定——我们不堆砌血腥，只挖细节；不制造焦虑，只还原逻辑。每期一位主播，每案一个视角。没有标准答案，只有“边聊边挖”的硬核讨论。第二季，我们继续在现实与虚构的交汇处，挖出那些比游戏还离奇的人间故事。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/2448583dd1ac311bd3d1d0fcdc3dfb93-875-492.webp"
-    },
-    {
-     "at": 2467,
-     "title": "强烈推荐",
-     "content": "本节目主要介绍和流行文化（游戏、影剧、动漫或其他）产生关联的犯罪案件，或是重大的社会事件。这是一档由机核主播们讲述的案件播客，希望给您带来不一样的罪案讲述！\n\n感兴趣的朋友们欢迎点击时间轴连接收听免费试播集《“毁灭战士杀人事件”？科伦拜恩惨案的故事 | “玩家说法” Vol.0 试播》。",
-     "href": "https://www.gcores.com/albums/298",
-     "img": "https://image.gcores.com/5981755276f9e704a8e5d9ed64f903ef-1000-1000.jpg"
-    },
-    {
-     "at": 2570,
-     "title": "经济案件",
-     "content": "游戏是猎物，黑客是猎手。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 2665,
-     "title": "虚拟财产",
-     "content": "“红月案”是2003年发生的中国首例虚拟财产案，它确立了网络游戏虚拟装备具有财产价值并应当受到法律保护的重要先例。",
-     "href": "",
-     "img": "https://image.gcores.com/7f641178807369281e9bca21a5eb7d0f-480-270.webp"
-    },
-    {
-     "at": 2790,
-     "title": "《大革命》的七个碎片",
-     "content": "各位机组朋友，欢迎来到阴谋家露娜的法国大革命频道。\n\n《记忆之场：刺客信条大革命的七个碎片》，以法国历史学家皮埃尔·诺拉“记忆之场”为方法论，不做大革命的通史复述，而是从七个被游戏匆匆掠过的缝隙切入——阴谋家的笔杆、国王的粮仓、刽子手的账簿、旺代的焦土、殖民地的枷锁……",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/c635122b12dcf0ad623da286f279634b-875-492.webp"
-    },
-    {
-     "at": 2863,
-     "title": "革命印记",
-     "content": "每一期都是一次潜入，钻进大革命的档案、书籍与文学之中，去寻访那些藏在游戏背后的人和事，找回它们的原型与血肉。七块碎片拼不出完整的大革命十年，却足以解读这十年间血腥暴力与秩序重塑的张弛，也足以照见此后230余年喋喋不休的争议——法国大革命实际从未远去。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/dd4d4bc1eb8453fb3a80083fd3d5d92e-499-400.jpg"
-    },
-    {
-     "at": 2893,
-     "title": "《游戏乱翻书》",
-     "content": "游戏是一种复杂的互动娱乐，这种体验上的无限可能可以把我们引向更复杂有趣的世界。这系列节目的我们来试试从一款游戏“跃迁”到一本书，因为阅读也是一种复杂的乐趣——我们潦草玩游戏，潦草乱翻书，享受一种“链接世界”的乐趣。",
-     "href": "https://www.gcores.com/articles/219339",
-     "img": "https://image.gcores.com/e6090ae022d6cf3e06d0647bdac64205-875-492.webp"
-    },
-    {
-     "at": 3006,
-     "title": "想象力",
-     "content": "文字的世界总是考验着读者的想象力。",
-     "href": "",
-     "img": ""
-    },
-    {
-     "at": 3081,
-     "title": "大胆宣传",
-     "content": "GPASS 新一季限时特惠将于9月14日正式开启，配合本季会员节目上新与限时特惠，我们全新升级了 GPASS 官网，完整节目阵容与会员权益现已上线，欢迎前往查看。",
-     "href": "https://site.gcores.com/gpass/",
-     "img": "https://image.gcores.com/3096f412487677d5e64cf3ec3c81d535-2541-1119.png"
-    },
-    {
-     "at": 3177,
-     "title": "暴雪嘉年华",
-     "content": "本届暴雪嘉年华一口气画了好多饼。",
-     "href": "https://www.gcores.com/articles/219633",
-     "img": "https://image.gcores.com/b8f8263b696fd42b6b12e961fa7cf5ff-875-492.webp"
-    },
-    {
-     "at": 3213,
-     "title": "全新官网",
-     "content": "录音笔、那我问你等系列节目依然会照常更新。\n\n详情欢迎点击时间轴链接前往机核GPASS全新官方网站查阅。",
-     "href": "https://site.gcores.com/gpass/",
-     "img": "https://image.gcores.com/f8e51485838a9b0afc4909a44655e8e6-2541-1119.png"
-    },
-    {
-     "at": 3269,
-     "title": "下期再见",
-     "content": "感谢各位听众朋友收听本期 Gadio Ad，我们下期再见！",
-     "href": "",
-     "img": ""
-    }
-   ],
-   "length": 52489941,
-   "tl_checked": 1,
-   "chapters_url": "https://raw.githubusercontent.com/haolloyin/GCORES-radio-rss/main/chapters/219592.json"
   }
  }
 }
